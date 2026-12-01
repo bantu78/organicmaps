@@ -56,8 +56,7 @@ public class NavMenu implements DefaultLifecycleObserver
   private Button mPauseResume;
   private int mLastRemainingSeconds;
   private long mPauseStartedAtMs = -1L;
-  private final Runnable mPausedEtaUpdater = new Runnable()
-  {
+  private final Runnable mPausedEtaUpdater = new Runnable() {
     @Override
     public void run()
     {

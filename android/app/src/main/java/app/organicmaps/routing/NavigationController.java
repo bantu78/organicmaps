@@ -196,8 +196,7 @@ public class NavigationController implements TrafficManager.TrafficCallback, Nav
     if (location.getSpeed() >= AUTO_RESUME_SPEED_MPS)
     {
       mStoppedSinceMs = -1L;
-      if (routing.isNavigationPaused() && !routing.isNavigationManuallyPaused()
-          && routing.resumeNavigation())
+      if (routing.isNavigationPaused() && !routing.isNavigationManuallyPaused() && routing.resumeNavigation())
         mNavMenu.updatePauseButton(false);
       return;
     }
@@ -206,8 +205,7 @@ public class NavigationController implements TrafficManager.TrafficCallback, Nav
       return;
     if (mStoppedSinceMs < 0)
       mStoppedSinceMs = now;
-    if (!routing.isNavigationPaused() && now - mStoppedSinceMs >= AUTO_PAUSE_DELAY_MS
-        && routing.pauseNavigation(false))
+    if (!routing.isNavigationPaused() && now - mStoppedSinceMs >= AUTO_PAUSE_DELAY_MS && routing.pauseNavigation(false))
       mNavMenu.updatePauseButton(true);
   }
 
