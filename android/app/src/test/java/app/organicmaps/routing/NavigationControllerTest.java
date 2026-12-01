@@ -7,6 +7,7 @@ import static org.mockito.Mockito.verify;
 
 import android.view.View;
 import app.organicmaps.sdk.Router;
+import app.organicmaps.sdk.routing.RoutingController;
 import app.organicmaps.sdk.widgets.speedlimit.CombinedSpeedView;
 import app.organicmaps.widget.menu.NavMenu;
 import java.lang.reflect.Field;
@@ -41,10 +42,14 @@ public class NavigationControllerTest
     navMenuField.set(controller, navMenu);
     doCallRealMethod().when(controller).update(null);
 
-    try (MockedStatic<Router> router = mockStatic(Router.class))
+    final RoutingController routingController = mock(RoutingController.class);
+    try (MockedStatic<Router> router = mockStatic(Router.class);
+         MockedStatic<RoutingController> routing = mockStatic(RoutingController.class))
     {
       router.when(Router::get).thenReturn(selected);
       router.when(Router::getRender).thenReturn(rendered);
+      routing.when(RoutingController::get).thenReturn(routingController);
+      routing.when(routingController::isNavigationPaused).thenReturn(false);
       controller.update(null);
     }
 
