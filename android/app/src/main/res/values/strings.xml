@@ -513,6 +513,8 @@
     <!-- Dialog before publishing the modifications to the public map. -->
     <string name="editor_share_to_all_dialog_message_1">Make sure you did not enter any private or personal data.</string>
     <string name="editor_share_to_all_dialog_message_2">OpenStreetMap editors will check the changes and contact you if they have any questions.</string>
+    <string name="navigation_pause_button">Pause</string>
+    <string name="navigation_resume_button">Resume</string>
     <string name="navigation_stop_button">Stop</string>
     <!-- Shown while a track is being recorded: the start toast, the notification title and the home screen widget status. -->
     <string name="track_recording">Recording the track</string>

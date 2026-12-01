@@ -1680,6 +1680,7 @@ public class MwmActivity extends BaseMwmFragmentActivity
     if (!routing.isNavigating())
       return;
 
+    mNavigationController.onLocationUpdated(location);
     mNavigationController.update(Framework.nativeGetRouteFollowingInfo());
   }
 

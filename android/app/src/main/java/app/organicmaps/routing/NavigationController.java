@@ -3,6 +3,7 @@ package app.organicmaps.routing;
 import static app.organicmaps.sdk.util.Utils.dimen;
 
 import android.location.Location;
+import android.os.SystemClock;
 import android.text.TextUtils;
 import android.view.View;
 import android.view.ViewGroup;
@@ -62,6 +63,9 @@ public class NavigationController implements TrafficManager.TrafficCallback, Nav
   private final View mNextTurnContainer;
 
   private final NavMenu mNavMenu;
+  private static final float AUTO_RESUME_SPEED_MPS = 0.5f;
+  private static final long AUTO_PAUSE_DELAY_MS = 60_000L;
+  private long mStoppedSinceMs = -1L;
   View.OnClickListener mOnSettingsClickListener;
   View.OnClickListener mOnVoiceSettingsClickListener;
 
@@ -174,8 +178,42 @@ public class NavigationController implements TrafficManager.TrafficCallback, Nav
     mNextTurnImage.setImageResource(info.pedestrianDirection.getTurnRes());
   }
 
+  public void onLocationUpdated(@NonNull Location location)
+  {
+    final RoutingController routing = RoutingController.get();
+    if (!routing.isNavigating() || routing.isFollowingTrack())
+    {
+      mStoppedSinceMs = -1L;
+      return;
+    }
+    if (!location.hasSpeed())
+    {
+      mStoppedSinceMs = -1L;
+      return;
+    }
+
+    final long now = SystemClock.elapsedRealtime();
+    if (location.getSpeed() >= AUTO_RESUME_SPEED_MPS)
+    {
+      mStoppedSinceMs = -1L;
+      if (routing.isNavigationPaused() && !routing.isNavigationManuallyPaused()
+          && routing.resumeNavigation())
+        mNavMenu.updatePauseButton(false);
+      return;
+    }
+
+    if (routing.isNavigationManuallyPaused())
+      return;
+    if (mStoppedSinceMs < 0)
+      mStoppedSinceMs = now;
+    if (!routing.isNavigationPaused() && now - mStoppedSinceMs >= AUTO_PAUSE_DELAY_MS
+        && routing.pauseNavigation(false))
+      mNavMenu.updatePauseButton(true);
+  }
+
   public void update(@Nullable RoutingInfo info)
   {
+    mNavMenu.updatePauseButton(RoutingController.get().isNavigationPaused());
     // Track navigation uses its follow profile, which may differ from the selected router.
     final boolean isPedestrian = Router.getRender() == Router.Pedestrian;
     UiUtils.showIf(!isPedestrian, mSpeedView);
@@ -289,6 +327,23 @@ public class NavigationController implements TrafficManager.TrafficCallback, Nav
   public void onExpiredApp()
   {
     // no op
+  }
+
+  @Override
+  public void onPauseResumeClicked()
+  {
+    final RoutingController routing = RoutingController.get();
+    if (routing.isNavigationPaused())
+    {
+      if (routing.resumeNavigation())
+      {
+        mStoppedSinceMs = SystemClock.elapsedRealtime();
+        mNavMenu.updatePauseButton(false);
+        update(Framework.nativeGetRouteFollowingInfo());
+      }
+    }
+    else if (routing.pauseNavigation(true))
+      mNavMenu.updatePauseButton(true);
   }
 
   @Override
