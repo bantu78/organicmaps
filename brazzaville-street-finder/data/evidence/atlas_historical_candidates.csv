@@ -1,0 +1,3 @@
+candidate_id,historical_name,source_id,source_entry,grid_reference,matching_status,review_note
+ATLAS_1984_0001,Paul Kamba,ATLAS_BZV_1984,Paul Kamba r.,,not_georeferenced,"Listed in the historical index; no modern OSM segment assigned; verify the atlas grid location and current usage before proposing a name."
+ATLAS_1984_0002,Yaoundés,ATLAS_BZV_1984,Yaoundés r. des,,not_georeferenced,"The atlas lists the plural form 'rue des Yaoundés'; do not assume it is the same as a currently referenced Rue de Yaoundé."
