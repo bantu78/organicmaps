@@ -17,13 +17,15 @@ OVERPASS_ENDPOINTS = (
     "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
 )
-# Keep the boundary selection narrow. Do not silently combine several
-# administrative areas that happen to share the name Brazzaville.
-QUERY = r"""[out:json][timeout:180];
-area["name"="Brazzaville"]["boundary"="administrative"]["admin_level"="6"]->.city;
-(
-  way["highway"](area.city);
-);
+# Verified in Overpass Turbo: Brazzaville commune, not the department.
+# OSM relation 16370691 is tagged boundary=administrative, admin_level=5.
+CITY_BOUNDARY_RELATION_ID = 16370691
+CITY_BOUNDARY_NAME = "Brazzaville (commune)"
+CITY_ADMIN_LEVEL = "5"
+QUERY = rf"""[out:json][timeout:180];
+relation({CITY_BOUNDARY_RELATION_ID})->.boundary;
+.boundary map_to_area->.city;
+way["highway"](area.city);
 out geom tags;"""
 
 FIELDS = ["osm_id", "name", "ref", "highway", "surface", "source", "all_tags"]
@@ -75,7 +77,7 @@ def download_overpass(session: requests.Session | None = None) -> tuple[dict[str
     """Try configured Overpass instances and fail with useful diagnostics."""
     client = session or requests.Session()
     errors: list[str] = []
-    headers = {"User-Agent": "BrazzavilleStreetFinder/0.2 (open-data research tool)"}
+    headers = {"User-Agent": "BrazzavilleStreetFinder/0.3 (open-data research tool)"}
     for endpoint in OVERPASS_ENDPOINTS:
         for attempt in range(2):
             try:
@@ -120,6 +122,12 @@ def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]], en
     metadata = {
         "source": "OpenStreetMap via Overpass API",
         "endpoint": endpoint,
+        "boundary": {
+            "name": CITY_BOUNDARY_NAME,
+            "osm_relation_id": CITY_BOUNDARY_RELATION_ID,
+            "admin_level": CITY_ADMIN_LEVEL,
+            "selection_method": "relation ID -> map_to_area",
+        },
         "query": QUERY,
         "retrieved_unix": int(time.time()),
         "ways_total": len(rows),
@@ -148,13 +156,16 @@ def main() -> None:
     if args.city.lower() not in {"brazzaville", "brazzaville, congo"}:
         parser.error("Pour le moment, seule Brazzaville est configurée.")
 
-    print("Téléchargement des voies existantes depuis Overpass…")
+    print(
+        f"Téléchargement des voies dans {CITY_BOUNDARY_NAME} "
+        f"(relation OSM {CITY_BOUNDARY_RELATION_ID}, admin_level={CITY_ADMIN_LEVEL})…"
+    )
     payload, endpoint = download_overpass()
     rows, features = parse_overpass(payload)
     if not rows:
         raise SystemExit(
-            "Aucune voie retournée. La limite administrative sélectionnée (admin_level=6) "
-            "doit être vérifiée avant toute collecte."
+            f"Aucune voie retournée pour la relation OSM {CITY_BOUNDARY_RELATION_ID}. "
+            "Vérifier la relation et la disponibilité de la zone Overpass."
         )
     write_outputs(rows, features, endpoint)
     unnamed_count = sum(not str(row.get("name", "")).strip() for row in rows)
