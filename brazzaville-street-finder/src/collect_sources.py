@@ -113,7 +113,7 @@ def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]], en
     for folder in (roads_dir, results_dir, evidence_dir):
         folder.mkdir(parents=True, exist_ok=True)
 
-    unnamed = [row for row in rows if not has_usable_name({key: row.get(key, "") for key in NAME_TAGS})]
+    unnamed = [row for row in rows if not has_usable_name({key: row.get(key, "") for key in NAME_FIELDS})]
     geojson = {
         "type": "FeatureCollection",
         "name": "Brazzaville roads (OSM/Overpass)",
@@ -180,7 +180,7 @@ def main() -> None:
             "Vérifier la relation et la disponibilité de la zone Overpass."
         )
     write_outputs(rows, features, endpoint)
-    unnamed_count = sum(not has_usable_name({key: row.get(key, "") for key in NAME_TAGS}) for row in rows)
+    unnamed_count = sum(not has_usable_name({key: row.get(key, "") for key in NAME_FIELDS}) for row in rows)
     print(f"Terminé : {len(rows)} segments ; {unnamed_count} sans nom.")
     print(f"Serveur utilisé : {endpoint}")
     print(f"GeoJSON : {ROOT / 'data/roads/brazzaville_roads.geojson'}")
