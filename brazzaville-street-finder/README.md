@@ -60,3 +60,16 @@ Un nom n'est proposé pour un segment que si une preuve relie le nom à sa posit
 ## Sources et limites
 
 OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
+
+## Exhaustivité de la collecte des voies
+
+La requête utilise `way["highway"](area.city)` sans filtrer les valeurs
+de `highway`. Elle conserve donc toutes les classes de voies renvoyées par
+OpenStreetMap dans la limite communale, et pas uniquement `residential` ou
+les voies portant un nom. Les voies sans nom restent dans le jeu de données.
+
+Les colonnes de nom conservent séparément `name`, `name:fr`,
+`official_name`, `alt_name`, `loc_name` et `old_name`. Le fichier
+`source_metadata.json` fournit aussi le décompte par classe `highway`.
+Cela mesure la couverture des données OSM ; cela ne prouve pas que chaque
+voie physique de Brazzaville existe déjà dans OSM.
