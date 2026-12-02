@@ -93,3 +93,7 @@ Les colonnes de nom conservent séparément `name`, `name:fr`,
 `source_metadata.json` fournit aussi le décompte par classe `highway`.
 Cela mesure la couverture des données OSM ; cela ne prouve pas que chaque
 voie physique de Brazzaville existe déjà dans OSM.
+
+### Contrôle anti-faux positifs — Rue Bomitaba
+
+Les recherches Google Maps de décembre 2026 ont révélé que les épingles de lieux utilisées initialement pour rapprocher les voies OSM 129265807 et 50491998 ne sont pas des preuves géométriques fiables : l'étiquette routière la plus proche de l'épingle Ets KOITA contrôlée à fort zoom est « Ave de la Paix », et la recherche ultérieure de Family's Center retourne un Plus Code dans un autre secteur que l'épingle initialement retenue. Ces deux voies et leur écart de 15,1 m sont donc exclus de toute attribution du nom « Rue Bomitaba » sur la base de ces épingles. Une recherche Google Maps signale bien une étiquette « Rue Bomitaba » dans Moungali, mais le centre de vue fourni est à une échelle trop large pour identifier un way OSM. Les adresses documentées (3 bis, 23, 32, 25 bis) restent confirmées comme indices toponymiques ; leur géométrie précise demeure à localiser.
