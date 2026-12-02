@@ -61,6 +61,17 @@ Un nom n'est proposé pour un segment que si une preuve relie le nom à sa posit
 
 OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
 
+### Hiérarchie des preuves pour les noms actuels
+
+L'Atlas ORSTOM de 1984 est conservé uniquement comme source historique secondaire. Pour confirmer l'usage actuel, privilégier les documents administratifs récents, le Journal officiel, les adresses d'institutions publiques, les plans récents et les observations terrain géolocalisées. Les résultats de Google Maps peuvent servir de corroboration cartographique, mais une étiquette ou un résultat de recherche ne suffit pas à lui seul à prouver toute la géométrie d'une rue.
+
+Premières confirmations documentaires indépendantes :
+- **Rue Yaoundé, Poto-Poto** : avis public de l'ACSI indiquant 127 rue Yaoundé, quartier Poto-Poto (2023), et document administratif indiquant 36 rue Yaoundé, Poto-Poto (2017).
+- **Rue Mongo, Poto-Poto** : Journal officiel 2025 et 2024 situant le 1 rue Mongo en face de la grotte mariale de Sainte-Anne, avenue Orsy, Poto-Poto.
+- Les Dépêches de Brazzaville (2024) mentionne également les rues des Mongos, Yahoundé et Paul-Kamba dans sa description de Poto-Poto.
+
+Ces sources confirment l'existence et l'usage des noms/adresses, mais l'association aux way OSM doit encore être faite par localisation précise. Voir `data/evidence/source_catalog.csv` et `data/evidence/atlas_historical_candidates.csv`.
+
 ### Première source toponymique historique : Atlas de Brazzaville
 
 Le répertoire de l'Atlas de Brazzaville de Roland Devauges (ORSTOM, édition 1984) contient un répertoire alphabétique des voies et lieux-dits, des noms actuels et anciens tels qu'identifiés à l'époque, ainsi que des repères cartographiques. Le texte précise que certaines appellations proviennent d'enquêtes directes et peuvent ne pas figurer au cadastre. Il avertit aussi que des noms peuvent être incertains, rapidement périmés ou attribués de façon ambiguë. Cette source est donc une piste historique à confronter aux géométries et aux preuves contemporaines, jamais une autorisation de renommer automatiquement une voie.
