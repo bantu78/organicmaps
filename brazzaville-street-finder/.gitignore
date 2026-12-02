@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/roads/*
+data/results/*
+!data/roads/.gitkeep
+!data/results/.gitkeep
