@@ -9,6 +9,20 @@ Outil de recherche et de validation des noms de rues de Brazzaville à partir de
 - Produire GeoJSON et CSV pour examiner les rues nommées et non nommées.
 - Préparer un registre de preuves pour les noms proposés (sans attribution automatique non vérifiée).
 
+## Limite administrative vérifiée
+
+La collecte utilise la relation OpenStreetMap **16370691 — Brazzaville (commune)**,
+taguée `boundary=administrative` et `admin_level=5`. Cette relation a été
+identifiée par une requête Overpass sur les relations administratives nommées
+Brazzaville, puis testée directement avec `map_to_area` : la requête
+`way["highway"](area.city); out count;` a retourné **15 657 ways** lors du
+contrôle du 2 décembre 2026. Ce nombre est un instantané et peut évoluer.
+
+La relation 3947308 correspond à **Brazzaville (département)**, niveau 4 ;
+elle n'est pas utilisée pour délimiter la collecte communale. Le collecteur
+sélectionne la relation communale par son identifiant OSM stable, plutôt que
+de supposer un `admin_level` à partir du seul nom.
+
 ## Démarrage dans Codespaces
 
 ```bash
