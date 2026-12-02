@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.collect_sources import parse_overpass
+from src.collect_sources import CITY_ADMIN_LEVEL, CITY_BOUNDARY_RELATION_ID, QUERY, parse_overpass
 from src.validate_claims import REQUIRED, read_csv, validate
 
 
@@ -61,6 +61,13 @@ class ValidateClaimsTests(unittest.TestCase):
 
 
 class OverpassParsingTests(unittest.TestCase):
+    def test_query_uses_verified_commune_relation_not_guessed_admin_level(self):
+        self.assertEqual(CITY_BOUNDARY_RELATION_ID, 16370691)
+        self.assertEqual(CITY_ADMIN_LEVEL, "5")
+        self.assertIn("relation(16370691)", QUERY)
+        self.assertIn("map_to_area", QUERY)
+        self.assertNotIn('admin_level"="6"', QUERY)
+
     def test_parses_road_geometry_and_tags(self):
         payload = {"elements": [{
             "type": "way", "id": 123,
