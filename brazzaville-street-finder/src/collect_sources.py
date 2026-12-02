@@ -30,12 +30,12 @@ out geom tags;"""
 
 FIELDS = ["osm_id", "name", "name_fr", "official_name", "alt_name", "loc_name", "old_name", "ref", "highway", "surface", "source", "all_tags"]
 
-NAME_TAGS = ("name", "name:fr", "official_name", "alt_name", "loc_name", "old_name", "ref")
+NAME_FIELDS = ("name", "name_fr", "official_name", "alt_name", "loc_name", "old_name", "ref")
 
 
 def has_usable_name(tags: dict[str, Any]) -> bool:
     """Return whether an OSM way has any usable primary or alternate name/reference."""
-    return any(str(tags.get(key, "")).strip() for key in NAME_TAGS)
+    return any(str(tags.get(key, "")).strip() for key in NAME_FIELDS)
 
 
 def parse_overpass(payload: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
