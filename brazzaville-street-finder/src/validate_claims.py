@@ -19,28 +19,34 @@ REQUIRED = {
 VALID_STATUSES = {"pending", "accepted", "rejected", "needs_review"}
 
 
-def read_csv(path: Path) -> list[dict[str, str]]:
+def read_csv(path: Path, required_columns: set[str] | None = None) -> list[dict[str, str]]:
+    """Read UTF-8/Excel CSV and reject malformed or incomplete headers."""
     with path.open(newline="", encoding="utf-8-sig") as handle:
-        return list(csv.DictReader(handle))
+        reader = csv.DictReader(handle)
+        headers = set(reader.fieldnames or [])
+        missing = (required_columns or set()) - headers
+        if missing:
+            raise ValueError(f"{path}: colonnes absentes: {', '.join(sorted(missing))}")
+        return list(reader)
 
 
 def validate(roads: list[dict[str, str]], claims: list[dict[str, str]]) -> list[str]:
     errors: list[str] = []
-    road_ids = {row.get("osm_id", "").strip() for row in roads}
+    road_ids = {str(row.get("osm_id", "")).strip() for row in roads}
     seen: set[tuple[str, str]] = set()
 
     for line, claim in enumerate(claims, start=2):
-        missing = [key for key in REQUIRED if key not in claim]
+        missing = REQUIRED - set(claim)
         if missing:
             errors.append(f"Ligne {line}: colonnes absentes: {', '.join(sorted(missing))}")
             continue
 
-        name = claim["proposed_name"].strip()
-        way_id = claim["osm_way_id"].strip()
-        status = claim["review_status"].strip().lower()
-        evidence = claim["evidence_url_or_file"].strip()
-        title = claim["evidence_title"].strip()
-        location = claim["location_description"].strip()
+        name = (claim.get("proposed_name") or "").strip()
+        way_id = (claim.get("osm_way_id") or "").strip()
+        status = (claim.get("review_status") or "").strip().lower()
+        evidence = (claim.get("evidence_url_or_file") or "").strip()
+        title = (claim.get("evidence_title") or "").strip()
+        location = (claim.get("location_description") or "").strip()
         key = (way_id, name.casefold())
 
         if not name:
@@ -54,17 +60,20 @@ def validate(roads: list[dict[str, str]], claims: list[dict[str, str]]) -> list[
         seen.add(key)
 
         try:
-            confidence = float(claim["confidence"])
+            confidence = float(claim.get("confidence", ""))
             if not 0 <= confidence <= 1:
                 raise ValueError
         except (TypeError, ValueError):
             errors.append(f"Ligne {line}: confidence doit être un nombre entre 0 et 1.")
 
-        if status == "accepted" and not all((evidence, title, location)):
-            errors.append(
-                f"Ligne {line}: une proposition acceptée doit avoir une preuve, "
-                "un titre de preuve et une description de localisation."
-            )
+        if status == "accepted":
+            if not claim.get("evidence_type", "").strip():
+                errors.append(f"Ligne {line}: une proposition acceptée doit préciser evidence_type.")
+            if not all((evidence, title, location)):
+                errors.append(
+                    f"Ligne {line}: une proposition acceptée doit avoir une preuve, "
+                    "un titre de preuve et une description de localisation."
+                )
     return errors
 
 
@@ -76,13 +85,22 @@ def main() -> None:
 
     if not args.roads.exists() or not args.claims.exists():
         parser.error("Fichiers manquants. Exécutez d'abord src.collect_sources.")
-    errors = validate(read_csv(args.roads), read_csv(args.claims))
+    try:
+        roads = read_csv(args.roads, {"osm_id"})
+        claims = read_csv(args.claims, REQUIRED)
+    except (OSError, ValueError, csv.Error) as exc:
+        parser.error(str(exc))
+
+    errors = validate(roads, claims)
     if errors:
         print("Validation: échec")
         for error in errors:
             print(f"- {error}")
         raise SystemExit(1)
-    print("Validation: structure correcte. Les décisions de nommage restent à vérifier humainement.")
+    print(
+        f"Validation: structure correcte ({len(claims)} proposition(s)). "
+        "Les décisions de nommage restent à vérifier humainement."
+    )
 
 
 if __name__ == "__main__":
