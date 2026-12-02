@@ -1,4 +1,3 @@
-import csv
 import tempfile
 import unittest
 from pathlib import Path
@@ -50,13 +49,13 @@ class ValidateClaimsTests(unittest.TestCase):
     def test_csv_reader_checks_headers_even_when_no_rows(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "claims.csv"
-            path.write_text(",".join(sorted(REQUIRED)) + "\\n", encoding="utf-8")
+            path.write_text(",".join(sorted(REQUIRED)) + "\n", encoding="utf-8")
             self.assertEqual(read_csv(path, REQUIRED), [])
 
     def test_csv_reader_rejects_missing_headers(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "claims.csv"
-            path.write_text("proposed_name,osm_way_id\\n", encoding="utf-8")
+            path.write_text("proposed_name,osm_way_id\n", encoding="utf-8")
             with self.assertRaises(ValueError):
                 read_csv(path, REQUIRED)
 
