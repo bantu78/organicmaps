@@ -1,18 +1,145 @@
 #!/usr/bin/env python3
 """Download existing road ways for Brazzaville from Overpass."""
 from __future__ import annotations
-import argparse, csv, json, time
+
+import argparse
+import csv
+import json
+import time
 from pathlib import Path
+from typing import Any
+
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
-OVERPASS = "https://overpass-api.de/api/interpreter"
-QUERY = r'''[out:json][timeout:180];
-area["name"="Brazzaville"]["admin_level"~"[456]"]->.a;
+OVERPASS_ENDPOINTS = (
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+)
+# Keep the boundary selection narrow. Do not silently combine several
+# administrative areas that happen to share the name Brazzaville.
+QUERY = r"""[out:json][timeout:180];
+area["name"="Brazzaville"]["boundary"="administrative"]["admin_level"="6"]->.city;
 (
-  way["highway"](area.a);
+  way["highway"](area.city);
 );
-out geom tags;'''
+out geom tags;"""
+
+FIELDS = ["osm_id", "name", "ref", "highway", "surface", "source", "all_tags"]
+
+
+def parse_overpass(payload: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Convert an Overpass response to rows and GeoJSON features."""
+    elements = payload.get("elements")
+    if not isinstance(elements, list):
+        raise ValueError("Réponse Overpass invalide : champ 'elements' absent ou incorrect.")
+
+    rows: list[dict[str, Any]] = []
+    features: list[dict[str, Any]] = []
+    for element in elements:
+        if not isinstance(element, dict) or element.get("type") != "way":
+            continue
+        geometry = element.get("geometry")
+        if not isinstance(geometry, list) or len(geometry) < 2:
+            continue
+        try:
+            coordinates = [[float(point["lon"]), float(point["lat"])] for point in geometry]
+            osm_id = str(element["id"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError(f"Géométrie ou identifiant invalide pour une voie : {exc}") from exc
+
+        tags = element.get("tags") or {}
+        if not isinstance(tags, dict):
+            raise ValueError(f"Tags invalides pour way/{osm_id}.")
+        props = {
+            "osm_id": osm_id,
+            "name": tags.get("name", ""),
+            "ref": tags.get("ref", ""),
+            "highway": tags.get("highway", ""),
+            "surface": tags.get("surface", ""),
+            "source": tags.get("source", ""),
+            "all_tags": json.dumps(tags, ensure_ascii=False, sort_keys=True),
+        }
+        rows.append(props)
+        features.append({
+            "type": "Feature",
+            "id": f"way/{osm_id}",
+            "geometry": {"type": "LineString", "coordinates": coordinates},
+            "properties": props,
+        })
+    return rows, features
+
+
+def download_overpass(session: requests.Session | None = None) -> tuple[dict[str, Any], str]:
+    """Try configured Overpass instances and fail with useful diagnostics."""
+    client = session or requests.Session()
+    errors: list[str] = []
+    headers = {"User-Agent": "BrazzavilleStreetFinder/0.2 (open-data research tool)"}
+    for endpoint in OVERPASS_ENDPOINTS:
+        for attempt in range(2):
+            try:
+                response = client.post(endpoint, data={"data": QUERY}, timeout=(20, 240), headers=headers)
+                response.raise_for_status()
+                payload = response.json()
+                if not isinstance(payload, dict) or not isinstance(payload.get("elements"), list):
+                    raise ValueError("réponse JSON sans liste 'elements'")
+                return payload, endpoint
+            except (requests.RequestException, ValueError) as exc:
+                errors.append(f"{endpoint} (essai {attempt + 1}) : {exc}")
+                if attempt == 0:
+                    time.sleep(2)
+    raise RuntimeError("Tous les serveurs Overpass ont échoué :\n- " + "\n- ".join(errors))
+
+
+def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]], endpoint: str) -> None:
+    roads_dir = ROOT / "data" / "roads"
+    results_dir = ROOT / "data" / "results"
+    evidence_dir = ROOT / "data" / "evidence"
+    for folder in (roads_dir, results_dir, evidence_dir):
+        folder.mkdir(parents=True, exist_ok=True)
+
+    unnamed = [row for row in rows if not str(row.get("name", "")).strip()]
+    geojson = {
+        "type": "FeatureCollection",
+        "name": "Brazzaville roads (OSM/Overpass)",
+        "features": features,
+    }
+    (roads_dir / "brazzaville_roads.geojson").write_text(
+        json.dumps(geojson, ensure_ascii=False), encoding="utf-8"
+    )
+    for path, data in (
+        (roads_dir / "brazzaville_roads.csv", rows),
+        (results_dir / "unnamed_roads.csv", unnamed),
+    ):
+        with path.open("w", newline="", encoding="utf-8-sig") as handle:
+            writer = csv.DictWriter(handle, fieldnames=FIELDS)
+            writer.writeheader()
+            writer.writerows(data)
+
+    metadata = {
+        "source": "OpenStreetMap via Overpass API",
+        "endpoint": endpoint,
+        "query": QUERY,
+        "retrieved_unix": int(time.time()),
+        "ways_total": len(rows),
+        "ways_without_name": len(unnamed),
+        "note": "OSM tags are not proof of official street names.",
+    }
+    (roads_dir / "source_metadata.json").write_text(
+        json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+
+    template = evidence_dir / "claims_template.csv"
+    if not template.exists():
+        with template.open("w", newline="", encoding="utf-8-sig") as handle:
+            writer = csv.writer(handle)
+            writer.writerow([
+                "proposed_name", "osm_way_id", "evidence_type", "evidence_title",
+                "evidence_url_or_file", "location_description", "confidence",
+                "review_status", "review_notes",
+            ])
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
@@ -20,48 +147,22 @@ def main() -> None:
     args = parser.parse_args()
     if args.city.lower() not in {"brazzaville", "brazzaville, congo"}:
         parser.error("Pour le moment, seule Brazzaville est configurée.")
-    roads_dir = ROOT / "data" / "roads"
-    results_dir = ROOT / "data" / "results"
-    evidence_dir = ROOT / "data" / "evidence"
-    for folder in (roads_dir, results_dir, evidence_dir): folder.mkdir(parents=True, exist_ok=True)
-    print("Téléchargement des voies existantes depuis Overpass…")
-    response = requests.post(OVERPASS, data={"data": QUERY}, timeout=240,
-                             headers={"User-Agent": "BrazzavilleStreetFinder/0.1 (research tool)"})
-    response.raise_for_status()
-    payload = response.json()
-    features, rows, unnamed = [], [], []
-    for element in payload.get("elements", []):
-        if element.get("type") != "way": continue
-        tags = element.get("tags", {})
-        geometry = element.get("geometry", [])
-        if len(geometry) < 2: continue
-        coords = [[p["lon"], p["lat"]] for p in geometry]
-        props = {"osm_id": element["id"], "name": tags.get("name", ""),
-                 "ref": tags.get("ref", ""), "highway": tags.get("highway", ""),
-                 "surface": tags.get("surface", ""), "source": tags.get("source", ""),
-                 "all_tags": json.dumps(tags, ensure_ascii=False)}
-        features.append({"type":"Feature", "id":f"way/{element['id']}",
-                         "geometry":{"type":"LineString", "coordinates":coords},
-                         "properties":props})
-        rows.append(props)
-        if not props["name"]: unnamed.append(props)
-    geojson = {"type":"FeatureCollection", "name":"Brazzaville roads (OSM/Overpass)", "features":features}
-    (roads_dir / "brazzaville_roads.geojson").write_text(json.dumps(geojson, ensure_ascii=False), encoding="utf-8")
-    fields = ["osm_id", "name", "ref", "highway", "surface", "source", "all_tags"]
-    for path, data in [(roads_dir/"brazzaville_roads.csv", rows), (results_dir/"unnamed_roads.csv", unnamed)]:
-        with path.open("w", newline="", encoding="utf-8-sig") as f:
-            writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(data)
-    metadata = {"source":"OpenStreetMap via Overpass API", "endpoint":OVERPASS,
-                "query":QUERY, "retrieved_unix":int(time.time()),
-                "ways_total":len(rows), "ways_without_name":len(unnamed),
-                "note":"OSM tags are not proof of official street names."}
-    (roads_dir/"source_metadata.json").write_text(json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8")
-    template = evidence_dir/"claims_template.csv"
-    if not template.exists():
-        with template.open("w", newline="", encoding="utf-8-sig") as f:
-            w=csv.writer(f); w.writerow(["proposed_name","osm_way_id","evidence_type","evidence_title","evidence_url_or_file","location_description","confidence","review_status","review_notes"])
-    print(f"Terminé : {len(rows)} segments ; {len(unnamed)} sans nom.")
-    print(f"GeoJSON : {roads_dir/'brazzaville_roads.geojson'}")
-    print(f"CSV sans nom : {results_dir/'unnamed_roads.csv'}")
 
-if __name__ == "__main__": main()
+    print("Téléchargement des voies existantes depuis Overpass…")
+    payload, endpoint = download_overpass()
+    rows, features = parse_overpass(payload)
+    if not rows:
+        raise SystemExit(
+            "Aucune voie retournée. La limite administrative sélectionnée (admin_level=6) "
+            "doit être vérifiée avant toute collecte."
+        )
+    write_outputs(rows, features, endpoint)
+    unnamed_count = sum(not str(row.get("name", "")).strip() for row in rows)
+    print(f"Terminé : {len(rows)} segments ; {unnamed_count} sans nom.")
+    print(f"Serveur utilisé : {endpoint}")
+    print(f"GeoJSON : {ROOT / 'data/roads/brazzaville_roads.geojson'}")
+    print(f"CSV sans nom : {ROOT / 'data/results/unnamed_roads.csv'}")
+
+
+if __name__ == "__main__":
+    main()
