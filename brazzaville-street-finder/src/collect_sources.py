@@ -30,7 +30,7 @@ out geom tags;"""
 
 FIELDS = ["osm_id", "name", "name_fr", "official_name", "alt_name", "loc_name", "old_name", "ref", "highway", "surface", "source", "all_tags"]
 
-NAME_FIELDS = ("name", "name_fr", "official_name", "alt_name", "loc_name", "old_name", "ref")
+NAME_FIELDS = ("name", "name_fr", "official_name", "alt_name", "loc_name", "old_name")
 
 
 def has_usable_name(tags: dict[str, Any]) -> bool:
@@ -144,6 +144,7 @@ def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]], en
         "retrieved_unix": int(time.time()),
         "ways_total": len(rows),
         "ways_without_name": len(unnamed),
+        "unnamed_criteria": "No non-empty value in name, name:fr, official_name, alt_name, loc_name or old_name; ref alone is not a street name.",
         "note": "OSM tags are not proof of official street names.",
     }
     (roads_dir / "source_metadata.json").write_text(
