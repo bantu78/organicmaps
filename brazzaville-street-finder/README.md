@@ -61,6 +61,15 @@ Un nom n'est proposé pour un segment que si une preuve relie le nom à sa posit
 
 OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
 
+### Première source toponymique historique : Atlas de Brazzaville
+
+Le répertoire de l'Atlas de Brazzaville de Roland Devauges (ORSTOM, édition 1984) contient un répertoire alphabétique des voies et lieux-dits, des noms actuels et anciens tels qu'identifiés à l'époque, ainsi que des repères cartographiques. Le texte précise que certaines appellations proviennent d'enquêtes directes et peuvent ne pas figurer au cadastre. Il avertit aussi que des noms peuvent être incertains, rapidement périmés ou attribués de façon ambiguë. Cette source est donc une piste historique à confronter aux géométries et aux preuves contemporaines, jamais une autorisation de renommer automatiquement une voie.
+
+- Document : [Atlas de Brazzaville — Roland Devauges, ORSTOM (1984)](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_6/Tra_d_cm/22053.pdf)
+- Schéma directeur d'urbanisme : [Brazzaville — SDU 2016](https://www.unicongo.cg/wp-content/uploads/2024/10/Schemas-Directeurs-dUrbanisme-de-Brazzaville.pdf)
+- Les références, dates, usages et limites des sources sont consignés dans `data/evidence/source_catalog.csv`.
+- Exemple de piste : le répertoire historique mentionne « Paul Kamba r. » ; sa position actuelle doit encore être vérifiée avant toute association à un segment OSM.
+
 ## Exhaustivité de la collecte des voies
 
 La requête utilise `way["highway"](area.city)` sans filtrer les valeurs
