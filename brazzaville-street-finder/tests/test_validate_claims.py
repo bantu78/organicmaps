@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.collect_sources import CITY_ADMIN_LEVEL, CITY_BOUNDARY_RELATION_ID, QUERY, parse_overpass
+from src.collect_sources import CITY_ADMIN_LEVEL, CITY_BOUNDARY_RELATION_ID, QUERY, has_usable_name, parse_overpass
 from src.validate_claims import REQUIRED, read_csv, validate
 
 
@@ -61,6 +61,14 @@ class ValidateClaimsTests(unittest.TestCase):
 
 
 class OverpassParsingTests(unittest.TestCase):
+    def test_recognizes_alternate_name_fields_as_named(self):
+        for field in ("name", "name_fr", "official_name", "alt_name", "loc_name", "old_name", "ref"):
+            with self.subTest(field=field):
+                self.assertTrue(has_usable_name({field: "Rue Exemple"}))
+
+    def test_blank_name_fields_remain_unnamed(self):
+        self.assertFalse(has_usable_name({"name": " ", "name_fr": "", "official_name": ""}))
+
     def test_query_uses_verified_commune_relation_not_guessed_admin_level(self):
         self.assertEqual(CITY_BOUNDARY_RELATION_ID, 16370691)
         self.assertEqual(CITY_ADMIN_LEVEL, "5")
