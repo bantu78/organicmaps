@@ -28,7 +28,7 @@ relation({CITY_BOUNDARY_RELATION_ID})->.boundary;
 way["highway"](area.city);
 out geom tags;"""
 
-FIELDS = ["osm_id", "name", "ref", "highway", "surface", "source", "all_tags"]
+FIELDS = ["osm_id", "name", "name_fr", "official_name", "alt_name", "loc_name", "old_name", "ref", "highway", "surface", "source", "all_tags"]
 
 
 def parse_overpass(payload: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
@@ -57,6 +57,11 @@ def parse_overpass(payload: dict[str, Any]) -> tuple[list[dict[str, Any]], list[
         props = {
             "osm_id": osm_id,
             "name": tags.get("name", ""),
+            "name_fr": tags.get("name:fr", ""),
+            "official_name": tags.get("official_name", ""),
+            "alt_name": tags.get("alt_name", ""),
+            "loc_name": tags.get("loc_name", ""),
+            "old_name": tags.get("old_name", ""),
             "ref": tags.get("ref", ""),
             "highway": tags.get("highway", ""),
             "surface": tags.get("surface", ""),
