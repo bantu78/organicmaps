@@ -30,6 +30,13 @@ out geom tags;"""
 
 FIELDS = ["osm_id", "name", "name_fr", "official_name", "alt_name", "loc_name", "old_name", "ref", "highway", "surface", "source", "all_tags"]
 
+NAME_TAGS = ("name", "name:fr", "official_name", "alt_name", "loc_name", "old_name", "ref")
+
+
+def has_usable_name(tags: dict[str, Any]) -> bool:
+    """Return whether an OSM way has any usable primary or alternate name/reference."""
+    return any(str(tags.get(key, "")).strip() for key in NAME_TAGS)
+
 
 def parse_overpass(payload: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Convert an Overpass response to rows and GeoJSON features."""
@@ -106,7 +113,7 @@ def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]], en
     for folder in (roads_dir, results_dir, evidence_dir):
         folder.mkdir(parents=True, exist_ok=True)
 
-    unnamed = [row for row in rows if not str(row.get("name", "")).strip()]
+    unnamed = [row for row in rows if not has_usable_name({key: row.get(key, "") for key in NAME_TAGS})]
     geojson = {
         "type": "FeatureCollection",
         "name": "Brazzaville roads (OSM/Overpass)",
@@ -173,7 +180,7 @@ def main() -> None:
             "Vérifier la relation et la disponibilité de la zone Overpass."
         )
     write_outputs(rows, features, endpoint)
-    unnamed_count = sum(not str(row.get("name", "")).strip() for row in rows)
+    unnamed_count = sum(not has_usable_name({key: row.get(key, "") for key in NAME_TAGS}) for row in rows)
     print(f"Terminé : {len(rows)} segments ; {unnamed_count} sans nom.")
     print(f"Serveur utilisé : {endpoint}")
     print(f"GeoJSON : {ROOT / 'data/roads/brazzaville_roads.geojson'}")
