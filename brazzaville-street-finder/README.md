@@ -21,12 +21,23 @@ python -m src.collect_sources --city brazzaville
 
 Le collecteur utilise Overpass API et nécessite une connexion Internet. Il ne modifie aucune donnée OSM ni Organic Maps.
 
+Après la collecte, contrôlez le registre de preuves et lancez les tests :
+
+```bash
+python -m src.validate_claims
+python -m unittest discover -s tests -v
+```
+
 ## Sorties
 
 - `data/roads/brazzaville_roads.geojson` : segments routiers existants.
 - `data/roads/brazzaville_roads.csv` : attributs et identifiants.
 - `data/results/unnamed_roads.csv` : segments sans nom.
 - `data/evidence/claims_template.csv` : registre vide des preuves à compléter.
+
+## Validation des noms
+
+Chaque proposition doit pointer vers un identifiant de segment OSM existant. Le statut `accepted` exige une preuve traçable, son titre et une description de localisation. Le validateur contrôle la structure et la cohérence des références ; il ne certifie pas l'authenticité de la preuve et ne modifie jamais les noms de la carte.
 
 ## Règle de validation
 
