@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Validate the normalized street/locality/evidence registry."""
+from __future__ import annotations
+
+import argparse
+import csv
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REGISTRY = ROOT / "data" / "registry"
+
+
+def read_csv(path: Path, required: set[str]) -> list[dict[str, str]]:
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        missing = required - set(reader.fieldnames or [])
+        if missing:
+            raise ValueError(f"{path.name}: colonnes manquantes: {', '.join(sorted(missing))}")
+        return list(reader)
+
+
+def validate_registry(registry_dir: Path = REGISTRY) -> list[str]:
+    errors: list[str] = []
+    try:
+        streets = read_csv(registry_dir / "streets.csv", {"street_id", "name", "identity_status"})
+        segments = read_csv(registry_dir / "street_segments.csv", {"segment_id", "street_id", "sequence", "osm_way_id"})
+        localities = read_csv(registry_dir / "street_localities.csv", {"street_id", "locality_name", "relationship", "evidence_id"})
+        evidence = read_csv(registry_dir / "street_evidence.csv", {"evidence_id", "evidence_type", "claim_scope"})
+    except (OSError, ValueError) as exc:
+        return [str(exc)]
+
+    street_ids = [row["street_id"].strip() for row in streets]
+    evidence_ids = [row["evidence_id"].strip() for row in evidence]
+    segment_ids = [row["segment_id"].strip() for row in segments]
+    for label, values in (("street_id", street_ids), ("evidence_id", evidence_ids), ("segment_id", segment_ids)):
+        duplicates = sorted(value for value in set(values) if value and values.count(value) > 1)
+        if duplicates:
+            errors.append(f"{label} dupliqué(s): {', '.join(duplicates)}")
+
+    known_streets = {value for value in street_ids if value}
+    known_evidence = {value for value in evidence_ids if value}
+    for row in segments:
+        sid = row["street_id"].strip()
+        if sid not in known_streets:
+            errors.append(f"Tronçon {row['segment_id']}: street_id inconnu '{sid}'.")
+        # Empty OSM IDs are intentionally allowed until geometry is verified.
+        if row["osm_way_id"].strip() and not row["osm_way_id"].strip().isdigit():
+            errors.append(f"Tronçon {row['segment_id']}: osm_way_id doit être numérique ou vide.")
+    for row in localities:
+        sid, eid = row["street_id"].strip(), row["evidence_id"].strip()
+        if sid not in known_streets:
+            errors.append(f"Quartier '{row['locality_name']}': street_id inconnu '{sid}'.")
+        if eid not in known_evidence:
+            errors.append(f"Quartier '{row['locality_name']}': evidence_id inconnu '{eid}'.")
+        if row["relationship"].strip() not in {"traverses", "borders", "nearby"}:
+            errors.append(f"Relation territoriale invalide: '{row['relationship']}'.")
+    return errors
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--registry-dir", type=Path, default=REGISTRY)
+    args = parser.parse_args()
+    errors = validate_registry(args.registry_dir)
+    if errors:
+        print("REGISTRE INVALIDE")
+        for error in errors:
+            print(f"- {error}")
+        raise SystemExit(1)
+    print("Registre des rues valide : identifiants et références cohérents.")
+
+
+if __name__ == "__main__":
+    main()
