@@ -146,7 +146,8 @@ def write_outputs(
     command: list[str],
 ) -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
-    if any(output_dir.iterdir()):
+    existing = [path for path in output_dir.iterdir() if path != raw_geojson]
+    if existing:
         raise FileExistsError(f"Refusing to overwrite non-empty output directory: {output_dir}")
     roads_dir = output_dir / "roads"
     roads_dir.mkdir(parents=True)
