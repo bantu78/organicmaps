@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import sys
 import time
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -213,16 +214,18 @@ def main() -> None:
     if output_dir.exists() and any(output_dir.iterdir()):
         raise SystemExit(f"Refusing to overwrite non-empty output directory: {output_dir}")
     output_dir.mkdir(parents=True, exist_ok=True)
-    raw_path = output_dir / "overture_download.geojson"
     print(f"Collecting Overture Transportation segments for bbox {bbox}…")
-    command = run_overture_cli(bbox, raw_path)
-    payload = json.loads(raw_path.read_text(encoding="utf-8"))
-    rows, features = parse_feature_collection(payload)
-    if not features:
-        raise ValueError("Overture returned zero segment features for this bbox.")
-    write_outputs(rows, features, raw_path, output_dir, bbox, command)
-    # The untouched download is now preserved under roads/; remove only the temporary file.
-    raw_path.unlink()
+    # Keep the CLI's temporary download outside the final output directory.
+    # The CLI may create parent directories/files itself; isolating staging avoids
+    # confusing those temporary files with user data protected by overwrite checks.
+    with tempfile.TemporaryDirectory(prefix="overture-brazzaville-") as staging:
+        raw_path = Path(staging) / "overture_download.geojson"
+        command = run_overture_cli(bbox, raw_path)
+        payload = json.loads(raw_path.read_text(encoding="utf-8"))
+        rows, features = parse_feature_collection(payload)
+        if not features:
+            raise ValueError("Overture returned zero segment features for this bbox.")
+        write_outputs(rows, features, raw_path, output_dir, bbox, command)
     print(f"Done: {len(features)} Overture segments; {len([r for r in rows if r['primary_name'] or r['common_names'] != '[]'])} named.")
     print(f"Output: {output_dir}")
 
