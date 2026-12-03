@@ -1,0 +1,6 @@
+street_id,locality_name,relationship,evidence_id,review_status,notes
+ST-BZV-0001,Moungali,traverses,E-LOCAL-0001,reported,"Adresse témoin : 03 rue Bomitaba, croisement avenue Maya-Maya."
+ST-BZV-0001,Poto-Poto 2,traverses,E-LOCAL-0001,reported,"La rue se prolonge jusqu'à Poto-Poto 2 selon témoignage local."
+ST-BZV-0002,Moungali,traverses,E-LOCAL-0002,reported,"Quartier traversé selon témoignage local."
+ST-BZV-0002,Poto-Poto 2,traverses,E-LOCAL-0002,reported,"Quartier traversé selon témoignage local."
+ST-BZV-0002,Ouenze,traverses,E-LOCAL-0002,reported,"Quartier traversé selon témoignage local."
