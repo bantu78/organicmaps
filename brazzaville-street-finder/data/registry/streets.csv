@@ -636,3 +636,4 @@
 "ST-BZV-0635","Boulevard du Général de Gaulle","","","candidate","Google Maps second-pass Bacongo label; boulevard form distinct from Avenue du Général de Gaulle."
 "ST-BZV-0636","Avenue des Écoles","","","candidate","Google Maps second-pass Bacongo label; separate candidate from similarly named Avenue des Écoles in other districts only after spatial validation."
 "ST-BZV-0637","Rue Joachim Louanianga","","","candidate","Google Maps second-pass Bacongo label; keep distinct from Rue Louinianga in Makélékélé pending geometry."
+"ST-BZV-0638","Rue Vika","","","candidate","Official SGG Arrêté n° 14779/2023 address: 01 rue Vika, quartier Moukondo, arrondissement 4 Moungali. Address anchor only; geometry not established."
