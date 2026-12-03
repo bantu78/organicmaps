@@ -184,3 +184,5 @@ Les recherches Google Maps de décembre 2026 ont révélé que les épingles de 
 
 
 Dernière exécution de collecte : déclenchée par le commit de lancement du pipeline de recherche ; consulter l'onglet Actions et l'artefact pour le résultat exact.
+
+<!-- Automated CI collection trigger: [collect-roads] -->
