@@ -1,0 +1,6 @@
+osm_way_id,osm_name,overture_name,osm_highway,overture_segment_count,osm_source_record_refs,review_status,review_note
+31876277,Route du Djoué,Pont du Djoué,primary,1,w31876277@7,name_conflict_review_required,Keep both source labels; do not overwrite either name.
+92734709,Avenue de la Patte d'Oie,Boulevard Alfred Raôul,residential,1,w92734709@8,name_conflict_review_required,Keep both source labels; do not overwrite either name.
+422526963,Pont du Centenaire,Boulevard Alfred Raôul,primary,1,w422526963@5,name_conflict_review_required,Keep both source labels; do not overwrite either name.
+422527000,Pont du Centenaire,Boulevard Alfred Raôul,primary,1,w422527000@5,name_conflict_review_required,Keep both source labels; do not overwrite either name.
+1381845094,Avenue du Cardinal Émile Biayenda (ex Avenue du Maréchal Foch),Avenue du Cardinal Émile Biayenda,residential,1,w1381845094@1,name_conflict_review_required,Keep both source labels; do not overwrite either name.
