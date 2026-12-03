@@ -52,7 +52,7 @@ def validate_registry(registry_dir: Path = REGISTRY) -> list[str]:
             errors.append(f"Quartier '{row['locality_name']}': street_id inconnu '{sid}'.")
         if eid not in known_evidence:
             errors.append(f"Quartier '{row['locality_name']}': evidence_id inconnu '{eid}'.")
-        if row["relationship"].strip() not in {"traverses", "borders", "nearby"}:
+        if row["relationship"].strip() not in {"traverses", "borders", "nearby", "address_anchor_in"}:
             errors.append(f"Relation territoriale invalide: '{row['relationship']}'.")
     return errors
 
