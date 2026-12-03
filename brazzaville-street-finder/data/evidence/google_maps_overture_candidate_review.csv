@@ -1,0 +1,22 @@
+overture_candidate,google_maps_status,google_maps_displayed_label,locality,interpretation,review_date,source_method
+Avenue Général Moigny,not_found,,,No exact road label or direct road result observed in targeted Google Maps search,2026-12-03,Targeted Google Maps visual search
+Avenue Mayama,not_found,,,No direct road result; unrelated results only,2026-12-03,Targeted Google Maps visual search
+Avenue Ntembé,ambiguous,Rue Mayama,"Brazzaville, Republic of the Congo",Different displayed street name; do not equate with Avenue Ntembé,2026-12-03,Targeted Google Maps visual search
+Avenue de la Frontière,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Avenue de la Météo,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Avenue du Marché,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Boulevard Alfred Raôul,visible,Bd Alfred Raôul,Brazzaville,Displayed as a road label/result,2026-12-03,Targeted Google Maps visual search
+Contour des Ecoles,ambiguous,Avenue des Écoles,Brazzaville,Only a different suggested name; no exact direct road entity observed,2026-12-03,Targeted Google Maps visual search
+Rue Bangala,ambiguous,Avenue Bangala,Brazzaville,Related name visible but road type differs; preserve as possible alias/name conflict,2026-12-03,Targeted Google Maps visual search
+Rue Biza,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Rue Madzoua,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Rue Massoukou Brazzaville,visible,Rue massoukou Brazzaville,Brazzaville,Displayed as a road label/result,2026-12-03,Targeted Google Maps visual search
+Rue Mbokos,ambiguous,rue Mbokos,Brazzaville,Name appears only in business addresses; not verified as a road feature,2026-12-03,Targeted Google Maps visual search
+Rue Mouali,ambiguous,54 Rue Mouali,Brazzaville,Appears in a church address only; not verified as a road feature,2026-12-03,Targeted Google Maps visual search
+Rue Mère Essengo Joséphine,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Rue Ngafoula,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Rue Père Dréan,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Rue des Balaris,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
+Rue du 5 Février,visible,Av. du 5 Février,Brazzaville,Displayed road label with abbreviated avenue type; candidate street name matches,2026-12-03,Targeted Google Maps visual search
+Vieux Pont du Djoué,landmark_only,Pont du Djoué / Route du Djoué,Brazzaville,Bridge/landmark result; do not register as a street based on this result,2026-12-03,Targeted Google Maps visual search
+rue école,not_found,,,No exact road label or direct road result observed,2026-12-03,Targeted Google Maps visual search
