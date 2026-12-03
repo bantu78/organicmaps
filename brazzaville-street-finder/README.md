@@ -287,12 +287,12 @@ Artefact de la collecte : [résultats et rapports GitHub Actions](https://github
 
 ## État de l'inventaire — 3 décembre 2026
 
-Le registre normalisé contient actuellement **604 entrées** : 2 au statut `reported` et 602 au statut `candidate`. Ce total n'est pas un décompte de rues officiellement confirmées. Les identités candidates doivent encore être examinées, rapprochées des géométries et corroborées.
+Le registre normalisé contient actuellement **620 entrées** : 2 au statut `reported` et 618 au statut `candidate`. Ce total n'est pas un décompte de rues officiellement confirmées. Les identités candidates doivent encore être examinées, rapprochées des géométries et corroborées.
 
 ### Sources intégrées
 - **OpenAlfa** : 488 noms uniques extraits ; 444 libellés à préfixe routier explicite ont été examinés. Après comparaison normalisée, 320 nouveaux candidats ont été ajoutés. OpenAlfa est vraisemblablement dérivé d'OSM et ne constitue pas une corroboration indépendante.
 - **Go2Congo** : 148 fiches d'entreprises extraites sur six pages de la catégorie Brazzaville ; 100 comportaient une adresse de type routier. 14 nouveaux candidats propres ont été intégrés après contrôle ; les formes ambiguës restent dans une file de revue.
-- **ARMP** : 52 lignes d'entreprises et 37 noms de rues distincts ont été analysés ; 2 noms supplémentaires et 37 liens d'ancrage d'adresse ont été intégrés.
+- **ARMP** : un premier lot de 52 lignes a fourni 2 noms supplémentaires et 37 liens d'adresse. L'extraction complète du répertoire BTP officiel a ensuite livré 256 adresses, 174 mentions avec localité de Brazzaville et 138 noms distincts ; 15 nouveaux candidats propres et 36 liens d'adresse ont été intégrés. 94 adresses sont tronquées ; les mentions d'autres villes ou de portée géographique incertaine restent en revue.
 - **Journal officiel / SGG** : 7 documents officiels de 2023 et 2025 ont apporté des adresses pour Rue Malafou, Rue des Amateurs, Rue Moukoukoulou, Rue Mbochis, Rue Mbochi et Rue Mbiémo. Trois candidats ont été ajoutés ; les adresses officielles servent d'ancrages, pas de géométries.
 - **Google Maps** : 134 observations de libellés routiers dans des fenêtres visuelles échantillonnées sur les 9 arrondissements. Les observations se recoupent parfois entre secteurs et ne représentent pas 134 rues uniques.
 
@@ -305,10 +305,10 @@ Le registre normalisé contient actuellement **604 entrées** : 2 au statut `rep
 | Poto-Poto | 22 | Partielle |
 | Moungali | 17 | Partielle |
 | Ouenzé | 13 | Partielle |
-| Talangaï | 2 | Partielle |
+| Talangaï | 4 | Partielle |
 | Mfilou | 35 | Partielle |
-| Madibou | 10 | Partielle |
-| Djiri | 1 | Partielle |
+| Madibou | 12 | Partielle |
+| Djiri | 6 | Partielle |
 
 Les zones non étiquetées ou non parcourues sur Google Maps restent inconnues. Une rue affichée dans un viewport n'est qu'un candidat cartographique ; elle ne prouve ni l'officialité, ni l'étendue du tracé, ni la limite exacte de l'arrondissement. Les noms tronqués et variantes d'orthographe restent en revue.
 
