@@ -1,0 +1,22 @@
+overture_candidate,google_maps_status,displayed_result,locality,evidence_interpretation,registry_action
+Avenue Général Moigny,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Avenue Mayama,not_found,,,No direct road label/result; unrelated search results excluded.,keep_candidate_unconfirmed
+Avenue Ntembé,ambiguous,Rue Mayama,Brazzaville,Displayed name differs from candidate; no identity/alias inference.,keep_candidate_unconfirmed
+Avenue de la Frontière,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Avenue de la Météo,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Avenue du Marché,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Boulevard Alfred Raôul,visible_exact,Bd Alfred Raôul,Brazzaville,Clear abbreviated road-label match; spelling and abbreviation differ only in form.,retain_candidate_for_independent_confirmation
+Contour des Ecoles,ambiguous,Avenue des Écoles,Brazzaville,Only a different suggested road name; not a direct match.,keep_candidate_unconfirmed
+Rue Bangala,ambiguous,Avenue Bangala,Brazzaville,Same base name but road type differs (Rue/Avenue); do not merge without evidence.,keep_candidate_unconfirmed
+Rue Biza,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Rue Madzoua,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Rue Massoukou Brazzaville,visible_exact,Rue massoukou Brazzaville,Brazzaville,Clear direct road-label match; capitalization differs only.,retain_candidate_for_independent_confirmation
+Rue Mbokos,ambiguous,rue Mbokos in business addresses,Brazzaville,Address mentions only; no direct road entity/label confirmed.,keep_candidate_unconfirmed
+Rue Mouali,ambiguous,54 Rue Mouali (church address),Brazzaville,Address anchor at a church only; not a direct road entity/label.,keep_candidate_unconfirmed
+Rue Mère Essengo Joséphine,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Rue Ngafoula,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Rue Père Dréan,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Rue des Balaris,not_found,,,No direct road label/result returned by exact search. Not proof of non-existence.,keep_candidate_unconfirmed
+Rue du 5 Février,ambiguous,Av. du 5 Février,Brazzaville,Same base name but road type differs (Rue/Avenue); do not merge without evidence.,keep_candidate_unconfirmed
+Vieux Pont du Djoué,ambiguous,Pont du Djoué / Route du Djoué,Brazzaville,Search returns bridge/landmark and a differently named route, not a direct street match.,keep_candidate_unconfirmed
+rue école,not_found,,,Generic phrase returned no identifiable road label.,keep_candidate_unconfirmed
