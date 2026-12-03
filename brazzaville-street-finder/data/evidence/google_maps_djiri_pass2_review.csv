@@ -1,0 +1,7 @@
+"arrondissement","displayed_label","normalized_candidate","road_type","confidence","viewport","note","street_id","status"
+"Ave Marien Ngouabi","Avenue Marien Ngouabi","Avenue","medium","North","Named avenue visible","ST-BZV-0303","candidate_only"
+"Rue Ndolo","Rue Ndolo","Rue","medium","North","Named street visible","ST-BZV-0052","candidate_only"
+"Rue Itoumbi","Rue Itoumbi","Rue","medium","North","Named street visible","ST-BZV-0098","candidate_only"
+"Rue Laguë","Rue Lague","Rue","medium","North","Accent on ë confirmed","ST-BZV-0148","candidate_only"
+"242 Rue NGAMBELE","Rue Ngambele","Rue","medium","Center","House number prefix visible; name already in registry","ST-BZV-0248","candidate_only"
+"Rue Massoukou","Rue Massoukou","Rue","medium","Center","Named street near center","ST-BZV-0173","candidate_only"
