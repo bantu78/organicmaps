@@ -284,3 +284,39 @@ Artefact de la collecte : [résultats et rapports GitHub Actions](https://github
 
 
 <!-- Automated CI collection trigger: [collect-roads] -->
+
+## État de l'inventaire — 3 décembre 2026
+
+Le registre normalisé contient actuellement **597 entrées** : 2 au statut `reported` et 595 au statut `candidate`. Ce total n'est pas un décompte de rues officiellement confirmées. Les identités candidates doivent encore être examinées, rapprochées des géométries et corroborées.
+
+### Sources intégrées
+- **OpenAlfa** : 488 noms uniques extraits ; 444 libellés à préfixe routier explicite ont été examinés. Après comparaison normalisée, 320 nouveaux candidats ont été ajoutés. OpenAlfa est vraisemblablement dérivé d'OSM et ne constitue pas une corroboration indépendante.
+- **Go2Congo** : 148 fiches d'entreprises extraites sur six pages de la catégorie Brazzaville ; 100 comportaient une adresse de type routier. 14 nouveaux candidats propres ont été intégrés après contrôle ; les formes ambiguës restent dans une file de revue.
+- **ARMP** : 52 lignes d'entreprises et 37 noms de rues distincts ont été analysés ; 2 noms supplémentaires et 37 liens d'ancrage d'adresse ont été intégrés.
+- **Google Maps** : 134 observations de libellés routiers dans des fenêtres visuelles échantillonnées sur les 9 arrondissements. Les observations se recoupent parfois entre secteurs et ne représentent pas 134 rues uniques.
+
+### Couverture Google Maps par arrondissement
+
+| Arrondissement | Libellés observés | Couverture |
+| --- | ---: | --- |
+| Makélékélé | 26 | Partielle |
+| Bacongo | 21 | Partielle |
+| Poto-Poto | 13 | Partielle |
+| Moungali | 16 | Partielle |
+| Ouenzé | 10 | Partielle |
+| Talangaï | 2 | Partielle |
+| Mfilou | 35 | Partielle |
+| Madibou | 10 | Partielle |
+| Djiri | 1 | Partielle |
+
+Les zones non étiquetées ou non parcourues sur Google Maps restent inconnues. Une rue affichée dans un viewport n'est qu'un candidat cartographique ; elle ne prouve ni l'officialité, ni l'étendue du tracé, ni la limite exacte de l'arrondissement. Les noms tronqués et variantes d'orthographe restent en revue.
+
+### Fichiers de revue ajoutés
+- `data/evidence/openalfa_candidate_discovery.csv` et `docs/openalfa-index-ingestion.md`
+- `data/evidence/go2congo_brazzaville_address_records.csv` et `data/evidence/go2congo_street_mention_review.csv`
+- `data/evidence/google_maps_arrondissement_label_review.csv`
+- `data/evidence/google_maps_arrondissement_batch2_review.csv`
+- `data/evidence/google_maps_bacongo_talangai_review.csv`
+- `data/evidence/google_maps_mfilou_review.csv`
+
+Les contrôles de cohérence du registre ont été exécutés : identifiants de rues et de preuves uniques, aucune référence locale orpheline, et nombre de colonnes cohérent dans les quatre tables principales. Les contrôles CI des lots déjà terminés sont à suivre dans GitHub Actions ; les données ne doivent être considérées comme validées qu'après réussite du workflow correspondant.
