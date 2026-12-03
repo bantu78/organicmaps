@@ -63,6 +63,12 @@ jobs:
       - name: Audit collected dataset (read-only)
         if: always() && steps.collect.outcome == 'success'
         run: python -m src.audit_collection --input-dir "data/collection_runs/ci-${GITHUB_RUN_ID}"
+      - name: Build unnamed-road research inventory
+        if: steps.collect.outcome == 'success'
+        run: >-
+          python -m src.build_review_inventory
+          --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/roads/brazzaville_roads.geojson"
+          --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/unnamed_roads_research_queue.csv"
       - name: Upload collection and audit reports
         if: always()
         uses: actions/upload-artifact@v4
