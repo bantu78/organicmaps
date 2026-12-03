@@ -91,6 +91,26 @@ Le répertoire de l'Atlas de Brazzaville de Roland Devauges (ORSTOM, édition 19
 - Les références, dates, usages et limites des sources sont consignés dans `data/evidence/source_catalog.csv`.
 - Exemple de piste : le répertoire historique mentionne « Paul Kamba r. » ; sa position actuelle doit encore être vérifiée avant toute association à un segment OSM.
 
+
+## Audit automatique d'une collecte
+
+Après une collecte, le contrôle en lecture seule peut être lancé avec :
+
+```bash
+python -m src.audit_collection --input-dir data/collection_runs/<nom-de-la-collecte>
+```
+
+Le rapport `audit_report.md` et son équivalent JSON sont écrits dans le dossier
+de cette collecte. L'audit vérifie les fichiers attendus, la cohérence des
+comptages GeoJSON/CSV/métadonnées, les identifiants OSM dupliqués, les
+géométries, les coordonnées, les classes `highway` et les voies sans nom.
+Il ne modifie pas les données sources et ne prétend pas mesurer l'exhaustivité
+physique de toutes les rues de la commune.
+
+Le workflow GitHub Actions exécute aussi cet audit après une collecte
+déclenchée manuellement ou par un commit contenant `[collect-roads]`.
+Le rapport est conservé dans l'artefact de la collecte.
+
 ## Exhaustivité de la collecte des voies
 
 La requête utilise `way["highway"](area.city)` sans filtrer les valeurs
