@@ -80,3 +80,17 @@ No direct Brazzaville evidence was found in this search batch for `Avenue de la 
 ## Promotion policy
 
 Do not promote candidates to confirmed status solely from Overture or a third-party street directory. Official gazette entries and published business addresses establish address anchors; verify the street label, locality, aliases, and geometry separately. A street can have address anchors in more than one arrondissement without proving that the segments form one continuous street.
+
+## Registry update
+
+Added eight evidence-backed entries as **candidates**, not confirmed streets, in `data/registry/streets.csv`:
+- `ST-BZV-0182` Boulevard Alfred Raôul
+- `ST-BZV-0183` Rue Biza
+- `ST-BZV-0184` Rue Père Dréan
+- `ST-BZV-0185` Rue Madzoua
+- `ST-BZV-0186` Rue des Balaris
+- `ST-BZV-0187` Rue Mbokos
+- `ST-BZV-0188` Avenue Mayama (kept separate from existing Rue Mayama, `ST-BZV-0003`)
+- `ST-BZV-0189` Rue Bangala (Rue/Avenue conflict remains open)
+
+The Overture label `Rue Massoukou Brazzaville` was not added as a duplicate: the registry already contains `Rue Massoukou` (`ST-BZV-0173`). Treat the longer label as a possible variant requiring review, not an automatically accepted alias. The other three labels already in the registry are Rue Hinda, Rue Saint Paul, and Avenue Bouéta Mbongo.
