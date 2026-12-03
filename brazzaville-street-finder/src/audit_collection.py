@@ -85,8 +85,10 @@ def audit_collection(input_dir: Path) -> dict[str, Any]:
         else:
             unnamed_count += 1
 
-        geometry = feature.get("geometry") or {}
-        coords = geometry.get("coordinates") if isinstance(geometry, dict) else None
+        geometry = feature.get("geometry")
+        if not isinstance(geometry, dict):
+            geometry = {}
+        coords = geometry.get("coordinates")
         if geometry.get("type") != "LineString" or not isinstance(coords, list) or len(coords) < 2:
             invalid_geometry += 1
             continue
@@ -187,11 +189,11 @@ def audit_collection(input_dir: Path) -> dict[str, Any]:
         "",
         "## Erreurs",
         "",
-        *(f"- {item}" for item in errors) if errors else ["Aucune."],
+        *([f"- {item}" for item in errors] if errors else ["Aucune."]),
         "",
         "## Avertissements",
         "",
-        *(f"- {item}" for item in warnings) if warnings else ["Aucun."],
+        *([f"- {item}" for item in warnings] if warnings else ["Aucun."]),
         "",
         "## Limites",
         "",
