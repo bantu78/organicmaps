@@ -121,6 +121,32 @@ La source de presse de 2016 citée plus haut documente un autre repère Bomitaba
 
 Les sources et leurs limites sont dans `data/evidence/source_catalog.csv`; les affirmations sont dans `data/registry/street_evidence.csv`. Aucune fiche d'entreprise, épingle cartographique ou source secondaire ne déclenche un renommage OSM automatique.
 
+### Collecte automatique et inventaire de recherche — 3 décembre 2026
+
+La collecte CI exécutée sur la commune OSM (relation 16370691) a produit un instantané distinct dans `data/collection_runs/ci-47088458268` :
+
+- 15 657 ways routiers extraits ;
+- 1 121 segments avec un nom OSM ;
+- 14 536 segments sans nom OSM (92,84 %) ;
+- 0 identifiant OSM dupliqué, 0 géométrie invalide, 0 coordonnée invalide, 0 avertissement d'audit.
+
+L'inventaire `results/unnamed_roads_research_queue.csv` contient exactement 14 536 lignes à examiner. Il ajoute un repère spatial vers le way nommé le plus proche lorsqu'il se trouve dans le rayon défini ; ce repère ne transfère jamais le nom au segment sans nom. 7 811 lignes n'ont aucun repère nommé à moins de 500 m. Les ways restent des segments OSM, pas 14 536 rues distinctes.
+
+#### Nouvelles pistes issues du répertoire ARMP
+
+Les extraits indexés du répertoire officiel de l'ARMP fournissent des adresses d'entreprises certifiées et des noms de rues candidats dans plusieurs quartiers. Exemples particulièrement utiles :
+- Rue Lénine : 37 bis à Moungali et 187 BIS / 191 à Ouenzé ;
+- Rue Mbochis : 25 à Poto-Poto et 153 à Ouenzé ;
+- Rue de Reims : 2 à Poto-Poto et 129 au Centre-ville ;
+- Rue Franceville : une adresse à Moungali et une autre entrée à Brazzaville ;
+- Rue Mayama : 112 à Moungali ;
+- Rue Paul Kamba : 03 à Poto-Poto ;
+- Rue Mbochis, Rue Djambala, Rue Saint Anne, Rue Mbetis et d'autres noms figurent également dans le répertoire.
+
+Ces mentions sont des **ancrages d'adresses**. Elles ne prouvent pas automatiquement que la rue traverse toutes les zones intermédiaires ni que les numéros sont géolocalisés correctement. Les variantes orthographiques (ex. Lénine/LENINE, Lindzolo/Linzolo) restent à réconcilier à partir des fiches exactes. Les noms ajoutés à `streets.csv` ont le statut `candidate`, et les relations territoriales sont `address_anchor_in`, pas `traverses`.
+
+Le répertoire est consultable sur [le site officiel ARMP](https://armp.cg/services-companies.php?lang=fr). Les résultats indexés sont partiels et dynamiques : il faudra extraire les fiches une par une et éviter de considérer cette première liste comme exhaustive.
+
 ## Sources et limites
 
 OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
