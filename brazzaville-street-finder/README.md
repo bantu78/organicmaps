@@ -50,6 +50,33 @@ python -m src.validate_claims
 python -m unittest discover -s tests -v
 ```
 
+## Collecteur Overture (facultatif)
+
+Le collecteur Overture est indépendant d'Overpass et ne modifie jamais les fichiers OSM :
+
+```bash
+# Installer uv une seule fois si uvx n'est pas disponible
+python -m pip install uv
+
+# Extraire les segments Transportation dans l'emprise par défaut
+python -m src.collect_overture
+
+# Ou définir explicitement une bbox (ouest,sud,est,nord)
+python -m src.collect_overture --bbox "15.10,-4.40,15.45,-4.10"
+```
+
+Le client officiel Overture est exécuté via `uvx` et sélectionne la dernière release publiée dans le catalogue STAC. L'emprise par défaut est une enveloppe de recherche conservatrice autour de Brazzaville, **pas** une limite administrative officielle ; elle peut inclure des zones voisines et doit être vérifiée aux marges.
+
+Sorties dans `data/overture_runs/<horodatage>/` :
+- `roads/overture_segments_raw.geojson` : réponse GeoJSON brute conservée.
+- `roads/overture_segments.geojson` et `roads/overture_segments.csv` : export des segments, identifiants GERS, noms et attributs.
+- `overture_named_segments_review.csv` : segments portant au moins un nom candidat.
+- `roads/source_metadata.json` : bbox, commande, date et limites de provenance.
+
+Les champs `sources[]` Overture sont conservés. Overture intègre notamment des données OpenStreetMap : une correspondance OSM/Overture n'est donc pas une double confirmation indépendante. Ce collecteur ne réalise aucun rapprochement automatique et ne fusionne aucun nom ou tracé.
+
+Dépendance : installer `uv` (qui fournit `uvx`). Aucune dépendance Overture n'est ajoutée aux dépendances obligatoires du collecteur OSM. Les tests utilisent des GeoJSON de fixture et n'appellent pas Internet.
+
 ## Sorties
 
 Dans chaque dossier de collecte :
