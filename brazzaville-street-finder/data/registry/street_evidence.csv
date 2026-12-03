@@ -1,0 +1,3 @@
+evidence_id,evidence_type,observed_on,source_label,location_description,claim_scope,confidence,verification_status,notes
+E-LOCAL-0001,local_resident_testimony,2026-12-03,Resident familiar with the area,"03 rue Bomitaba, croisement avenue Maya-Maya, Moungali; continuation to Poto-Poto 2",street_identity_and_localities,high,reported,"Témoignage direct de l'utilisateur habitant la zone. À conserver distinct des preuves documentaires et des géométries vérifiées."
+E-LOCAL-0002,local_resident_testimony,2026-12-03,Resident familiar with the area,"Rue Lénine traversant Moungali, Poto-Poto 2 et Ouenze",street_identity_and_localities,high,reported,"Témoignage direct de l'utilisateur habitant la zone. À conserver distinct des preuves documentaires et des géométries vérifiées."
