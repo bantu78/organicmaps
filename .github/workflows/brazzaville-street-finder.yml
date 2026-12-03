@@ -64,8 +64,6 @@ jobs:
         with:
           name: brazzaville-street-finder-data
           path: |
-            brazzaville-street-finder/data/roads/
-            brazzaville-street-finder/data/results/
-            brazzaville-street-finder/data/evidence/
+            brazzaville-street-finder/data/collection_runs/
           if-no-files-found: error
           retention-days: 14
