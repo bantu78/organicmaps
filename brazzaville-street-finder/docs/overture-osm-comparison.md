@@ -45,3 +45,13 @@ The Overture source metadata in this area is overwhelmingly OpenStreetMap-derive
 ## Decision
 
 Do not bulk-add the 21 new labels to `streets.csv` yet. Review each candidate against independent documentary/address/map evidence, resolve aliases and street identity, and only then promote a candidate. Do not treat segment counts as street counts.
+
+## Targeted Google Maps follow-up
+
+A targeted exact-phrase search was performed for the 21 candidate labels not already present as exact normalized names in the 181-entry registry. This is a label-presence screen, not a complete map survey and not proof of absence.
+
+- 2 direct road-label matches: `Boulevard Alfred Raôul` (displayed as `Bd Alfred Raôul`) and `Rue Massoukou Brazzaville`.
+- 7 ambiguous results: `Avenue Ntembé` (search displayed `Rue Mayama`), `Contour des Ecoles` (suggested `Avenue des Écoles`), `Rue Bangala` (displayed `Avenue Bangala`), `Rue Mbokos` (business addresses only), `Rue Mouali` (church address only), `Rue du 5 Février` (displayed `Av. du 5 Février`), and `Vieux Pont du Djoué` (bridge/landmark result, not a street).
+- 12 searches returned no direct road label/result. This does not establish that those roads do not exist.
+
+The two direct matches still need independent documentary/address support before promotion to confirmed status. Type differences such as Rue/Avenue must not be normalized into aliases without evidence. Full row-by-row results are in `data/evidence/overture_googlemaps_candidate_review.csv`.
