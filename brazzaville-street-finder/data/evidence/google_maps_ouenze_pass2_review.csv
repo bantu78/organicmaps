@@ -1,0 +1,8 @@
+"arrondissement","displayed_label","normalized_candidate","road_type","confidence","viewport","note","street_id","status"
+"Ouenzé","Ave des Trois Martyrs","Avenue des Trois Martyrs","Avenue","high","Center / Central","Main thoroughfare visible across multiple sectors","ST-BZV-0159","candidate_only"
+"Ouenzé","Ave de l'Intendance","Avenue de l'Intendance","Avenue","high","Center / Central","Runs near Avenue des Trois Martyrs","ST-BZV-0217","candidate_only"
+"Ouenzé","Rue Itoumbi","Rue Itoumbi","Rue","high","Center / Central","Clear label","ST-BZV-0098","candidate_only"
+"Ouenzé","Rue Lagué","Rue Lague","Rue","high","Center / Central","Full name visible; accent sometimes omitted","ST-BZV-0148","candidate_only"
+"Ouenzé","Rue Mbochi","Rue Mbochi","Rue","high","Center / Central","Visible","ST-BZV-0070","candidate_only"
+"Ouenzé","La Barrière Street","La Barrière Street","Street","high","Center / Central","Accents vary as La Barière / La Bariere","ST-BZV-0240","candidate_only"
+"Ouenzé","Av. Loutassi","Avenue Loutassi","Avenue","high","Center / Central","Abbreviated Av. form","ST-BZV-0222","candidate_only"
