@@ -320,3 +320,5 @@ Les zones non étiquetées ou non parcourues sur Google Maps restent inconnues. 
 - `data/evidence/google_maps_mfilou_review.csv`
 
 Les contrôles de cohérence du registre ont été exécutés : identifiants de rues et de preuves uniques, aucune référence locale orpheline, et nombre de colonnes cohérent dans les quatre tables principales. Les contrôles CI des lots déjà terminés sont à suivre dans GitHub Actions ; les données ne doivent être considérées comme validées qu'après réussite du workflow correspondant.
+
+- **VectorMapShop** : 124 libellés dans une fenêtre de 4 × 4 km centrée près de Rue Bangala ; 120 noms à préfixe routier, tous déjà présents dans le registre, et 4 ronds-points exclus. La page attribue explicitement les données à Overture Maps et OpenStreetMap : ce contrôle ne constitue donc pas une corroboration indépendante. Revue : `data/evidence/vectormapshop_street_index_review.csv`.
