@@ -33,6 +33,14 @@ python -m pip install -r requirements.txt
 python -m src.collect_sources --city brazzaville
 ```
 
+Chaque collecte crée un dossier indépendant `data/collection_runs/<horodatage UTC>/`.
+Les collectes précédentes et les jeux de référence ne sont pas remplacés. Pour choisir
+un emplacement vide précis, utilisez `--output-dir chemin/vers/dossier`.
+
+```bash
+python -m src.collect_sources --city brazzaville
+```
+
 Le collecteur utilise Overpass API et nécessite une connexion Internet. Il ne modifie aucune donnée OSM ni Organic Maps.
 
 Après la collecte, contrôlez le registre de preuves et lancez les tests :
@@ -44,10 +52,12 @@ python -m unittest discover -s tests -v
 
 ## Sorties
 
-- `data/roads/brazzaville_roads.geojson` : segments routiers existants.
-- `data/roads/brazzaville_roads.csv` : attributs et identifiants.
-- `data/results/unnamed_roads.csv` : segments sans nom.
-- `data/evidence/claims_template.csv` : registre vide des preuves à compléter.
+Dans chaque dossier de collecte :
+- `roads/brazzaville_roads.geojson` : segments routiers existants.
+- `roads/brazzaville_roads.csv` : attributs et identifiants.
+- `roads/source_metadata.json` : provenance et statistiques.
+- `results/unnamed_roads.csv` : segments sans nom.
+- `evidence/claims_template.csv` : registre vide des preuves à compléter.
 
 ## Validation des noms
 
