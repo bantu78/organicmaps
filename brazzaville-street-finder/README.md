@@ -287,7 +287,7 @@ Artefact de la collecte : [résultats et rapports GitHub Actions](https://github
 
 ## État de l'inventaire — 3 décembre 2026
 
-Le registre normalisé contient actuellement **633 entrées** : 2 au statut `reported` et 631 au statut `candidate`. Ce total n'est pas un décompte de rues officiellement confirmées. Les identités candidates doivent encore être examinées, rapprochées des géométries et corroborées.
+Le registre normalisé contient actuellement **637 entrées** : 2 au statut `reported` et 635 au statut `candidate`. Ce total n'est pas un décompte de rues officiellement confirmées. Les identités candidates doivent encore être examinées, rapprochées des géométries et corroborées.
 
 ### Sources intégrées
 - **OpenAlfa** : 488 noms uniques extraits ; 444 libellés à préfixe routier explicite ont été examinés. Après comparaison normalisée, 320 nouveaux candidats ont été ajoutés. OpenAlfa est vraisemblablement dérivé d'OSM et ne constitue pas une corroboration indépendante.
@@ -300,8 +300,8 @@ Le registre normalisé contient actuellement **633 entrées** : 2 au statut `rep
 
 | Arrondissement | Libellés observés | Couverture |
 | --- | ---: | --- |
-| Makélékélé | 26 | Partielle |
-| Bacongo | 21 | Partielle |
+| Makélékélé | 27 | Partielle |
+| Bacongo | 36 | Partielle |
 | Poto-Poto | 22 | Partielle |
 | Moungali | 17 | Partielle |
 | Ouenzé | 13 | Partielle |
