@@ -115,3 +115,5 @@ ST-BZV-0092,Poto-Poto,address_anchor_in,E-DOC-0006,corroborated,"Ancrage ARMP : 
 "ST-BZV-0098","Moungali","address_anchor_in","E-CONGOANNUAIRE-2026","review_required","CongoAnnuaire: 35 Rue Itoumbi, Moungali."
 "ST-BZV-0126","Batignolles","address_anchor_in","E-CONGOANNUAIRE-2026","review_required","CongoAnnuaire: 1669 Rue Matsiona Nzoulou, quartier Batignolles."
 "ST-BZV-0094","Moungali","address_anchor_in","E-CONGOANNUAIRE-2026","review_required","CongoAnnuaire: 10 Rue Kimbouta La Frontière, Moungali."
+"ST-BZV-0176","Bacongo","address_anchor_in","E-GMAPS-ADDR-2026","review_required","DB Design Group: 295 rue Archambault, croisement avenue Matsoua, Bacongo."
+"ST-BZV-0177","Bacongo","address_anchor_in","E-GMAPS-ADDR-2026","review_required","DB Design Group address identifies the Rue Archambault / Avenue Matsoua junction in Bacongo; this is an intersection anchor only."
