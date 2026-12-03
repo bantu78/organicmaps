@@ -1,0 +1,6 @@
+"institution","raw_address","street_name_as_written","locality_as_written","registry_street_id","review_status","notes"
+"Ministry","Avenue du Général De Gaule, Centre-ville, Brazzaville","Avenue du Général De Gaule","Centre-ville","ST-BZV-0163","possible_spelling_variant","Ministry official institutional address"
+"IGPMEA","2, Avenue de la base, Croisement Boulevard Denis Sassou N'guesso, Immeuble UBA, 2e étage","Avenue de la Base; Boulevard Denis Sassou N'guesso","","","locality_unresolved","Do not link automatically to Mfilou map label; distinct same-name road possibility remains"
+"DGA","49, Boulevard Denis Sassou N'guesso, Centre-ville, Brazzaville","Boulevard Denis Sassou N'guesso","Centre-ville","ST-BZV-0230","address_anchor","Official institutional address"
+"ANA","44, Boulevard Denis Sassou N'guesso, Centre-ville, Brazzaville","Boulevard Denis Sassou N'guesso","Centre-ville","ST-BZV-0230","address_anchor","Official institutional address"
+"ADPME","53, Avenue Charles FOUCAULT","Avenue Charles Foucault","","ST-BZV-0597","address_anchor_locality_unknown","Official institutional address; no locality stated in address"
