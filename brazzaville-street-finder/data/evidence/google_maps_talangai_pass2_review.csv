@@ -1,0 +1,6 @@
+"arrondissement","displayed_label","normalized_candidate","road_type","confidence","viewport","note","street_id","locality_assignment"
+"Rue Assoko","Rue Assoko","Rue","high","Multiple","Visible central/southern","ST-BZV-0043","Talangaï"
+"Rue Ndolo","Rue Ndolo","Rue","high","Multiple","Intersects Rue Assoko","ST-BZV-0052","Talangaï"
+"Avenue de l'Indépendance","Avenue de l'Indépendance","Avenue","high","West-central","Visible in multiple viewports","ST-BZV-0167","Talangaï"
+"Ave Marien Ngouabi","Avenue Marien Ngouabi","Avenue","high","Center","Variant display Ave Marien N'gouabi","ST-BZV-0303","Talangaï"
+"54 Rue Mouali Mikalou","Rue Mouali","Rue","high","Mikalou sector","Address-style label belongs to adjacent Mikalou sector","ST-BZV-0191","Mikalou"
