@@ -632,3 +632,7 @@
 "ST-BZV-0631","Rue Mbondzi","","","candidate","Official SGG address in quartier Moukoundzi-Ngouaka; precise arrondissement boundary needs review."
 "ST-BZV-0632","Rue Saint Jean Apôtre","","","candidate","Official SGG address in Château d'Eau; arrondissement/locality mapping requires review."
 "ST-BZV-0633","Rue Lebango","","","candidate","Official SGG address in quartier Lycée Thomas Sankara, arrondissement 9 Djiri."
+"ST-BZV-0634","Rue Félix Éboué","","","candidate","Google Maps second-pass Bacongo label; distinct from Avenue Félix Éboué by road type."
+"ST-BZV-0635","Boulevard du Général de Gaulle","","","candidate","Google Maps second-pass Bacongo label; boulevard form distinct from Avenue du Général de Gaulle."
+"ST-BZV-0636","Avenue des Écoles","","","candidate","Google Maps second-pass Bacongo label; separate candidate from similarly named Avenue des Écoles in other districts only after spatial validation."
+"ST-BZV-0637","Rue Joachim Louanianga","","","candidate","Google Maps second-pass Bacongo label; keep distinct from Rue Louinianga in Makélékélé pending geometry."
