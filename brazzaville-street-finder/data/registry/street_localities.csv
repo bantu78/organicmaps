@@ -628,7 +628,6 @@
 "ST-BZV-0792","Makélékélé","address_anchor_in","E-SGG-2009-BATCH1","corroborated","188 rue Loi, Makélékélé."
 "ST-BZV-0793","Talangaï","address_anchor_in","E-SGG-2009-BATCH1","corroborated","28 rue Kinsoundi, Talangaï."
 "ST-BZV-0794","Arrondissement 5","address_anchor_in","E-SGG-2009-BATCH1","review_required","4 rue Gamba Mpila, arrondissement 5; quartier not specified."
-"ST-BZV-0795","Diata","address_anchor_in","E-SGG-2008-BATCH1","corroborated","4 rue Mossendjo, Diata."
 "ST-BZV-0796","Masina","address_anchor_in","E-SGG-2008-BATCH1","review_required","38 rue Moubielo Simon, quartier Masina; precise administrative locality to confirm."
 "ST-BZV-0797","Bacongo","address_anchor_in","E-SGG-2008-BATCH1","corroborated","140 rue Abbé Eugène Kakou, Bacongo."
 "ST-BZV-0798","Mikalou","address_anchor_in","E-SGG-2008-BATCH1","corroborated","12 rue Angama, Mikalou."
@@ -639,3 +638,4 @@
 "ST-BZV-0803","Ouenzé","address_anchor_in","E-SGG-2008-BATCH1","corroborated","34 bis rue Mpouya, Ouenzé."
 "ST-BZV-0804","Ngambio","address_anchor_in","E-SGG-2008-BATCH1","corroborated","21 rue Tiba, quartier Ngambio, Mfilou."
 "ST-BZV-0805","Cité des 17","address_anchor_in","E-SGG-2008-BATCH1","corroborated","36 rue Ikamba, Cité des 17, Mfilou-Ngamaba."
+"ST-BZV-0496","Diata","address_anchor_in","E-SGG-2008-BATCH1","corroborated","4 rue Mossendjo, Diata; official Journal officiel address anchor attached to existing Rue Mossendjo identity."
