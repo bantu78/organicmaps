@@ -151,9 +151,24 @@ Le répertoire est consultable sur [le site officiel ARMP](https://armp.cg/servi
 
 OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
 
+### Base de découverte prioritaire : Google Maps
+
+Google Maps devient la **carte de référence pour découvrir visuellement les noms affichés**, car sa couverture apparente des rues de Brazzaville est plus large que les listes d'adresses commerciales que nous avons collectées. Cela ne signifie pas que Google Maps est une autorité sur les noms officiels ni que toutes les rues y sont visibles à chaque niveau de zoom.
+
+Procédure de relevé, quartier par quartier et arrondissement par arrondissement :
+1. Parcourir toute la commune par zones contiguës, avec des niveaux de zoom comparables afin de ne pas oublier les secteurs périphériques.
+2. Relever manuellement chaque libellé routier visible, en conservant exactement l'orthographe affichée et le type (rue, avenue, boulevard, etc.).
+3. Consigner la date d'observation, le lien ou la vue de carte, le niveau de zoom et le quartier uniquement lorsqu'il est identifiable sans extrapolation.
+4. Dédupliquer les variantes sans fusionner automatiquement les noms proches ; une voie qui traverse plusieurs quartiers reste une seule identité de rue avec plusieurs relations territoriales.
+5. Chercher ensuite des corroborations indépendantes dans les documents administratifs, les annuaires, les adresses d'institutions et les témoignages locaux. Les adresses de commerces restent des points d'ancrage, pas des tracés de rue.
+
+Le relevé Google Maps est une **méthode de découverte visuelle**, pas une extraction massive de données propriétaires. Ne pas copier ni republier les géométries Google ; utiliser des géométries ouvertes ou dûment autorisées pour le tracé et conserver la provenance de chaque nom. Une étiquette, un résultat de recherche ou l'absence d'une étiquette ne suffit pas à prouver ou réfuter l'existence, le nom officiel ou l'étendue d'une rue.
+
+Le projet communautaire [Nommez les rues de Brazza](https://draner53480.wixsite.com/rues-de-brazzaville) décrit une méthode complémentaire : annoter les noms ainsi que les points de début et de fin sur un fond Google Maps, Google Earth ou IGN. Les pages inspectées ne fournissent pas encore de liste de rues exploitable ; le forum était indisponible lors du contrôle du 3 décembre 2026.
+
 ### Hiérarchie des preuves pour les noms actuels
 
-L'Atlas ORSTOM de 1984 est conservé uniquement comme source historique secondaire. Pour confirmer l'usage actuel, privilégier les documents administratifs récents, le Journal officiel, les adresses d'institutions publiques, les plans récents et les observations terrain géolocalisées. Les résultats de Google Maps peuvent servir de corroboration cartographique, mais une étiquette ou un résultat de recherche ne suffit pas à lui seul à prouver toute la géométrie d'une rue.
+Google Maps sert en premier à **repérer les noms candidats visibles**. Pour confirmer l'usage actuel et l'orthographe, privilégier les documents administratifs récents, le Journal officiel, les adresses d'institutions publiques et les observations terrain géolocalisées. L'Atlas ORSTOM de 1984 reste une source historique secondaire. Une étiquette Google Maps ne suffit pas à elle seule à prouver toute la géométrie d'une rue.
 
 Premières confirmations documentaires indépendantes :
 - **Rue Yaoundé, Poto-Poto** : avis public de l'ACSI indiquant 127 rue Yaoundé, quartier Poto-Poto (2023), et document administratif indiquant 36 rue Yaoundé, Poto-Poto (2017).
