@@ -6,6 +6,7 @@ import argparse
 import csv
 import json
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -106,10 +107,16 @@ def download_overpass(session: requests.Session | None = None) -> tuple[dict[str
     raise RuntimeError("Tous les serveurs Overpass ont échoué :\n- " + "\n- ".join(errors))
 
 
-def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]], endpoint: str) -> None:
-    roads_dir = ROOT / "data" / "roads"
-    results_dir = ROOT / "data" / "results"
-    evidence_dir = ROOT / "data" / "evidence"
+def write_outputs(
+    rows: list[dict[str, Any]],
+    features: list[dict[str, Any]],
+    endpoint: str,
+    output_root: Path,
+) -> None:
+    """Write one isolated collection run; never overwrite reference datasets."""
+    roads_dir = output_root / "roads"
+    results_dir = output_root / "results"
+    evidence_dir = output_root / "evidence"
     for folder in (roads_dir, results_dir, evidence_dir):
         folder.mkdir(parents=True, exist_ok=True)
 
@@ -165,6 +172,11 @@ def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]], en
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--city", default="brazzaville")
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        help="Dossier de sortie dédié (par défaut : data/collection_runs/<horodatage UTC>).",
+    )
     args = parser.parse_args()
     if args.city.lower() not in {"brazzaville", "brazzaville, congo"}:
         parser.error("Pour le moment, seule Brazzaville est configurée.")
@@ -180,12 +192,17 @@ def main() -> None:
             f"Aucune voie retournée pour la relation OSM {CITY_BOUNDARY_RELATION_ID}. "
             "Vérifier la relation et la disponibilité de la zone Overpass."
         )
-    write_outputs(rows, features, endpoint)
+    run_stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ")
+    output_root = args.output_dir or (ROOT / "data" / "collection_runs" / run_stamp)
+    if output_root.exists() and any(output_root.iterdir()):
+        raise SystemExit(f"Refus d'écraser un dossier de sortie non vide : {output_root}")
+    write_outputs(rows, features, endpoint, output_root)
     unnamed_count = sum(not has_usable_name({key: row.get(key, "") for key in NAME_FIELDS}) for row in rows)
     print(f"Terminé : {len(rows)} segments ; {unnamed_count} sans nom.")
     print(f"Serveur utilisé : {endpoint}")
-    print(f"GeoJSON : {ROOT / 'data/roads/brazzaville_roads.geojson'}")
-    print(f"CSV sans nom : {ROOT / 'data/results/unnamed_roads.csv'}")
+    print(f"Dossier de cette collecte : {output_root}")
+    print(f"GeoJSON : {output_root / 'roads/brazzaville_roads.geojson'}")
+    print(f"CSV sans nom : {output_root / 'results/unnamed_roads.csv'}")
 
 
 if __name__ == "__main__":
