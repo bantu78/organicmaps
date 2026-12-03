@@ -529,7 +529,6 @@
 "ST-BZV-0690","Mpissa","address_anchor_in","E-SGG-2021-BATCH1","corroborated","834 rue Bouana Kibongui, quartier Mpissa, arrondissement 2 Bacongo."
 "ST-BZV-0691","Mikalou II","address_anchor_in","E-SGG-2021-BATCH1","corroborated","2 rue Moutaba, quartier Mikalou II, arrondissement 9 Djiri."
 "ST-BZV-0692","Bacongo","address_anchor_in","E-SGG-2021-BATCH1","corroborated","186 rue Jeanne d'Arc, quartier Bacongo, arrondissement 2."
-"ST-BZV-0693","Château d'eau","address_anchor_in","E-SGG-2021-BATCH1","corroborated","170 rue Lounianga, quartier Château d'eau, arrondissement 1 Makélékélé."
 "ST-BZV-0694","Indzouli","address_anchor_in","E-SGG-2020-BATCH1","corroborated","29 rue Moundza Félix, quartier Indzouli, arrondissement 7 Mfilou."
 "ST-BZV-0695","Nkombo Matari","address_anchor_in","E-SGG-2020-BATCH1","corroborated","12 rue Ngakélé, quartier Nkombo Matari, arrondissement 7 Mfilou."
 "ST-BZV-0696","Djiri","address_anchor_in","E-SGG-2020-BATCH1","corroborated","14 rue Tongo, arrondissement 9 Djiri."
@@ -537,3 +536,4 @@
 "ST-BZV-0698","Makabandilou","address_anchor_in","E-SGG-2020-BATCH1","corroborated","1 rue Père Gales, quartier Makabandilou, arrondissement 9 Djiri."
 "ST-BZV-0699","Mfilou","address_anchor_in","E-SGG-2020-BATCH1","corroborated","6 rue Koussouassissa, arrondissement 7 Mfilou."
 "ST-BZV-0700","Mfilou","address_anchor_in","E-SGG-2020-BATCH1","corroborated","10 rue Ngoyi, arrondissement 7 Mfilou."
+"ST-BZV-0102","Château d'eau","address_anchor_in","E-SGG-2021-BATCH1","corroborated","170 rue Lounianga, quartier Château d'eau, arrondissement 1 Makélékélé; official SGG address anchor added to the existing street identity."
