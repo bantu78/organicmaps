@@ -151,3 +151,6 @@ voie physique de Brazzaville existe déjà dans OSM.
 ### Contrôle anti-faux positifs — Rue Bomitaba
 
 Les recherches Google Maps de décembre 2026 ont révélé que les épingles de lieux ne doivent pas être traitées comme des centres de rue : l'épingle Ets KOITA est proche du way OSM 50491998, mais Google Maps affiche « Ave de la Paix » comme étiquette routière la plus proche. L'épingle Family's Center initialement utilisée n'a pas été reproduite par une recherche ultérieure et est retirée de la comparaison ; le way 129265807 n'est donc plus un candidat Bomitaba. Une source de presse datée du 18 octobre 2016 situe explicitement Rue Bomitaba à l'intersection avec Avenue de la Paix, à Moungali. Le way 50491998 croise l'Avenue de la Paix dans OSM à proximité et devient un candidat sérieux, sans être encore confirmé. La date 2016 est celle de l'article ; le chemin de fichier PDF contient « 2024 » uniquement dans son URL d'hébergement. Aucun renommage automatique n'est autorisé avant vérification de l'alignement exact.
+
+
+Dernière exécution de collecte : déclenchée par le commit de lancement du pipeline de recherche ; consulter l'onglet Actions et l'artefact pour le résultat exact.
