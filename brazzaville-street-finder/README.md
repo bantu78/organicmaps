@@ -1,0 +1,169 @@
+# Brazzaville Street Finder
+
+Outil de recherche et de validation des noms de rues de Brazzaville à partir des segments routiers déjà cartographiés. Le projet est isolé du code Android d'Organic Maps.
+
+## Objectif
+
+- Télécharger les segments routiers existants d'OpenStreetMap pour Brazzaville.
+- Conserver les identifiants OSM, géométries et tags d'origine.
+- Produire GeoJSON et CSV pour examiner les rues nommées et non nommées.
+- Préparer un registre de preuves pour les noms proposés (sans attribution automatique non vérifiée).
+
+## Limite administrative vérifiée
+
+La collecte utilise la relation OpenStreetMap **16370691 — Brazzaville (commune)**,
+taguée `boundary=administrative` et `admin_level=5`. Cette relation a été
+identifiée par une requête Overpass sur les relations administratives nommées
+Brazzaville, puis testée directement avec `map_to_area` : la requête
+`way["highway"](area.city); out count;` a retourné **15 657 ways** lors du
+contrôle du 2 décembre 2026. Ce nombre est un instantané et peut évoluer.
+
+La relation 3947308 correspond à **Brazzaville (département)**, niveau 4 ;
+elle n'est pas utilisée pour délimiter la collecte communale. Le collecteur
+sélectionne la relation communale par son identifiant OSM stable, plutôt que
+de supposer un `admin_level` à partir du seul nom.
+
+## Démarrage dans Codespaces
+
+```bash
+cd /workspaces/organicmaps/brazzaville-street-finder
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m src.collect_sources --city brazzaville
+```
+
+Chaque collecte crée un dossier indépendant `data/collection_runs/<horodatage UTC>/`.
+Les collectes précédentes et les jeux de référence ne sont pas remplacés. Pour choisir
+un emplacement vide précis, utilisez `--output-dir chemin/vers/dossier`.
+
+```bash
+python -m src.collect_sources --city brazzaville
+```
+
+Le collecteur utilise Overpass API et nécessite une connexion Internet. Il ne modifie aucune donnée OSM ni Organic Maps.
+
+Après la collecte, contrôlez le registre de preuves et lancez les tests :
+
+```bash
+python -m src.validate_claims
+python -m unittest discover -s tests -v
+```
+
+## Sorties
+
+Dans chaque dossier de collecte :
+- `roads/brazzaville_roads.geojson` : segments routiers existants.
+- `roads/brazzaville_roads.csv` : attributs et identifiants.
+- `roads/source_metadata.json` : provenance et statistiques.
+- `results/unnamed_roads.csv` : segments sans nom.
+- `evidence/claims_template.csv` : registre vide des preuves à compléter.
+
+## Validation des noms
+
+Chaque proposition doit pointer vers un identifiant de segment OSM existant. Le statut `accepted` exige une preuve traçable, son titre et une description de localisation. Le validateur contrôle la structure et la cohérence des références ; il ne certifie pas l'authenticité de la preuve et ne modifie jamais les noms de la carte.
+
+## Règle de validation
+
+Un nom n'est proposé pour un segment que si une preuve relie le nom à sa position : document officiel, plan de ville géoréférencé, panneau photographié géolocalisé ou source cartographique traçable. La proximité seule n'est pas une preuve suffisante. Toute correction doit être validée humainement.
+
+## Inventaire de recherche des tronçons sans nom
+
+Après une collecte OSM, le script `src.build_review_inventory` produit une file de recherche pour chaque way sans nom. Elle contient l'identifiant OSM, le type de voie, la longueur estimée, les coordonnées de début/milieu/fin et, si un way nommé se trouve à moins de 500 m du milieu, un repère de proximité.
+
+**Le nom de la route voisine n'est jamais recopié ni proposé comme nom du tronçon sans nom.** C'est uniquement une piste pour guider la recherche documentaire et la vérification terrain. Le statut initial reste `unreviewed`.
+
+Exécution manuelle sur une collecte :
+
+```bash
+python -m src.build_review_inventory \
+  --geojson data/collection_runs/<RUN>/roads/brazzaville_roads.geojson \
+  --output data/collection_runs/<RUN>/results/unnamed_roads_research_queue.csv
+```
+
+Le workflow GitHub Actions exécute également cette étape après chaque collecte, puis inclut le CSV dans l'artefact de collecte.
+
+## Modèle des rues traversant plusieurs quartiers
+
+Une rue conserve une identité unique même lorsqu'elle traverse plusieurs quartiers ou arrondissements. Le quartier décrit une adresse ou une portion locale ; il ne sert pas à créer une nouvelle identité de rue. La rue est ensuite reliée à plusieurs tronçons, et chaque tronçon ne sera associé à un way OSM qu'après vérification de sa géométrie.
+
+Le registre normalisé est dans `data/registry/` :
+- `streets.csv` : identité unique de chaque rue.
+- `street_segments.csv` : tronçons et éventuels identifiants OSM vérifiés.
+- `street_localities.csv` : relation plusieurs-à-plusieurs entre rues et quartiers.
+- `street_evidence.csv` : provenance des témoignages et autres preuves.
+
+Les premiers exemples enregistrés au statut `reported` sont :
+- Rue Bomitaba : Moungali et Poto-Poto 2 ; repère rapporté au 03 rue Bomitaba, croisement avenue Maya-Maya.
+- Rue Lénine : Moungali, Poto-Poto 2 et Ouenze.
+
+Ces déclarations sont consignées comme témoignages locaux directs, pas comme confirmations cartographiques indépendantes. Aucun segment OSM ni aucune coordonnée ne leur sont attribués automatiquement. Voir [le modèle détaillé](docs/street-data-model.md).
+
+Valider le registre :
+
+```bash
+python -m src.validate_street_registry
+```
+
+Le validateur contrôle les identifiants et les références entre tables. Les tests vérifient notamment qu'une rue peut être associée à plusieurs quartiers et qu'une référence inconnue est rejetée.
+
+## Sources et limites
+
+OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
+
+### Hiérarchie des preuves pour les noms actuels
+
+L'Atlas ORSTOM de 1984 est conservé uniquement comme source historique secondaire. Pour confirmer l'usage actuel, privilégier les documents administratifs récents, le Journal officiel, les adresses d'institutions publiques, les plans récents et les observations terrain géolocalisées. Les résultats de Google Maps peuvent servir de corroboration cartographique, mais une étiquette ou un résultat de recherche ne suffit pas à lui seul à prouver toute la géométrie d'une rue.
+
+Premières confirmations documentaires indépendantes :
+- **Rue Yaoundé, Poto-Poto** : avis public de l'ACSI indiquant 127 rue Yaoundé, quartier Poto-Poto (2023), et document administratif indiquant 36 rue Yaoundé, Poto-Poto (2017).
+- **Rue Mongo, Poto-Poto** : Journal officiel 2025 et 2024 situant le 1 rue Mongo en face de la grotte mariale de Sainte-Anne, avenue Orsy, Poto-Poto.
+- Les Dépêches de Brazzaville (2024) mentionne également les rues des Mongos, Yahoundé et Paul-Kamba dans sa description de Poto-Poto.
+
+Ces sources confirment l'existence et l'usage des noms/adresses, mais l'association aux way OSM doit encore être faite par localisation précise. Voir `data/evidence/source_catalog.csv` et `data/evidence/atlas_historical_candidates.csv`.
+
+### Première source toponymique historique : Atlas de Brazzaville
+
+Le répertoire de l'Atlas de Brazzaville de Roland Devauges (ORSTOM, édition 1984) contient un répertoire alphabétique des voies et lieux-dits, des noms actuels et anciens tels qu'identifiés à l'époque, ainsi que des repères cartographiques. Le texte précise que certaines appellations proviennent d'enquêtes directes et peuvent ne pas figurer au cadastre. Il avertit aussi que des noms peuvent être incertains, rapidement périmés ou attribués de façon ambiguë. Cette source est donc une piste historique à confronter aux géométries et aux preuves contemporaines, jamais une autorisation de renommer automatiquement une voie.
+
+- Document : [Atlas de Brazzaville — Roland Devauges, ORSTOM (1984)](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_6/Tra_d_cm/22053.pdf)
+- Schéma directeur d'urbanisme : [Brazzaville — SDU 2016](https://www.unicongo.cg/wp-content/uploads/2024/10/Schemas-Directeurs-dUrbanisme-de-Brazzaville.pdf)
+- Les références, dates, usages et limites des sources sont consignés dans `data/evidence/source_catalog.csv`.
+- Exemple de piste : le répertoire historique mentionne « Paul Kamba r. » ; sa position actuelle doit encore être vérifiée avant toute association à un segment OSM.
+
+
+## Audit automatique d'une collecte
+
+Après une collecte, le contrôle en lecture seule peut être lancé avec :
+
+```bash
+python -m src.audit_collection --input-dir data/collection_runs/<nom-de-la-collecte>
+```
+
+Le rapport `audit_report.md` et son équivalent JSON sont écrits dans le dossier
+de cette collecte. L'audit vérifie les fichiers attendus, la cohérence des
+comptages GeoJSON/CSV/métadonnées, les identifiants OSM dupliqués, les
+géométries, les coordonnées, les classes `highway` et les voies sans nom.
+Il ne modifie pas les données sources et ne prétend pas mesurer l'exhaustivité
+physique de toutes les rues de la commune.
+
+Le workflow GitHub Actions exécute aussi cet audit après une collecte
+déclenchée manuellement ou par un commit contenant `[collect-roads]`.
+Le rapport est conservé dans l'artefact de la collecte.
+
+## Exhaustivité de la collecte des voies
+
+La requête utilise `way["highway"](area.city)` sans filtrer les valeurs
+de `highway`. Elle conserve donc toutes les classes de voies renvoyées par
+OpenStreetMap dans la limite communale, et pas uniquement `residential` ou
+les voies portant un nom. Les voies sans nom restent dans le jeu de données.
+
+Les colonnes de nom conservent séparément `name`, `name:fr`,
+`official_name`, `alt_name`, `loc_name` et `old_name`. Le fichier
+`source_metadata.json` fournit aussi le décompte par classe `highway`.
+Cela mesure la couverture des données OSM ; cela ne prouve pas que chaque
+voie physique de Brazzaville existe déjà dans OSM.
+
+### Contrôle anti-faux positifs — Rue Bomitaba
+
+Les recherches Google Maps de décembre 2026 ont révélé que les épingles de lieux ne doivent pas être traitées comme des centres de rue : l'épingle Ets KOITA est proche du way OSM 50491998, mais Google Maps affiche « Ave de la Paix » comme étiquette routière la plus proche. L'épingle Family's Center initialement utilisée n'a pas été reproduite par une recherche ultérieure et est retirée de la comparaison ; le way 129265807 n'est donc plus un candidat Bomitaba. Une source de presse datée du 18 octobre 2016 situe explicitement Rue Bomitaba à l'intersection avec Avenue de la Paix, à Moungali. Le way 50491998 croise l'Avenue de la Paix dans OSM à proximité et devient un candidat sérieux, sans être encore confirmé. La date 2016 est celle de l'article ; le chemin de fichier PDF contient « 2024 » uniquement dans son URL d'hébergement. Aucun renommage automatique n'est autorisé avant vérification de l'alignement exact.
