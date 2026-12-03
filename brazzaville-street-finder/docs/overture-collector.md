@@ -56,3 +56,7 @@ python -m unittest discover -s tests -v
 ```
 
 Les tests sont locaux, déterministes et ne téléchargent aucune donnée.
+
+## Automated GitHub Actions collection
+
+The repository workflow includes an isolated `collect-overture-data` job. A push to this branch whose commit message contains `[collect-overture]` triggers the job. The resulting dataset is uploaded as a GitHub Actions artifact named `brazzaville-overture-segments-<run-id>` and retained for 14 days. The job runs the collector tests before downloading data; Overture output is kept separate from the OSM registry.
