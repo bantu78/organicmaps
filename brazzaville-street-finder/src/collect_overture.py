@@ -216,18 +216,13 @@ def main() -> None:
     raw_path = output_dir / "overture_download.geojson"
     print(f"Collecting Overture Transportation segments for bbox {bbox}…")
     command = run_overture_cli(bbox, raw_path)
-    try:
-        payload = json.loads(raw_path.read_text(encoding="utf-8"))
-        rows, features = parse_feature_collection(payload)
-        if not features:
-            raise ValueError("Overture returned zero segment features for this bbox.")
-        write_outputs(rows, features, raw_path, output_dir, bbox, command)
-    except Exception:
-        # Retain the raw download for debugging, but do not publish partial exports.
-        raise
-    finally:
-        if raw_path.exists():
-            raw_path.unlink()
+    payload = json.loads(raw_path.read_text(encoding="utf-8"))
+    rows, features = parse_feature_collection(payload)
+    if not features:
+        raise ValueError("Overture returned zero segment features for this bbox.")
+    write_outputs(rows, features, raw_path, output_dir, bbox, command)
+    # The untouched download is now preserved under roads/; remove only the temporary file.
+    raw_path.unlink()
     print(f"Done: {len(features)} Overture segments; {len([r for r in rows if r['primary_name'] or r['common_names'] != '[]'])} named.")
     print(f"Output: {output_dir}")
 
