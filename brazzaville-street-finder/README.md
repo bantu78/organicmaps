@@ -199,7 +199,7 @@ La file `results/unnamed_roads_research_queue.csv` contient 14 536 lignes, une p
 
 ### Extraction ARMP : nouveaux candidats de noms
 
-Firecrawl a extrait un grand nombre d'adresses du répertoire officiel des entreprises certifiées ARMP. Un premier sous-ensemble de 48 enregistrements est structuré dans `data/evidence/armp_street_candidates.csv`, avec le nom d'entreprise, l'adresse brute, le nom de rue tel qu'écrit et la localité indiquée. Les candidats couvrent notamment Moungali, Poto-Poto, Ouenzé, Bacongo, Talangaï, Makélékélé, Djiri et Plateau des 15 ans.
+Firecrawl a extrait un grand nombre d'adresses du répertoire officiel des entreprises certifiées ARMP. Un premier sous-ensemble de 51 enregistrements est structuré dans `data/evidence/armp_street_candidates.csv`, avec le nom d'entreprise, l'adresse brute, le nom de rue tel qu'écrit et la localité indiquée. Les candidats couvrent notamment Moungali, Poto-Poto, Ouenzé, Bacongo, Talangaï, Makélékélé, Djiri et Plateau des 15 ans.
 
 Quelques pistes qui méritent un rapprochement indépendant :
 - **Moungali** : Rue Mayama, Rue Moundzombo, Rue Mboko, Rue Sibiti, Rue Djambala, Rue Lobi, Rue Mossaka.
