@@ -91,6 +91,20 @@ python -m src.validate_street_registry
 
 Le validateur contrôle les identifiants et les références entre tables. Les tests vérifient notamment qu'une rue peut être associée à plusieurs quartiers et qu'une référence inconnue est rejetée.
 
+### Nouvelles recherches Firecrawl — 3 décembre 2026
+
+La recherche Firecrawl a ajouté des preuves documentaires et des pistes cartographiques :
+
+- **Rue Bomitaba / Poto-Poto** : le Journal officiel 2022, page imprimée 1141, indique le transfert de l'Imprimerie GASSIA au « rue Bomitaba n° 2 » dans le contexte de l'arrondissement 3, Poto-Poto. Cela confirme une adresse Bomitaba dans l'arrondissement de Poto-Poto, sans prouver à lui seul le quartier précis Poto-Poto 2 ni les limites de la rue.
+- **Rue Lénine / Moungali et Ouenzé** : le répertoire des entreprises certifiées de l'ARMP donne 37 bis Rue Lénine à Moungali (SOCIETE BAMBI SERVICES SARLU, RC 0094/2025), et 187/191 Rue Lénine à Ouenzé (SOCIETE TINDA MULTI SERVIVES, RC 0109/2025, et SOCIETE LA NOBLESSE DIVINE). Ces adresses corroborent l'usage du même nom de rue dans les deux secteurs, mais ne décrivent pas le tracé continu.
+- **VectorMapShop** liste 124 noms de rues dans une fenêtre cartographique de 4 × 4 km, dont Rue Lénine et Rue de Maya-Maya. Le site déclare utiliser Overture Maps et OpenStreetMap : ce n'est donc pas une corroboration indépendante de ces bases.
+- **OpenAlfa** fournit un index alphabétique des rues de Brazzaville, utile pour générer des candidats, mais sans provenance officielle indépendante établie.
+- **EzaLocal** n'a pas fourni d'entrée textuelle exploitable pour Bomitaba ou Lénine lors de la consultation.
+
+La correction locale de l'utilisateur demeure distincte : Novatrice Assurances est indiquée au 03 rue Bomitaba, croisement avenue Maya-Maya, Moungali. La source de presse de 2016 citée ailleurs dans ce README documente un autre repère Bomitaba au croisement de l'avenue de la Paix. Ces deux repères ne doivent pas être confondus : ils peuvent correspondre à des points différents de la même rue, mais la géométrie intermédiaire reste à confirmer.
+
+Les nouvelles sources sont inscrites dans `data/evidence/source_catalog.csv`; les affirmations et associations territoriales sont dans `data/registry/street_evidence.csv` et `data/registry/street_localities.csv`. Aucune source secondaire ou adresse seule ne déclenche un renommage OSM automatique.
+
 ## Sources et limites
 
 OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
