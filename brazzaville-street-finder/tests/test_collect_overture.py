@@ -14,8 +14,12 @@ from src.collect_overture import (
 class CollectOvertureTests(unittest.TestCase):
     def test_bbox_validation_uses_west_south_east_north(self):
         self.assertEqual(parse_bbox("15.1,-4.4,15.45,-4.1"), (15.1, -4.4, 15.45, -4.1))
+        # Reversed coordinate order can still be a valid bbox elsewhere on Earth.
+        # Reject actual invalid bounds instead of assuming this parser is city-specific.
         with self.assertRaises(Exception):
-            parse_bbox("-4.4,15.1,-4.1,15.45")
+            parse_bbox("15.1,-4.4,15.45,-4.5")
+        with self.assertRaises(Exception):
+            parse_bbox("15.1,-91,15.45,-4.1")
         with self.assertRaises(Exception):
             parse_bbox("15.1,-4.4,15.1,-4.1")
 
