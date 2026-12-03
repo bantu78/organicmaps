@@ -55,3 +55,28 @@ A targeted exact-phrase search was performed for the 21 candidate labels not alr
 - 12 searches returned no direct road label/result. This does not establish that those roads do not exist.
 
 The two direct matches still need independent documentary/address support before promotion to confirmed status. Type differences such as Rue/Avenue must not be normalized into aliases without evidence. Full row-by-row results are in `data/evidence/overture_googlemaps_candidate_review.csv`.
+
+## External documentary and address evidence triage
+
+A follow-up search found additional evidence for several labels. The row-level inventory and source URLs are in `data/evidence/overture_external_evidence_review.csv`.
+
+Higher-value evidence:
+- `Rue Biza`: Journal officiel address references in 1967 and 2021, plus a 2024 local press address in Makélékélé.
+- `Rue Massoukou`: Journal officiel references in 1957, 1963, 1969 and 2026. References span Poto-Poto and Moungali; preserve locality-specific address anchors rather than assuming endpoints.
+- `Rue Père Dréan`: Journal officiel 1970 address in Bacongo and a 2024 business address in the Pool area. These are separate anchors, not proof of continuous geometry.
+- `Rue Madzoua`: published company contact address at 51 Rue Madzoua, Kinsoundi, Makélékélé.
+- `Rue des Balaris`: business address at 4 Rue des Balaris in Pool, plus street-directory entries.
+- `Rue Mbokos`: business/navigation address references at 69 and 71 Rue Mbokos.
+- `Boulevard Alfred Raôul`: government ministry page and academic/local press references.
+
+Directory-only or type-conflict leads:
+- `Avenue Général Moigny`, `Avenue du Marché`, `Avenue Ntembé`, `Avenue Mayama`, and `Rue Bangala` appear in third-party street/map directories. Their underlying data provenance may overlap OSM and is not treated as independent confirmation.
+- `Rue Bangala` appears in directories as Rue, while Google Maps displayed Avenue Bangala.
+- `Rue du 5 Février` differs from the historical document's `Avenue du 5 Février 1979`; preserve the distinction pending review.
+- `Vieux Pont du Djoué` is a bridge/landmark result, not a street candidate.
+
+No direct Brazzaville evidence was found in this search batch for `Avenue de la Frontière`, `Avenue de la Météo`, `Contour des Ecoles`, `Rue Mère Essengo Joséphine`, `Rue Ngafoula`, or `rue école`. This is a search limitation, not evidence of non-existence.
+
+## Promotion policy
+
+Do not promote candidates to confirmed status solely from Overture or a third-party street directory. Official gazette entries and published business addresses establish address anchors; verify the street label, locality, aliases, and geometry separately. A street can have address anchors in more than one arrondissement without proving that the segments form one continuous street.
