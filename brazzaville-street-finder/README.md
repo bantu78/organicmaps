@@ -287,7 +287,7 @@ Artefact de la collecte : [résultats et rapports GitHub Actions](https://github
 
 ## État de l'inventaire — 3 décembre 2026
 
-Le registre normalisé contient actuellement **597 entrées** : 2 au statut `reported` et 595 au statut `candidate`. Ce total n'est pas un décompte de rues officiellement confirmées. Les identités candidates doivent encore être examinées, rapprochées des géométries et corroborées.
+Le registre normalisé contient actuellement **601 entrées** : 2 au statut `reported` et 599 au statut `candidate`. Ce total n'est pas un décompte de rues officiellement confirmées. Les identités candidates doivent encore être examinées, rapprochées des géométries et corroborées.
 
 ### Sources intégrées
 - **OpenAlfa** : 488 noms uniques extraits ; 444 libellés à préfixe routier explicite ont été examinés. Après comparaison normalisée, 320 nouveaux candidats ont été ajoutés. OpenAlfa est vraisemblablement dérivé d'OSM et ne constitue pas une corroboration indépendante.
@@ -301,9 +301,9 @@ Le registre normalisé contient actuellement **597 entrées** : 2 au statut `rep
 | --- | ---: | --- |
 | Makélékélé | 26 | Partielle |
 | Bacongo | 21 | Partielle |
-| Poto-Poto | 13 | Partielle |
-| Moungali | 16 | Partielle |
-| Ouenzé | 10 | Partielle |
+| Poto-Poto | 22 | Partielle |
+| Moungali | 17 | Partielle |
+| Ouenzé | 13 | Partielle |
 | Talangaï | 2 | Partielle |
 | Mfilou | 35 | Partielle |
 | Madibou | 10 | Partielle |
@@ -318,6 +318,11 @@ Les zones non étiquetées ou non parcourues sur Google Maps restent inconnues. 
 - `data/evidence/google_maps_arrondissement_batch2_review.csv`
 - `data/evidence/google_maps_bacongo_talangai_review.csv`
 - `data/evidence/google_maps_mfilou_review.csv`
+- `data/evidence/google_maps_moungali_pass2_review.csv`
+- `data/evidence/google_maps_potopoto_pass2_review.csv`
+- `data/evidence/google_maps_ouenze_pass2_review.csv`
+- `data/evidence/ministry_official_address_review.csv`
+- `data/evidence/vectormapshop_street_index_review.csv`
 
 Les contrôles de cohérence du registre ont été exécutés : identifiants de rues et de preuves uniques, aucune référence locale orpheline, et nombre de colonnes cohérent dans les quatre tables principales. Les contrôles CI des lots déjà terminés sont à suivre dans GitHub Actions ; les données ne doivent être considérées comme validées qu'après réussite du workflow correspondant.
 
