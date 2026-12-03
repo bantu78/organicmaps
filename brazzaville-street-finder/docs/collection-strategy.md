@@ -105,3 +105,18 @@ Ne pas utiliser un seul « nombre de rues » qui mélange les objets. Publier s�
 - Chaque rapprochement OSM/Overture doit conserver les deux identifiants et la méthode de rapprochement.
 - Les valeurs manquantes restent manquantes ; ne pas compléter par proximité ou intuition.
 - Les tests doivent vérifier la stabilité des identifiants, l'absence de doublons non expliqués, les conflits de noms et la traçabilité des exports.
+
+
+### Implémentation du collecteur Overture — 3 décembre 2026
+
+Le premier collecteur optionnel est disponible dans `src/collect_overture.py` :
+- utilise le client officiel Overture via `uvx`, qui résout la release courante depuis le catalogue STAC ;
+- télécharge uniquement les segments `transportation/segment` d'une bbox, sans télécharger le monde entier ;
+- conserve une copie GeoJSON brute, les identifiants GERS, la géométrie, les noms et les métadonnées `sources[]` ;
+- produit un CSV de revue des segments nommés, sans les intégrer au registre des rues ;
+- refuse d'écraser un dossier de sortie non vide ;
+- valide les identifiants uniques et les géométries linéaires avant export.
+
+La bbox par défaut `15.10,-4.40,15.45,-4.10` est une enveloppe de collecte prudente, **pas** la frontière officielle de la commune. Elle devra être comparée à la limite de la relation OSM 16370691 et ajustée si nécessaire. Les tests de parsing utilisent des fixtures et n'appellent aucun service distant.
+
+Guide d'exécution : [docs/overture-collector.md](overture-collector.md). Aucun appariement OSM/Overture ni renommage automatique n'est encore implémenté.
