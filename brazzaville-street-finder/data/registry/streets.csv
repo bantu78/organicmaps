@@ -1,4 +1,4 @@
-street_id,name,official_name,aliases,identity_status,notes
+"street_id","name","official_name","aliases","identity_status","notes"
 "ST-BZV-0001","Rue Bomitaba","","","reported","Identité de rue unique ; ne pas la scinder par quartier. Tracé et segments OSM non encore validés."
 "ST-BZV-0002","Rue Lénine","","","reported","Identité de rue unique ; ne pas la scinder par quartier. Tracé et segments OSM non encore validés."
 "ST-BZV-0003","Rue Mayama","","","candidate","Candidat découvert dans le répertoire officiel ARMP; adresse(s) citée(s) comme ancrage(s), géométrie et identité/alias à vérifier."
@@ -159,7 +159,7 @@ street_id,name,official_name,aliases,identity_status,notes
 "ST-BZV-0158","Avenue Guynemer","","","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve."
 "ST-BZV-0159","Avenue des Trois Martyrs","","","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve."
 "ST-BZV-0160","Avenue Félix Éboué","","","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve."
-"ST-BZV-0161","Avenue de la Base","","","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve."
+"ST-BZV-0161","Avenue de la Base","","Base Avenue","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve. English map-label variant « Base Avenue » also visible in Mfilou."
 "ST-BZV-0162","Avenue Amilcar Cabral","","","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve."
 "ST-BZV-0163","Avenue du Général de Gaulle","","","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve."
 "ST-BZV-0164","Avenue Auxence Ickonga","","","candidate","Nom candidat extrait de CongoAnnuaire; adresse(s) d'entreprise comme ancrage(s) textuel(s); tracé, orthographe officielle et éventuels alias à vérifier. Ne pas fusionner avec un nom proche sans preuve."
