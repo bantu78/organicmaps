@@ -183,6 +183,34 @@ voie physique de Brazzaville existe déjà dans OSM.
 Les recherches Google Maps de décembre 2026 ont révélé que les épingles de lieux ne doivent pas être traitées comme des centres de rue : l'épingle Ets KOITA est proche du way OSM 50491998, mais Google Maps affiche « Ave de la Paix » comme étiquette routière la plus proche. L'épingle Family's Center initialement utilisée n'a pas été reproduite par une recherche ultérieure et est retirée de la comparaison ; le way 129265807 n'est donc plus un candidat Bomitaba. Une source de presse datée du 18 octobre 2016 situe explicitement Rue Bomitaba à l'intersection avec Avenue de la Paix, à Moungali. Le way 50491998 croise l'Avenue de la Paix dans OSM à proximité et devient un candidat sérieux, sans être encore confirmé. La date 2016 est celle de l'article ; le chemin de fichier PDF contient « 2024 » uniquement dans son URL d'hébergement. Aucun renommage automatique n'est autorisé avant vérification de l'alignement exact.
 
 
-Dernière exécution de collecte : déclenchée par le commit de lancement du pipeline de recherche ; consulter l'onglet Actions et l'artefact pour le résultat exact.
+### Collecte automatisée et audit — exécution GitHub Actions 47088458268
+
+La collecte distante du 3 décembre 2026 a terminé avec succès. L'artefact `brazzaville-street-finder-audit-47088458268` contient les données complètes, l'audit et la file de recherche.
+
+Résultats vérifiés dans `audit_report.json` :
+- 15 657 ways OSM dans la relation communale 16370691.
+- 1 121 segments nommés et 14 536 segments sans nom OSM (92,84 %).
+- 15 657 identifiants OSM uniques ; aucun doublon d'identifiant.
+- 0 géométrie invalide, 0 coordonnée invalide, 0 géométrie exacte dupliquée.
+- Aucune erreur ni aucun avertissement d'audit ; statut `PASS`.
+- Compilation Python et 27 tests unitaires réussis.
+
+La file `results/unnamed_roads_research_queue.csv` contient 14 536 lignes, une par way sans nom. Elle ajoute longueur, coordonnées début/milieu/fin et nom de voie nommée la plus proche (indice spatial uniquement). Ce nombre désigne des segments OSM, pas 14 536 rues distinctes. Les voies résidentielles représentent 12 294 segments sans nom dans cette extraction.
+
+### Extraction ARMP : nouveaux candidats de noms
+
+Firecrawl a extrait un grand nombre d'adresses du répertoire officiel des entreprises certifiées ARMP. Un premier sous-ensemble de 48 enregistrements est structuré dans `data/evidence/armp_street_candidates.csv`, avec le nom d'entreprise, l'adresse brute, le nom de rue tel qu'écrit et la localité indiquée. Les candidats couvrent notamment Moungali, Poto-Poto, Ouenzé, Bacongo, Talangaï, Makélékélé, Djiri et Plateau des 15 ans.
+
+Quelques pistes qui méritent un rapprochement indépendant :
+- **Moungali** : Rue Mayama, Rue Moundzombo, Rue Mboko, Rue Sibiti, Rue Djambala, Rue Lobi, Rue Mossaka.
+- **Poto-Poto** : Rue Likouala, Rue Dahomey, Rue Compagnons de Brazza, Rue Paul Kamba, Rue Mbochis, Rue des Martyrs, Rue de Reims, Rue Haoussa.
+- **Ouenzé** : Rue Mbochi, Rue Bordeaux, Rue Ewo, Rue Campement, Rue Sainte-Anne.
+- **Autres secteurs** : Rue Joly (Bacongo), Rue Ampère (Bacongo), Rue Okoyo (Talangaï), Rue Boupanda (Makélékélé), Rue Ossobe (Djiri).
+
+Ce sont des noms candidats et des adresses commerciales, pas une validation définitive de leur tracé. Les répétitions dans le même répertoire ne sont pas des sources indépendantes. Les variantes telles que « Rue Mbochi » et « Rue Mbochis », ou « Rue Lobi » et « Rue Loby », restent distinctes tant qu'elles ne sont pas résolues. Une adresse qui ne précise pas de quartier doit rester sans localité inférée.
+
+Artefact de la collecte : [résultats et rapports GitHub Actions](https://github.com/bantu78/organicmaps/actions/runs/47088458268).
+
+
 
 <!-- Automated CI collection trigger: [collect-roads] -->
