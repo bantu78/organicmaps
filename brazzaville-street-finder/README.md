@@ -67,6 +67,30 @@ Chaque proposition doit pointer vers un identifiant de segment OSM existant. Le 
 
 Un nom n'est proposé pour un segment que si une preuve relie le nom à sa position : document officiel, plan de ville géoréférencé, panneau photographié géolocalisé ou source cartographique traçable. La proximité seule n'est pas une preuve suffisante. Toute correction doit être validée humainement.
 
+## Modèle des rues traversant plusieurs quartiers
+
+Une rue conserve une identité unique même lorsqu'elle traverse plusieurs quartiers ou arrondissements. Le quartier décrit une adresse ou une portion locale ; il ne sert pas à créer une nouvelle identité de rue. La rue est ensuite reliée à plusieurs tronçons, et chaque tronçon ne sera associé à un way OSM qu'après vérification de sa géométrie.
+
+Le registre normalisé est dans `data/registry/` :
+- `streets.csv` : identité unique de chaque rue.
+- `street_segments.csv` : tronçons et éventuels identifiants OSM vérifiés.
+- `street_localities.csv` : relation plusieurs-à-plusieurs entre rues et quartiers.
+- `street_evidence.csv` : provenance des témoignages et autres preuves.
+
+Les premiers exemples enregistrés au statut `reported` sont :
+- Rue Bomitaba : Moungali et Poto-Poto 2 ; repère rapporté au 03 rue Bomitaba, croisement avenue Maya-Maya.
+- Rue Lénine : Moungali, Poto-Poto 2 et Ouenze.
+
+Ces déclarations sont consignées comme témoignages locaux directs, pas comme confirmations cartographiques indépendantes. Aucun segment OSM ni aucune coordonnée ne leur sont attribués automatiquement. Voir [le modèle détaillé](docs/street-data-model.md).
+
+Valider le registre :
+
+```bash
+python -m src.validate_street_registry
+```
+
+Le validateur contrôle les identifiants et les références entre tables. Les tests vérifient notamment qu'une rue peut être associée à plusieurs quartiers et qu'une référence inconnue est rejetée.
+
 ## Sources et limites
 
 OSM est une source de géométrie et de tags, pas une autorité garantissant les noms officiels. Les données Overture, Microsoft et les documents locaux pourront être ajoutés comme sources complémentaires dans les prochaines étapes. Respecter les licences et attribuer les sources.
