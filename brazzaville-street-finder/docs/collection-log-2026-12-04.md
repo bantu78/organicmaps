@@ -19,14 +19,16 @@
 ## DURQuaP addressing contract lead
 
 - Added the World Bank procurement-plan record for contract `CC-DURQUAP-0228IS1-SC-SFQC` (also rendered `022BIS1` in a later plan): explicit scope was street/address census, addressing, database mechanisms and urban observatory for Brazzaville and Pointe-Noire. The plan marks it signed, actual amount USD 2,224,895.98, with a planned completion date of 2021-09-14. This proves a contracted assignment, not delivery or completeness of the resulting data.
+- Added the original 2019 DURQuaP terms of reference: Brazzaville was assigned a **4,984-hectare pilot zone**, while Pointe-Noire received a 5,665.2-hectare extension zone. The contract scope was not the entire commune of Brazzaville.
 - Added the 8 January 2022 ADIAC report: Mega Soft (Cameroon) was implementing an address survey with 70+ enumerators in Sukissa (Ouenzé) and Moukoundzi-Ngouaka (Makélékélé), with further arrondissements intended later. This is targeted-neighborhood evidence, not proof of a citywide street census.
+- Added the World Bank's September 2023 completion report: DURQuaP **did not complete the extension of street addressing** in Brazzaville and Pointe-Noire. Partial outputs may exist, but a complete citywide street/address inventory cannot be assumed.
 - These two sources give us a practical provenance trail: identify Mega Soft's final deliverables, the municipal urban observatory archive, and the street/address database produced under DURQuaP.
 
 
 ## Registry snapshot
 
 - Street records: 843
-- Evidence records: 112
+- Evidence records: 114
 - Street-locality links: 697
 - Duplicate street IDs: 0
 - Duplicate evidence IDs: 0
