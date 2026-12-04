@@ -12,7 +12,7 @@
 - Street records: 841
 - Evidence records: 106
 - Street-locality links: 695
-- Duplicate street IDs: 1
+- Duplicate street IDs: 0
 - Duplicate evidence IDs: 0
 - Broken street/evidence references in locality links: 0
 
