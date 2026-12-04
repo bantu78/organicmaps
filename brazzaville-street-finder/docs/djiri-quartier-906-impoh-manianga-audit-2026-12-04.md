@@ -42,3 +42,45 @@ The Djiri Hebdo report is especially relevant because it describes an actual loc
 ## Next step
 
 Continue with **quartier 907 Makabandilou**.
+
+## Google Maps — seconde passe détaillée et réconciliation (2026-12-04)
+
+Une nouvelle session en vue Plan a fermé le panneau latéral et balayé la zone Manianga/Impoh Manianga aux zooms 16, 17, 18 et 19. Le viewport approximatif était centré autour de -4.15, 15.2794; cette coordonnée est un centre de carte, pas un point de voie.
+
+### Résultat cartographique
+Aucun nom de rue n'a été détecté directement imprimé sur les tuiles, même au zoom 19. Les noms recherchés et non visibles comme labels de tuiles sont :
+- Avenue Congo-Chine
+- Rue Odzio
+- Rue Itombi
+- Rue du 04 Mars
+- Rue Motokomba
+- Rue Jyongo-Ekiembe
+- Rue Indanga
+- RN2
+
+La carte montre des tracés de rues sans étiquettes textuelles. La RN2 n'a pas non plus été lue comme label de tuile dans cette vue. Les POI visibles (Gendarmerie Manianga, Poste Manianga, Mairie de Kintélé, écoles, fermes, résidences, hôtels, commerces, etc.) et les localités Manianga, Jubilé, Makabandjilou/Makabandilou sont exclus du registre des voies. Les labels de POI ne sont pas utilisés pour inférer des rues.
+
+### Réconciliation et ajouts au registre
+Le contrôle du registre a montré que plusieurs pistes du premier audit n'étaient pas encore des identités dans streets.csv. Les candidats suivants ont donc été ajoutés avec leurs graphies source :
+- ST-BZV-0861 — Rue Odzio (Djiri Hebdo 2022, Q906).
+- ST-BZV-0862 — Rue Itombi (Djiri Hebdo 2022, Q906); ne pas fusionner avec Rue Itoumbi ST-BZV-0098.
+- ST-BZV-0863 — Rue du 04 Mars (Djiri Hebdo 2022, Q906); alias Rue du 4 Mars conservé.
+- ST-BZV-0864 — Rue Motokomba (Journal officiel 2022 n°28, 39 rue, Q906).
+- ST-BZV-0865 — Rue Jyongo-Ekiembe (La Semaine Africaine 2024 n°4254, 5 rue, Q906).
+- ST-BZV-0866 — Rue Indanga (La Semaine Africaine 2020 n°3926, 11 rue, quartier Impoh Manianga; code 906 à confirmer).
+- ST-BZV-0262 — Avenue de l'Amitié Congo-Chine existait déjà; une relation documentaire à Q906 a été ajoutée à partir de Djiri Hebdo. Son occurrence GeoView/OSM près du cimetière d'Itatolo reste un ancrage distinct à contrôler.
+
+Les relations de localisation documentaires ont été ajoutées dans street_localities.csv. Les noms issus du reportage de quartier restent `review_required` car il s'agit d'un témoignage local rapporté, non d'une normalisation municipale; les adresses officielles de Rue Motokomba et Rue Jyongo-Ekiembe sont enregistrées comme ancrages d'adresse. Rue Indanga conserve une réserve sur le code de quartier.
+
+### Sources ajoutées au catalogue
+- `DJIRI_HEBDO_2022_01` — opération locale de dénomination/adressage.
+- `SGG_JO_2022_28_MOTOKOMBA` — adresse officielle Rue Motokomba.
+- `LSA_2024_4254_JYONGO` — adresse Rue Jyongo-Ekiembe.
+- `LSA_2020_3926_INDANGA` — adresse Rue Indanga.
+- `LSA_2021_4106_RN2_Q906` — ancrage de corridor RN2, non une identité de rue.
+- `GOOGLE_MAPS_DJIRI_Q906_2026` — résultat cartographique négatif.
+
+### Conclusion
+Google Maps n'affiche aucun nom de rue local sur les tuiles consultées pour Q906, mais le quartier dispose de plusieurs voies nommées documentées. L'absence de labels n'invalide pas les sources locales ou officielles. Les six nouvelles identités ont été ajoutées comme candidates, aucune n'est confirmée sur la seule base de Google Maps.
+
+Source Google Maps : https://www.google.com/maps/search/Impoh+Manianga,+Djiri,+Brazzaville,+Republic+of+the+Congo/
