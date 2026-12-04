@@ -25,17 +25,31 @@
 - These two sources give us a practical provenance trail: identify Mega Soft's final deliverables, the municipal urban observatory archive, and the street/address database produced under DURQuaP.
 
 
-## Registry snapshot
+## Registry snapshot — refreshed after Djiri reconciliation
 
-- Street records: 843
-- Evidence records: 114
-- Street-locality links: 697
+- Street identities: 873
+- Source-catalog records: 103
+- Street-locality links: 762
 - Duplicate street IDs: 0
-- Duplicate evidence IDs: 0
-- Broken street/evidence references in locality links: 0
+- Duplicate source-catalog IDs: 0
+- The locality table contains multiple links per street by design; its 762 rows refer to 542 distinct street IDs.
+- The eight-quartier Djiri reconciliation added 20 candidate identities (ST-BZV-0846–0848 and ST-BZV-0859–0875). No new identity was promoted to confirmed.
+- All counts are records/links, not a count of unique confirmed physical streets.
 
 ## Important limitations
 
 - These counts are registry records, not a count of confirmed unique physical streets.
 - Gazette business/association addresses prove a named address anchor only. They do not establish full street geometry, length, endpoints, or continuous locality coverage.
 - Some annual Gazette batches are still to be checked, especially 2021 and 2023, and candidates still require reconciliation against Google Maps/OSM geometry and independent sources.
+
+
+## Djiri — eight-quartier reconciliation (2026-12-04)
+
+- Completed a quartier-by-quartier reconciliation for Q901–Q908, combining Google Maps tile-label observations, official address anchors, local press and map-family leads.
+- Q902: 13 Google Maps road labels at zoom 19 plus Rue Nkouma at zoom 15; documentary additions and two road-type candidates recorded.
+- Q903, Q905, Q906, Q907: Google Maps displayed no local street labels in the explored tiles; documentary candidates were retained and never treated as disproven.
+- Q904: 11 road labels visible at zoom 18; all reconciled to existing candidate identities.
+- Q908: the Google Maps search result returned a viewport whose reported centre appeared spatially incompatible with Djiri; its central-Brazzaville labels were excluded from Q908 evidence.
+- New documentary candidate identities added: Rue Adzi, Avenue des Ambassadeurs, Avenue Enganga Cocotier, Avenue Mbochi, Rue des Trois Martyrs, Rue Odzio, Rue Itombi, Rue du 04 Mars, Rue Motokomba, Rue Jyongo-Ekiembe, Rue Indanga, Rue Ngandzoua, Rue Abili, Rue Doukaye, Rue Ndaki, Rue Tsiatou, Rue Oyale, Avenue Dieudonné Ngankoussou, Rue Saint-Théodore, Rue Ossere.
+- Existing identity-to-locality links were added only where supported; unresolved segments and locality conflicts remain marked review_required.
+- Full synthesis: docs/google-maps-djiri-eight-quarter-synthesis-2026-12-04.md.
