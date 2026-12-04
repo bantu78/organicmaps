@@ -25,14 +25,17 @@ This is the initial documentary audit for **quartier 903 Matari**, following qua
 - “Rue Mouanga” is described in Nkombo / Saint-Denis; do not shift it into 903 based only on the fact that Saint-Denis was later annexed to Matari. Its exact administrative location and continuity remain open.
 - Do not treat the market, hospital, radio/television station, satellite station, schools or roundabouts as street identities.
 
-## Registry impact
+## Registry impact (updated after Q903 reconciliation)
 
-- New identities added: **0**.
+- New candidate identity added: **ST-BZV-0849 Rue Arc-en-ciel**.
+- Evidence: Le Courrier de Kinshasa (11 March 2014) explicitly places the street in Q903; the 2024 property-registration notice n°454/2024/BZ-C gives 28 bis rue Arc-en-ciel, quartier 903 Matari, 9-BZV.
+- Existing candidate ST-BZV-0655 Rue des Fermiers now has an additional official 2025 address anchor in « quartier Kombo Matari »; this is not automatically assigned to Q903.
+- Existing candidate ST-BZV-0825 Rue N.D. remains in the register with its source abbreviation unchanged.
 - Existing identities promoted to confirmed: **0**.
-- New named candidate lead: **Rue Arc-en-ciel**.
 - Unnamed access-road lead: Saint-Denis access from Marché Massengo to the Moungouni satellite station.
-- Additional locality leads not yet assigned to 903: Rue Des Fermiers (quartier Kombo Matari); Rue Mouanga (Nkombo / Saint-Denis); Avenue de la télévision nationale (quartier-number discrepancy).
+- Additional locality leads not assigned to 903: Rue des Fermiers (Kombo Matari); Rue Mouanga (Nkombo / Saint-Denis); Avenue de la télévision nationale (quartier-number discrepancy).
 - Google Maps street labels visually confirmed in this pass: **0**.
+- Detailed reconciliation: `docs/djiri-quartier-903-googlemaps-registry-reconciliation-2026-12-04.md`.
 
 ## Source register
 
