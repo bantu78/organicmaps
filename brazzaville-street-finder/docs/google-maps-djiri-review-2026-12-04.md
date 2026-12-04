@@ -1,8 +1,16 @@
 # Google Maps Djiri review — 2026-12-04
 
-## Outcome
+## Final outcome — research phase closed with explicit limitations
 
-**No new street identity was promoted from this browser pass.** The pass returned six strings, but the map interaction did not establish that all six are road labels physically located in arrondissement 9 (Djiri). Several labels look like business/user-generated labels, and two overlap existing registry identities with conflicting locality evidence. Preserve the raw observations as unverified leads; do not increment the registry.
+**The Djiri research phase is closed for this iteration, but the Google Maps visual audit is inconclusive.** The live browser run completed 56 steps over 444 seconds. Google Maps tiles repeatedly rendered black, so no road label was visually confirmed from zoom-16 map viewports. Do not describe this as a complete visual coverage of Djiri. No new identity was added and no existing candidate was promoted.
+
+The run did retrieve one additional external map lead, **Rue Ekomissa Patrick**, reported by Yandex Maps at approximately -4.1690, 15.3001 in Commune de Djiri. This is a single-source lead, not a confirmed street identity. It should be added to the candidate queue only after checking the exact Yandex feature and independent corroboration.
+
+Two existing registry candidates now have stronger documentary address anchors:
+- **Rue Enième / Rue Enième Djiri**: ARMP directory address “07, Rue Enième Djiri” (and another listing at 07 Rue Enième Djiri). This confirms an address string associated with Djiri, not full road geometry. Existing registry entries ST-BZV-0054 (“Rue Enième Djiri”) and ST-BZV-0605 (“Rue Enième”) may be duplicate/variant identities and must be reconciled, not counted twice.
+- **Rue Ossobé / Rue Ossobe Massengo**: the ARMP directory lists “40 Rue Ossobe Massengo Djiri”; an official Journal officiel extract separately gives “55, rue Ossobé, Soprogi, Massengo, Djiri”. These are strong address anchors for Rue Ossobé in Djiri/Massengo. Existing ST-BZV-0082 (“Rue Ossobe Massengo”) and ST-BZV-0570 (“Rue Ossobe”) may be variants/aliases or distinct road objects; do not merge without map geometry.
+
+A third lead, Rue Djoué, remains unresolved: the 2014 Gazette extract address code 5-BZV points to Ouenzé, conflicting with any attribution to Djiri.
 
 ## Raw browser observations
 
