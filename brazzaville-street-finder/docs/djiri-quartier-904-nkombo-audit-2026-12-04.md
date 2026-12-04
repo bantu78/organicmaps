@@ -25,12 +25,13 @@ Initial documentary audit for **quartier 904 Nkombo**. The administrative name i
 - “Rue nkombo” on OpenAlfa/GeoView is map-data discovery evidence only and may be a derived label; do not count it as independent confirmation.
 - Address records prove use of a road name at an address, not full geometry.
 
-## Registry impact
+## Registry impact (updated after Q904 reconciliation)
 
-- New identities added: 0.
+- Seven candidate identities added: ST-BZV-0850 Rue Otsouamva; ST-BZV-0851 Rue Tsongo; ST-BZV-0852 Rue Djiri; ST-BZV-0853 Rue Saint-Rufin; ST-BZV-0854 Rue Victoire; ST-BZV-0855 Avenue des Fermiers; ST-BZV-0856 Avenue du Maréchal Gallieni.
+- Existing candidates retained with additional review: ST-BZV-0643 Rue Ikémou; ST-BZV-0823 Rue Ikemou; ST-BZV-0676 Rue Mokana; ST-BZV-0828 Rue des Bambous; ST-BZV-0645 Rue Bokotaka; ST-BZV-0673 Rue Kitaba; ST-BZV-0759 Rue Bokotama.
 - Existing identities promoted to confirmed: 0.
-- Candidate leads: Rue Ikémou, Rue Mokana, Rue Otsouamva, Rue Tsongo, Rue Djiri, Rue Saint-Rufin, Rue Victoire, Avenue des Fermiers, Rue des Bambous.
-- Google Maps street labels visually confirmed: 0.
+- Google Maps labels visually confirmed: Avenue de la Paix and Avenue du Maréchal Gallieni; P20 is excluded as a numbered route.
+- Detailed reconciliation: `docs/djiri-quartier-904-googlemaps-registry-reconciliation-2026-12-04.md`.
 
 ## Source register
 
