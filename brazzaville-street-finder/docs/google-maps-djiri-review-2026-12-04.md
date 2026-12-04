@@ -1,55 +1,90 @@
-# Google Maps Djiri review — 2026-12-04
+# Djiri (arrondissement 9) — research closure and Google Maps audit — 2026-12-04
 
-## Final outcome — research phase closed with explicit limitations
+## Decision
 
-**The Djiri research phase is closed for this iteration, but the Google Maps visual audit is inconclusive.** The live browser run completed 56 steps over 444 seconds. Google Maps tiles repeatedly rendered black, so no road label was visually confirmed from zoom-16 map viewports. Do not describe this as a complete visual coverage of Djiri. No new identity was added and no existing candidate was promoted.
+The **documentary desk-research phase for Djiri is closed for this project pass**. The Google Maps visual audit is marked **inconclusive**, not complete: repeated map-tile failures prevented a reliable systematic viewport review. We can move to Poto-Poto as the next arrondissement, but retain a follow-up gap for a future stable Google Maps session.
 
-The run did retrieve one additional external map lead, **Rue Ekomissa Patrick**, reported by Yandex Maps at approximately -4.1690, 15.3001 in Commune de Djiri. This is a single-source lead, not a confirmed street identity. It should be added to the candidate queue only after checking the exact Yandex feature and independent corroboration.
+No street identity was promoted to confirmed status in this pass. Existing registry candidates remain candidates unless otherwise stated below.
 
-Two existing registry candidates now have stronger documentary address anchors:
-- **Rue Enième / Rue Enième Djiri**: ARMP directory address “07, Rue Enième Djiri” (and another listing at 07 Rue Enième Djiri). This confirms an address string associated with Djiri, not full road geometry. Existing registry entries ST-BZV-0054 (“Rue Enième Djiri”) and ST-BZV-0605 (“Rue Enième”) may be duplicate/variant identities and must be reconciled, not counted twice.
-- **Rue Ossobé / Rue Ossobe Massengo**: the ARMP directory lists “40 Rue Ossobe Massengo Djiri”; an official Journal officiel extract separately gives “55, rue Ossobé, Soprogi, Massengo, Djiri”. These are strong address anchors for Rue Ossobé in Djiri/Massengo. Existing ST-BZV-0082 (“Rue Ossobe Massengo”) and ST-BZV-0570 (“Rue Ossobe”) may be variants/aliases or distinct road objects; do not merge without map geometry.
+## Administrative extent and coverage context
 
-A third lead, Rue Djoué, remains unresolved: the 2014 Gazette extract address code 5-BZV points to Ouenzé, conflicting with any attribution to Djiri.
+- Djiri is arrondissement 9 of Brazzaville, created by Law No. 9-2011 of 17 May 2011. Official law: https://www.sgg.cg/JO/2011/congo-jo-2011-21.pdf#page=3
+- Published geographical research describes Djiri as 83.46 km² and identifies eight quartiers: Mikalou Madzouna, Jacques Opangault, Matari, Nkombo, Itatolo, Impoh Manianga, Makabandilou and Académie Bilolo. A 2024 study says its boundary reference is IGN Congo plus field survey: https://revue.lavse.org/wp-content/uploads/2024/11/24-TAP-BAKANAHONDA-Syviney-Franck-Laurel.pdf#page=15
+- The 2025 study also publishes an administrative map of Djiri and its neighbouring arrondissements, with OSM as the cartographic source: https://riges-uao.net/wp-content/uploads/journal/published_paper/volume-18/issue-1/HPrQFJBq.pdf#page=11
+- The OSM2CDR extract uses an OSM boundary with bbox 15.2325,-4.22387,15.3246,-4.09684 and reports 81.4 km² / 931 km of roads. Its area differs from the 83.46 km² research figure; use the administrative/IGN boundary as the authority, not the OSM-derived area. Page: https://osm2cdr.ru/map/congo/brazzaville-departement/djiri-arrondissement-9/
 
-## Raw browser observations
+## Google Maps browser audit
 
-The Google Maps browser pass reported the following strings around several map centers:
+A controlled attempt was made to inspect Djiri around these viewport centers:
 
-| Raw label | Initial treatment | Reason |
-|---|---|---|
-| Rue Djoue | Review existing Rue Djoué candidate; do not create duplicate | Existing ST-BZV-0579 is already a candidate from business-directory addresses in Moungali. A 2014 Gazette extract reports “165BIS, RUE DJOUE” with arrondissement code 5-BZV (Ouenzé), which conflicts with the browser's Djiri attribution. Exact object and spelling/locality need map-level verification. |
-| Rue Lénine | Existing identity only; no new row | ST-BZV-0002 already exists. Independent published material identifies Rue Lénine in Moungali and/or Ouenzé; this pass does not establish a Djiri segment. |
-| Street Royaume | Hold as unverified label | English-style generic label; no independent corroboration located in this pass. Could be a user-entered POI/road label. |
-| Street cocktail 242 | Exclude from street registry pending contrary evidence | Likely business/POI wording; no independent road evidence. |
-| 242 Tacos Street | Exclude from street registry pending contrary evidence | Likely business/POI wording; no independent road evidence. |
-| Fashion street | Exclude from street registry pending contrary evidence | Generic English-style label; likely informal/POI wording; no independent road evidence. |
-| STREET FOOD / BONELESS AFR street food | Excluded | Explicitly identified by the browser pass as businesses/POIs, not roads. |
+| Center (lat, lon) | Zoom | Result |
+|---|---:|---|
+| -4.1257, 15.3143 | 16 | Tiles failed |
+| -4.1257, 15.3300 | 17 | Tiles failed |
+| -4.1281, 15.3227 | 16 | Tiles failed |
+| -4.1846, 15.2535 | 17 | Tiles failed |
+| -4.1850, 15.2535 | 15 | Context only; no street detail |
+| -4.1600, 15.2800 | 13 | Context only |
+| -4.1500, 15.2700 | 14 | Context only |
 
-## Independent-source checks
+Google Maps rendered black/failed map tiles during the attempt. Consequently:
+- No road label was visually confirmed on the Google Maps canvas.
+- The earlier pass that returned Rue Djoue and Rue Lénine around central Brazzaville did not establish that these labels lie inside Djiri; do not attribute them to Djiri.
+- Google searches for “Rue Enième Djiri” and “Rue Ossobe Massengo Djiri” did not return a verifiable road feature.
+- The eastern and southern parts were not systematically inspected at street-label zoom. Do not interpret this as evidence that Djiri has few named roads.
 
-- A published Gazette scan contains the address “165BIS, RUE DJOUE” with code “5-BZV”; the code is consistent with arrondissement 5 (Ouenzé), not arrondissement 9 (Djiri). This is an address anchor, not proof of the complete street geometry. Source: https://lasemaineafricaine.info/wp-content/uploads/2024/03/3383.pdf#page=18
-- A published history of Brazzaville's streets describes Rue Lénine among streets of Moungali and Ouenzé. Source: https://www.cesbc.org/publications/banzouzi_jp/histoire_des_rues_de_brazzaville.htm
-- ADIAC reporting identifies Rue Lénine in the fourth arrondissement, Moungali, in the context of a cleanup route from Avenue Marien-Ngouabi via Avenue des Trois Martyrs. Source: https://www.adiac-congo.com/node/165172
-- The ARMP directory contains current address anchors for “Rue Enième Djiri” and “Rue Ossobe Massengo Djiri”; these are useful future Djiri leads, but each needs separate road-object and map verification. Source: https://armp.cg/services-companies.php?lang=fr
+## OSM-derived street-name discovery
 
-## Quality and coverage limitations
+OSM2CDR lists the following named roads within its Djiri (arrondissement 9) map extract. This is an OSM-derived source family; OpenAlfa, OSM and OSM-derived map products are **one evidence family**, not independent votes.
 
-1. This browser pass was not a systematic arrondissement grid: no complete viewport grid, tile coordinates, or saved screenshots were captured.
-2. The browser agent's broad conclusion that Djiri has only a handful of named roads is not accepted. Sparse rendered labels are not evidence that the road network is sparse or unnamed.
-3. A map center coordinate is not sufficient to assign an entire named road to an arrondissement; the visible label and road geometry must be tied to the administrative boundary.
-4. Do not infer that “Rue Djoue” is the same identity as “Rue Djoué” without checking the actual road object. Do not merge the Gazette address and Google label solely on name similarity.
-5. The statement that Djiri is a “small arrondissement/suburb” is rejected; Djiri is arrondissement 9 of Brazzaville and its size/coverage should be assessed from authoritative boundary data, not guessed.
+| Name shown by OSM2CDR | Listed mapped length | Registry state |
+|---|---:|---|
+| Deuxième Sortie Nord | 8.5 km | No matching identity row found; hold as a new candidate lead |
+| Rue Kimongo | 2.2 km | Existing candidate ST-BZV-0410 |
+| Rue Loukolela | 2.1 km | Existing candidate ST-BZV-0436; locality and possible overlap with Talangaï require checking |
+| Rue Maman Mbouale | 1.7 km | Existing candidate ST-BZV-0456; likely boundary/locality issue because Maman Mbouale is also used for a Talangaï quarter |
+| Rue Ekassa | 1.6 km | Existing candidate ST-BZV-0389 |
+| Avenue de la Haute Tension | 1.3 km | Existing candidate ST-BZV-0267 |
+| Rue Abondji | 1.3 km | Existing candidate ST-BZV-0333 |
+| Avenue de l'Amitié Congo-Chine | 1.1 km | Existing candidate ST-BZV-0262 |
 
-## Next verification
+The OSM2CDR page reports 931 km of roads in the boundary extract, including 836.1 km residential, 27.8 km trunk, 26.6 km unclassified, 23 km service, 13.4 km primary and 4 km tertiary. This is a measure of mapped road length, not named streets or unique street identities. The page's map passport reports OSM data 2026-03-15; do not describe it as an independent survey. Source: https://osm2cdr.ru/map/congo/brazzaville-departement/djiri-arrondissement-9/
 
-- Re-run Djiri as a controlled 3x3 or larger viewport grid, with fixed zoom 15–17 and recorded viewport centers/screenshots.
-- Prioritize current address leads “Rue Enième Djiri” and “Rue Ossobe Massengo Djiri” from ARMP, then confirm the road labels/geometry and administrative boundary.
-- Resolve Rue Djoué's locality attribution using its full road trace and the relevant arrondissement boundary.
-- Keep all raw browser strings in a review queue until a second independent source family confirms the street identity.
+## Documentary and address leads
+
+### ARMP official company directory
+
+The ARMP directory gives two explicit address anchors:
+- ETABLISSEMENT BOTONDA PLURI-SERVICES: “07, Rue Enième Djiri, Brazzaville” (registry candidate ST-BZV-0054).
+- ETS EXAU BUSINESS: “40, Rue Ossobe Massengo Djiri, Brazzaville” (the registry currently contains ST-BZV-0082 “Rue Ossobe Massengo” and ST-BZV-0570 “Rue Ossobe”; do not merge or split these identities until the actual road objects and spelling are checked).
+
+These are official directory address anchors, not proof of the complete road geometry. Source: https://armp.cg/services-companies.php?lang=fr
+
+### Land/public-notice address leads
+
+A 2019 *La Semaine Africaine* land notice includes “11, Rue Indanga (qtier Impoh Manianga)” among Brazzaville property addresses. This is a useful Djiri/Impoh Manianga lead; the notice does not establish the road geometry or endpoints. Source: https://lasemaineafricaine.info/wp-content/uploads/2020/09/3926.pdf#page=12
+
+Other names appearing in the same notice include Rue Louingui, Rue Loukolela and Rue Nkombo-Tsika, but the extracted table layout makes some row-to-arrondissement associations ambiguous. Do not assign these to Djiri from the name alone.
+
+### Yandex Maps lead
+
+The browser research reported “Rue Ekomissa Patrick” at approximately -4.1690, 15.3001 in the Commune de Djiri, attributed to Yandex Maps. No independent second source was found in this pass. It is a **single-source candidate lead only** and is not added to the registry yet.
+
+## Previous Google Maps labels rejected for Djiri attribution
+
+- Rue Djoue: existing city-wide candidate ST-BZV-0579, with other address evidence in Moungali/Ouenzé; the earlier map center was not a verified Djiri viewport.
+- Rue Lénine: existing identity ST-BZV-0002, with independent evidence in Moungali/Ouenzé; not established in Djiri.
+- Street Royaume, Street cocktail 242, 242 Tacos Street, Fashion street: no independent road evidence; likely informal or POI/business labels.
+- STREET FOOD and BONELESS AFR street food: POI/business labels, excluded.
 
 ## Registry impact
 
-- Street identities added: **0**
+- New identities added: **0**
 - Existing identities promoted: **0**
-- Existing Rue Djoué and Rue Lénine records retained unchanged.
+- Existing candidates with useful Djiri-related evidence retained: ST-BZV-0054 Rue Enième Djiri; ST-BZV-0082 Rue Ossobe Massengo; ST-BZV-0570 Rue Ossobe; ST-BZV-0262 Avenue de l'Amitié Congo-Chine; ST-BZV-0267 Avenue de la Haute Tension; ST-BZV-0333 Rue Abondji; ST-BZV-0389 Rue Ekassa; ST-BZV-0410 Rue Kimongo; ST-BZV-0436 Rue Loukolela; ST-BZV-0456 Rue Maman Mbouale.
+- New unregistered leads to revisit: Deuxième Sortie Nord; Rue Ekomissa Patrick; Rue Indanga.
+- No visual Google Maps street-label coverage was achieved because of tile failures.
+
+## Closure status
+
+**Documentary review: closed for this pass. Google Maps visual review: inconclusive / deferred.** Move to Poto-Poto next, keeping the Djiri follow-up list available for a future browser session.
