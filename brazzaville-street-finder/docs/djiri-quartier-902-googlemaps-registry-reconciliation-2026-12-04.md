@@ -56,3 +56,53 @@ Branche : `agent/brazzaville-street-finder`.
 
 ## Conclusion
 La réconciliation a éliminé le risque de créer des doublons à partir des onze labels Google Maps et a permis d'ajouter trois identités documentées, avec leur provenance et leurs incertitudes. Q902 reste ouvert pour la géolocalisation et la résolution du conflit Enganga Cocotier. Le travail continue dans Djiri, quartier par quartier.
+
+
+## F. Vérification Google Maps approfondie (zoom 14–19, 2026-12-04)
+
+Une nouvelle session a été menée autour du rond-point Jacques Opangault, avec balayage horizontal et vertical au zoom 19.
+
+### 13 labels directement visibles sur les tuiles à zoom 19
+- Avenue des Ambassadeurs
+- Avenue Enganga Cocotier
+- Rue Adzi
+- Rue Assoko
+- Rue Malanda
+- Rue Ndolo
+- Rue Itoumbi
+- Rue des Trois Martyrs (affiché « Des Trois Martyrs » au zoom 14)
+- Avenue Mbochi
+- Avenue de Ngamaba
+- Avenue de l'Intendance
+- La Barrière Street
+- Avenue Marien Ngouabi
+
+Autre label : Rue Nkouma visible à zoom 15.
+
+### Coordonnées et précautions
+Le navigateur ne fournit pas les coordonnées individuelles des labels. Le viewport initial est centré à -4.2238894, 15.2746662 et le viewport rapproché à -4.2238893, 15.2939566. Ce sont des centres de carte, non des coordonnées de voies. Aucune coordonnée de rue n'est ajoutée.
+Les labels de zoom 18 forment une vue élargie sur plusieurs secteurs de Brazzaville et ne sont pas attribués à Q902. RN1, RN2, N2 et P20 sont des corridors numérotés; Le Congo est un cours d'eau. Les établissements, écoles, commerces, résidences, rond-point et viaduc sont des POI/ouvrages, pas des voies.
+
+### Correspondance au registre
+- Avenue des Ambassadeurs → ST-BZV-0847.
+- Avenue Enganga Cocotier → ST-BZV-0848 (conflit avec « Rue Enganga Cocotier » au quartier Lycée Thomas Sankara dans le JO 2018).
+- Rue Adzi → ST-BZV-0846.
+- Rue Assoko → ST-BZV-0043 (ancrage Talangaï conservé).
+- Rue Malanda → ST-BZV-0451 (distincte de Malanda Roch et Faustin Malanda).
+- Rue Ndolo → ST-BZV-0052 (ancrage Talangaï conservé).
+- Rue Itoumbi → ST-BZV-0098.
+- Rue des Trois Martyrs → ST-BZV-0860 (candidat distinct de Avenue des Trois Martyrs ST-BZV-0159, conflit de type à résoudre).
+- Avenue Mbochi → ST-BZV-0859 (distincte de Rue Mbochi ST-BZV-0070 et Rue Mbochis ST-BZV-0008).
+- Avenue de Ngamaba → ST-BZV-0238 (ancrage Moungali conservé).
+- Avenue de l'Intendance → ST-BZV-0217 (ancrage Ouenzé conservé).
+- La Barrière Street → ST-BZV-0240.
+- Avenue Marien Ngouabi → ST-BZV-0303.
+- Rue Nkouma (zoom 15) → ST-BZV-0151.
+
+Les 13 labels à zoom 19 sont des observations cartographiques, pas des preuves d'officialité ou de géométrie. Aucune identité n'est promue à « confirmed ». Les relations de localisation ajoutées au registre restent en `review_required`, car le viewport ciblé ne géoréférence pas chaque segment.
+
+### Mise à jour du registre et sources
+Le catalogue de preuves contient maintenant `GOOGLE_MAPS_DJIRI_Q902_2026`. Les relations `map_label_anchor_in` ont été ajoutées pour les 13 labels zoom 19 et Rue Nkouma. Deux entrées séparées ont été créées pour préserver le type observé : ST-BZV-0859 Avenue Mbochi et ST-BZV-0860 Rue des Trois Martyrs. Les anciennes localisations Talangaï, Moungali et Ouenzé n'ont pas été effacées.
+
+### Conclusion révisée
+Q902 possède désormais 13 labels de voies observés directement sur les tuiles à zoom 19, auxquels s'ajoute Rue Nkouma observée à zoom 15. Le registre a été enrichi sans inventer de coordonnées ni fusionner des noms de type différent. La clôture administrative de Q902 nécessite encore l'examen des géométries et des limites du quartier.
