@@ -52,3 +52,32 @@ Branche : `agent/brazzaville-street-finder`.
 
 ## Conclusion
 Q903 apporte désormais une voie nommée soutenue par deux familles de sources indépendantes : Rue Arc-en-ciel. La passe Google Maps n'a pas affiché de labels routiers locaux, mais cela n'invalide pas les sources documentaires. Rue des Fermiers reste associée à Kombo Matari sans rattachement définitif à Q903. Le travail reste dans Djiri et le prochain quartier à traiter est Q904 Nkombo.
+
+
+## D. Relevé Google Maps approfondi — zooms 16 à 19 (2026-12-04)
+
+La nouvelle session en vue Plan a balayé Matari / Marché Massengo / noyau Matari-Djiri aux zooms 16, 17, 18 et 19.
+
+### Labels de voies observés directement sur les tuiles
+- **Avenue Sergent ALONGO** (zoom 16) : visible à l'est du noyau Matari-Djiri, dans le secteur Kintélé près du Stade olympique. Ne pas l'attribuer à Q903.
+- **N1** (zoom 16) : route nationale, exclue du décompte des rues locales.
+- **Le Congo**, **Djiri River**, **Djili River** : cours d'eau, exclus.
+Aucun autre nom de voie locale n'a été identifié sur les tuiles dans le noyau Matari aux zooms 16–19.
+
+### Vérification des pistes documentaires
+- **Rue Arc-en-ciel (ST-BZV-0849)** : le nom n'est pas imprimé sur les tuiles consultées. Les sources documentaires déjà cataloguées restent fortes : Le Courrier de Kinshasa (2014) et annonce légale 2024 n°454/2024/BZ-C (28 bis rue Arc-en-ciel, quartier 903 Matari). L'absence Google Maps ne réfute pas la voie.
+- **Rue des Fermiers (ST-BZV-0655)** : aucun label de tuile. Le Journal officiel 2025 n°10 donne une adresse au quartier Kombo Matari, arrondissement 9. Ne pas assimiler automatiquement Kombo Matari au seul quartier administratif 903.
+- **Accès Marché Massengo–Moungouni** : aucun nom de voie n'a été relevé; le marché est un POI, pas une voie. Ne pas inventer un nom pour l'accès.
+- **Avenue des Fermiers (ST-BZV-0855)** : demeure une identité distincte de Rue des Fermiers, liée à Nkombo par le JO 2016 n°49.
+
+### POI, marchés et secteurs exclus
+Marché Djiri, Marché Massengo, Stade olympique, Viaduc Kintélé, écoles, fermes, commerces, résidences et arrêts de bus sont exclus des voies. Les labels Matari, Djiri et Village de la Joie sont des secteurs, non des rues. Les cours d'eau Le Congo, Djiri River et Djili River sont également exclus.
+
+### Secteurs sans labels
+Les zones résidentielles autour du Marché Djiri, entre le marché et le stade, à l'ouest des cours d'eau et vers Village de la Joie n'affichent pas de noms de voies locales sur les tuiles consultées. Les zooms 18 et 19 n'ont pas révélé de nouveaux labels locaux. Cette absence d'affichage ne prouve pas l'absence de rues.
+
+### Décision de registre
+Aucun nouveau nom n'est créé à partir de cette passe. ST-BZV-0849 Rue Arc-en-ciel et ST-BZV-0655 Rue des Fermiers restent des pistes documentaires. Avenue Sergent ALONGO n'est pas attribuée à Q903. N1, cours d'eau, marchés et POI sont exclus.
+
+Source de la session : https://www.google.com/maps/search/Matari,+Djiri,+Brazzaville,+Republic+of+the+Congo/
+Catalogue : `GOOGLE_MAPS_DJIRI_Q903_2026`.
