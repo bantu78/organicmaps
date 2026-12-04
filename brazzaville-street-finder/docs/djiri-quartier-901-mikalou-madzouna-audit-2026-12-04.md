@@ -26,7 +26,7 @@ No road is promoted to confirmed identity solely from one address. A numbered ad
 | Rue Okassa | Journal officiel 2026, Récépissé n°0170, gives “57, rue Okassa, quartier 901 Mikalou-Madzouna, arrondissement 9 Djiri”. | Official address anchor; no matching identity found in the current street registry at audit time. |
 | Rue Oyonfoula | Journal officiel 2026, Récépissé n°0064, gives “49, rue Oyonfoula, quartier Mikalou-Madzouma, arrondissement 9 Djiri”. A 2015 Journal officiel notice also gives “49, rue Oyonfoula, Mikalou II, Djiri”. | Strong address anchor across two official notices/years. The quartier label varies in precision; do not infer full geometry. |
 | Rue Oyabi | La Semaine Africaine, 23 February 2024, property-registration notice: “12, rue Oyabi (quartier 901 Mikalou)”, with arrondissement code 9-BZV. | Address/property notice anchor; spelling and current use require map/field check. |
-| Rue Émeraude / Avenue Émeraude | Journal officiel 2015 gives “1, rue Emeraude, Mikalou II, Djiri”; Journal officiel 2026 gives “8 bis, rue Emeraude, quartier Mikalou, arrondissement 9 Djiri”; ARMP lists “01, Rue Emeraude, Mikalou 2”. A 2017 land notice uses “37, avenue Emeraude” with 9-BZV. | Strong evidence of a named road in Djiri/Mikalou, but a material road-type conflict (Rue vs Avenue) and locality granularity issue remain. Existing registry candidate ST-BZV-0610 is Rue Emeraude. Do not silently change type or assume all references point to one continuous object until map geometry is checked. |
+| Rue Émeraude / Avenue Émeraude | Journal officiel 2015 gives “1, rue Emeraude, Mikalou II, Djiri”; Journal officiel 2026 gives “8 bis, rue Emeraude, quartier Mikalou, arrondissement 9 Djiri”; ARMP lists “01, Rue Emeraude, Mikalou 2”. | Strong evidence of a named road in Djiri/Mikalou, but a material road-type conflict (Rue vs Avenue) and locality granularity issue remain. Existing registry candidate ST-BZV-0610 is Rue Emeraude. Do not silently change type or assume all references point to one continuous object until map geometry is checked. |
 
 ### Additional local evidence, not enough to resolve geometry
 
@@ -62,7 +62,6 @@ No road is promoted to confirmed identity solely from one address. A numbered ad
 8. Journal officiel 2015, n°10 — 1 rue Emeraude, Mikalou II, Djiri. https://archive.gazettes.africa/archive/cg/2015/cg-journal-officiel-dated-2015-03-05-no-10.pdf
 9. Journal officiel 2026, n°23 — 8 bis rue Emeraude, quartier Mikalou, Djiri. https://sgg.cg/JO/2026/congo-jo-2026-23-2.pdf
 10. ARMP, official directory — 01 rue Emeraude, Mikalou 2. https://armp.cg/services-companies.php?lang=fr
-11. La Semaine Africaine, 2017, n°3721 — 37 avenue Emeraude, 9-BZV. https://lasemaineafricaine.info/wp-content/uploads/2024/03/3741.pdf
 12. Malouono Livangou, 2023, “Impacts des risques naturels et sanitaires à Brazzaville” — avenue Emeraude in Mikalou-Madzouna; Avenue des Pylônes in Ngambio. https://www.revuegeo-univdaloa.net/sites/default/files/2023-02/DaloG%C3%A9o_007_06.pdf
 
 ## Next step
