@@ -696,3 +696,8 @@
 "ST-BZV-0839","Mayanga","address_anchor_in","E-SGG-2021-46B","corroborated","20 rue Banzanza Pauline, quartier Mayanga, arrondissement 8 Madibou."
 "ST-BZV-0844","Itsali","address_anchor_in","E-SGG-2021-20B","corroborated","21 avenue Alexis de la Rivière, quartier Itsali, arrondissement 7 Mfilou."
 "ST-BZV-0845","Mpissa","address_anchor_in","E-SGG-2023-44","corroborated","330 rue Buana Kibongui, quartier Mpissa, arrondissement 2 Bacongo."
+"ST-BZV-0846","Jacques Opangault (quartier 902)","address_anchor_in","E-SGG-2023-50","corroborated","Journal officiel 2023 n°50 : 13 rue Adzi, quartier 902 Jacques Opangault, arrondissement 9 Djiri. Adresse ponctuelle; ne prouve pas le tracé complet."
+"ST-BZV-0847","Jacques Opangault (quartier 902)","address_anchor_in","E-SGG-2014-50","corroborated","Journal officiel 2014 n°50 : 48 avenue des Ambassadeurs, Jacques Opangault, Djiri. Adresse ponctuelle; ne prouve pas le tracé complet."
+"ST-BZV-0847","Jacques Opangault (quartier 902)","reported_in","E-ACI-DJIRI-2025","corroborated","ACI 2025 nomme Avenue des Ambassadeurs dans le contexte des travaux/salubrité du quartier 902."
+"ST-BZV-0848","Jacques Opangault (quartier 902)","reported_in","E-ACI-DJIRI-2025","corroborated","ACI 2025 associe Avenue Enganga Cocotier au quartier 902 Jacques Opangault."
+"ST-BZV-0848","Lycée Thomas Sankara (Djiri; quartier administratif à préciser)","address_anchor_in","E-SGG-2018-41","corroborated","Journal officiel 2018 n°41 : 30 rue Enganga Cocotier, quartier Lycée Thomas Sankara, arrondissement 9 Djiri. Conserver ce rattachement distinct de Q902 jusqu'à contrôle de géométrie."
