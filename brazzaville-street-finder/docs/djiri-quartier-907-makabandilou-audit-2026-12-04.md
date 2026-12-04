@@ -43,3 +43,31 @@ A 2025 academic map marks Q907 Makabandilou and the adjacent Q908 Académie Bilo
 ## Next step
 
 Continue with **quartier 908 Académie Bilolo**.
+
+## Google Maps — seconde passe détaillée et réconciliation (2026-12-04)
+
+Une session Google Maps en vue Plan, panneau latéral fermé, a balayé Makabandilou aux zooms 16, 17, 18 et 19. Le centre approximatif du viewport était -4.1538, 15.2995; il ne s'agit pas d'une coordonnée de voie.
+
+### Résultat cartographique
+Aucun nom de rue n'a été directement imprimé sur les tuiles dans le secteur exploré. Le seul libellé local clairement visible est « Makabandilou-VSD », qui désigne un secteur/localité. Les voies recherchées et non visibles comme labels de tuiles sont Rue Ngandzoua, Rue Abili, Rue Doukaye, Rue Ndaki, Rue Tsiatou, Rue Kintélé et Rue Oyale.
+
+Les POI visibles (Jetstream Aviation Congo, NewsCafe, établissements de santé, écoles, commerces, résidences, églises, etc.) sont exclus. L'adresse d'une église « 10 Rue Kimbouta La Frontière » est un texte d'adresse de POI, pas un label routier. Aucun nom de voie n'est déduit depuis ces fiches.
+
+### Réconciliation et ajouts au registre
+Les six noms suivants ne figuraient pas encore comme identités dans streets.csv et ont été ajoutés comme candidats documentaires :
+- ST-BZV-0867 — Rue Ngandzoua : JO 2025 n°32, 3 rue, Q907.
+- ST-BZV-0868 — Rue Abili : JO 2026 n°29, 7 rue, Q907.
+- ST-BZV-0869 — Rue Doukaye : JO 2012 n°32, 1 rue, quartier Makabandilou; code 907 non explicite.
+- ST-BZV-0870 — Rue Ndaki : répertoire secondaire, Pharmacie Exodus, 01 rue Ndaki, Makabandilou; source primaire à vérifier.
+- ST-BZV-0871 — Rue Tsiatou : La Semaine Africaine 2021 n°4106, 70 rue, quartier Makabandilou; code 907 non explicite dans l'extrait.
+- ST-BZV-0872 — Rue Oyale : La Semaine Africaine 2020 n°3977, quartier 907 Makabandilou.
+- ST-BZV-0030 Rue Kintélé existait déjà; une relation Q907 a été ajoutée à partir de la même source 2020. Ses autres ancrages de localité ne sont pas supprimés.
+
+Les relations de localisation ont été ajoutées avec prudence : les adresses explicitement Q907 sont corroborées comme ancrages ponctuels; les cas sans code 907, issus de copies tierces ou d'annuaires secondaires restent `review_required`.
+
+### Conclusion
+Google Maps n'a livré aucun nouveau nom de voie pour Q907, mais cela ne réfute pas les adresses officielles et les annonces légales. Six identités documentaires ont été ajoutées et Rue Kintélé a reçu un ancrage Q907. Aucune voie n'est promue à « confirmed » et aucune géométrie n'est inventée.
+
+Sources de la session :
+- Google Maps : https://www.google.com/maps/search/Makabandilou,+Djiri,+Brazzaville,+Republic+of+the+Congo/
+- Catalogue : `GOOGLE_MAPS_DJIRI_Q907_2026`.
