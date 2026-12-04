@@ -89,3 +89,31 @@ The browser research reported “Rue Ekomissa Patrick” at approximately -4.169
 ## Closure status
 
 **Documentary review: closed for this pass. Google Maps visual review: inconclusive / deferred.** Move to Poto-Poto next, keeping the Djiri follow-up list available for a future browser session.
+
+
+## Second Google Maps diagnostic and systematic pass — 2026-12-04
+
+A second TinyFish browser diagnostic used Google Maps around -4.169, 15.30 with a Stealth browser and a Congo-configured proxy. That diagnostic reported that the map canvas, roads, buildings and some POI labels loaded, with no error message. It did **not** capture named street labels.
+
+A subsequent wider automated pass attempted zoom levels 14, 15 and 16 and movements across central, northern, southern, eastern and western Djiri. The final structured result reported:
+- no explicitly named local street, avenue, route or boulevard could be read from Google Maps;
+- map tiles / vector road labels did not load reliably during the wider pass;
+- N1 and P20 were mentioned only as broad route identifiers, not as Djiri-specific local street names;
+- visible names such as Marché Djiri, Arrêt général de Djiri, Usine de traitement d'eau de Djiri, Rivière Djiri and Rivière Lifoula are POIs or geographic features, not street identities.
+
+The two runs are not truly contradictory: the point diagnostic could render a general map and POIs at one viewport, while the wider zoom-and-pan audit failed to produce usable local road labels. **Google Maps is therefore intermittently renderable but not yet a reliable street-label capture source for Djiri in this browser setup.** Do not infer that Djiri lacks named streets.
+
+### Additional documentary road-name leads
+
+A 2025 geographical study map for Djiri explicitly represents RN2, Route Ngamakosso, Avenue Itatolo, Avenue de Djiri and Avenue Mikalou. These are documentary candidates; the map's underlying cartographic source is OSM, so this is not an independent map-data family. Source: https://riges-uao.net/wp-content/uploads/journal/published_paper/volume-18/issue-1/hAkUDD1U.pdf#page=15
+
+An Agence Congolaise d'Information report on road maintenance in Djiri names:
+- Avenue de la Révolution in quartier 901 Mikalou Madzouna;
+- Avenue des Ambassadeurs and Avenue Enganga Cocotier in quartier 902 Jacques Opangault.
+These are stronger local documentary leads, but they still need independent corroboration or geometry review before promotion. Source: https://www.aci.cg/brazza-assainissement-appel-aux-populations-a-participer-a-la-salubrite-dans-leurs-quartiers/
+
+A 2022 Djiri Hebdo item discusses an address/identification initiative for main streets in quartier 906 Impoh Manianga, mentioning Avenue Congo-Chine. Treat this as a further local lead and verify the exact wording/type against another source. Source: https://www.fichier-pdf.fr/2022/03/11/djiri-hebdo-n1/
+
+### Updated Google Maps status
+
+**Point-level map rendering: successful in one diagnostic. Systematic street-label audit: unsuccessful/inconclusive.** No registry changes are justified by this run. Continue documentary triangulation and revisit Google Maps using smaller, individually targeted viewports rather than treating the arrondissement-wide pass as complete.
