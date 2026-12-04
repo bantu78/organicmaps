@@ -31,14 +31,14 @@ A 2023 academic study provides a mapped localization of Jacques Opangault and de
 - **Rue Jacques Opangault / Avenue Jacques Opangault:** ARMP listings and business listings use variants of this name, but the retrieved addresses do not consistently establish quartier 902. Do not add it to the 902 inventory until the exact locality and geometry are resolved.
 - **Rue Adzi** is currently the only named Rue supported by an exact official street-numbered address in this pass; other institution names, schools, roundabouts and points of interest are not street identities.
 
-## Registry impact
+## Registry impact (updated after Q902 reconciliation)
 
-- New identities added: **0**.
+- New candidate identities added: **3** — ST-BZV-0846 Rue Adzi; ST-BZV-0847 Avenue des Ambassadeurs; ST-BZV-0848 Avenue Enganga Cocotier.
 - Existing identities promoted to confirmed: **0**.
-- Existing candidates with useful new evidence: none identified in the current registry for Rue Adzi, Avenue des Ambassadeurs or Avenue Enganga Cocotier.
-- Candidate identities to add after duplicate/geometry review: **Rue Adzi; Avenue des Ambassadeurs; Avenue Enganga Cocotier**.
-- Locality conflict to preserve: **Enganga Cocotier** (2018: quartier Lycée Thomas Sankara; 2025: quartier 902 Jacques Opangault).
-- Google Maps labels visually confirmed during this pass: **0**. This report uses documentary and address sources, not a successful live Google Maps label capture.
+- Four source records were added to `data/evidence/source_catalog.csv` (ACI 2025, Journal officiel 2014 n°50, 2023 n°50 and 2018 n°41).
+- Locality conflict preserved for ST-BZV-0848: 2018 address in quartier Lycée Thomas Sankara; 2025 ACI association with quartier 902 Jacques Opangault.
+- The first Google Maps pass produced 11 labels in a broad viewport, but no label was conclusively attributed to Q902. The follow-up zoom 16–19 session did not return a final result due to an internal tracking error.
+- Detailed reconciliation: `docs/djiri-quartier-902-googlemaps-registry-reconciliation-2026-12-04.md`.
 
 ## Source register
 
