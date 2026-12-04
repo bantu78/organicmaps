@@ -70,8 +70,9 @@ Other names appearing in the same notice include Rue Louingui, Rue Loukolela and
 
 The browser research reported “Rue Ekomissa Patrick” at approximately -4.1690, 15.3001 in the Commune de Djiri, attributed to Yandex Maps. No independent second source was found in this pass. It is a **single-source candidate lead only** and is not added to the registry yet.
 
-## Previous Google Maps labels rejected for Djiri attribution
+## Previous Google Maps labels rejected or retained as weak leads
 
+- Rue NGAMBELE: the 2026-12-03 batch-2 review records one low-confidence mention near Marché Djiri at approximately -4.1257, 15.3328 (ST-BZV-0248). It was mentioned only in run limitations, not in a structured road-label capture; retain as a weak lead, not a confirmed road label.
 - Rue Djoue: existing city-wide candidate ST-BZV-0579, with other address evidence in Moungali/Ouenzé; the earlier map center was not a verified Djiri viewport.
 - Rue Lénine: existing identity ST-BZV-0002, with independent evidence in Moungali/Ouenzé; not established in Djiri.
 - Street Royaume, Street cocktail 242, 242 Tacos Street, Fashion street: no independent road evidence; likely informal or POI/business labels.
