@@ -43,3 +43,20 @@ Initial documentary audit for **quartier 905 Itatolo**. This pass found official
 ## Next step
 
 Continue with **quartier 906 Impoh Manianga**.
+
+## Google Maps — seconde passe détaillée et réconciliation (2026-12-04)
+
+Une exploration de la vue Plan aux zooms 15–18 par balayage de grille n'a montré aucun nom de voie locale directement imprimé sur les tuiles dans les secteurs explorés d'Itatolo. Les libellés MANIANGA, Makabandilou-VSD, Résidence ODZISSA, Ferme Ibara, letsandzi et Maison Omega Nsela sont des secteurs, résidences ou POI, pas des rues. Les résultats de panneau latéral (mairie, cimetière, commissariat, écoles, fermes, commerces, hôtels, etc.) sont exclus du relevé des voies.
+
+### Réconciliation des candidats
+- **ST-BZV-0857 Rue Kindaki** : l'adresse officielle du Journal officiel 2024 n°43 donne 43 bis rue Kindaki, quartier Itatolo, arrondissement 9 Djiri. Relation `address_anchor_in` Q905 conservée. Google Maps n'affiche pas le label dans cette passe; absence non réfutante.
+- **ST-BZV-0858 Rue Ibolo** : l'annonce légale 489/2026/BZ-C, consultable par une copie tierce de La Semaine Africaine n°4335, cite Rue Ibolo, quartier Itatolo, 9-BZV. La relation Q905 est conservée en `review_required` car le numéro original de La Semaine Africaine et la source primaire ne sont pas encore vérifiés.
+- **ST-BZV-0262 Avenue de l'Amitié Congo-Chine** et **ST-BZV-0389 Rue Ekassa** : pistes d'un index GeoView dérivé d'OSM près du cimetière d'Itatolo. Les deux relations sont ajoutées comme ancrages cartographiques à proximité, en `review_required`; elles ne sont pas une corroboration indépendante et ne prouvent pas à elles seules le rattachement administratif à Q905.
+- **Trois Poteaux** : reste un nom de zone/localité, pas une identité de rue.
+- **Rue des Fermiers** : ne pas attribuer automatiquement à Q905; le JO 2025 cite « Kombo Matari », qui n'est pas assimilé sans preuve au seul quartier 903.
+- **Avenue des Fermiers** : ST-BZV-0855 demeure une identité distincte à Nkombo (Q904), ne pas fusionner avec Rue des Fermiers.
+
+La source `GOOGLE_MAPS_DJIRI_Q905_2026` a été ajoutée au catalogue de preuves. Aucune nouvelle identité de rue n'a été créée depuis cette passe Google Maps. Les relations de localisation des candidats restent distinctes des validations de géométrie.
+
+## Conclusion révisée
+La passe Google Maps ne découvre pas de nouveau nom de voie pour Q905, mais elle n'invalide pas les sources documentaires. Rue Kindaki reste une candidate officielle solidement ancrée; Rue Ibolo reste une candidate à vérifier sur source primaire; Avenue de l'Amitié Congo-Chine et Rue Ekassa restent des pistes de la seule famille OSM/GeoView.
