@@ -62,3 +62,25 @@ Le rapprochement a évité les doublons les plus évidents, mais il met aussi au
 - ARMP, répertoire officiel, rue Émeraude : https://armp.cg/services-companies.php?lang=fr
 - Avis foncier 2019, Rue Mouali, quartier Mikalou II, 6-BZV : https://lasemaineafricaine.info/wp-content/uploads/2020/09/3942.pdf#page=4
 - ACI 2025, avenue de la Révolution Q901 : https://www.aci.cg/brazza-assainissement-appel-aux-populations-a-participer-a-la-salubrite-dans-leurs-quartiers/
+
+
+## E. Vérification Google Maps ciblée complémentaire (zoom 16–19)
+
+Une deuxième session ciblée a cherché les labels au voisinage du secteur Mikalou. Google Maps ne montre pas « Mikalou-Madzouna » comme label distinct : il affiche « Mikalou », « Talangaï » et « Djiri ». La description du lieu Mikalou indique une position à cheval entre les arrondissements 6 et 9. Cela confirme que le nom Mikalou seul n'est pas une preuve suffisante d'appartenance au quartier administratif 901.
+
+### Labels visibles sur les tuiles selon la session
+- Rue Ndolo : label visible.
+- Rue Mouali : label visible.
+- Avenue Marien Ngouabi : label visible.
+- Rue Assoko : label visible (autre label observé pendant la session).
+- Rue Mbe : le résultat d'automatisation affirme un label visible, mais la recherche associée renvoie aussi un fast-food « rue mbe ». Il faut donc une capture/coordonnée du label de tuile avant de retenir ce nom comme identité routière.
+- Boulevard du Kougao, Avenue de la Révolution, Rue Opagué, Rue Okassa, Rue Oyonfoula, Rue Oyabi et Rue Emeraude : non localisés sur les tuiles de cette zone pendant cette session. Cette absence ne réfute pas les adresses officielles ou les sources documentaires.
+
+### Précaution sur les coordonnées
+Le résultat automatique a fourni des valeurs présentées comme « coordonnées approximatives (centre carte au moment de la vérification) », dont plusieurs identiques. Elles ne sont donc **pas des coordonnées individuelles des labels**. En outre, la latitude a été restituée sans signe négatif alors que Brazzaville se trouve au sud de l'équateur. Ces valeurs sont rejetées comme coordonnées de rues et ne doivent pas être utilisées dans le registre.
+
+### Rue Assoko
+Le label Rue Assoko est apparu directement sur les tuiles, mais l'identité existante ST-BZV-0043 est déjà liée à des adresses et labels de Talangaï. Sans point GPS du label et géométrie, ne pas déplacer ST-BZV-0043 vers Q901 ni créer une homonyme.
+
+### Résultat révisé
+La session ciblée confirme la présence visuelle de plusieurs noms dans le secteur cartographique large de Mikalou, mais **ne prouve pas leur appartenance au quartier 901**. Elle renforce l'importance du contrôle de la limite Djiri/Talangaï. Aucune coordonnée de rue n'est ajoutée et aucune identité n'est promue.
