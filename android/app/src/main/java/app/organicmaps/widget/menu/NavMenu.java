@@ -2,6 +2,9 @@ package app.organicmaps.widget.menu;
 
 import android.graphics.drawable.Drawable;
 import android.location.Location;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.SystemClock;
 import android.util.Pair;
 import android.view.View;
 import android.widget.Button;
@@ -49,6 +52,22 @@ public class NavMenu implements DefaultLifecycleObserver
   private final AppCompatActivity mActivity;
   private final NavMenuListener mNavMenuListener;
   private final Runnable mTtsStateListener = this::refreshTts;
+  private final Handler mHandler = new Handler(Looper.getMainLooper());
+  private Button mPauseResume;
+  private int mLastRemainingSeconds;
+  private long mPauseStartedAtMs = -1L;
+  private final Runnable mPausedEtaUpdater = new Runnable() {
+    @Override
+    public void run()
+    {
+      if (mPauseStartedAtMs < 0)
+        return;
+      final int pausedSeconds = (int) ((SystemClock.elapsedRealtime() - mPauseStartedAtMs) / 1000);
+      updateTimeLeft(mLastRemainingSeconds + pausedSeconds);
+      updateTimeEstimate(mLastRemainingSeconds);
+      mHandler.postDelayed(this, 1000L);
+    }
+  };
 
   private int currentPeekHeight = 0;
   private Mode mSpeedMode = Mode.Normal;
@@ -116,6 +135,9 @@ public class NavMenu implements DefaultLifecycleObserver
     mSettings.setOnClickListener(v -> onSettingsClicked());
     mTts = bottomFrame.findViewById(R.id.tts_volume);
     mTts.setOnClickListener(v -> onTtsClicked());
+    mPauseResume = bottomFrame.findViewById(R.id.pause_resume);
+    mPauseResume.setOnClickListener(v -> mNavMenuListener.onPauseResumeClicked());
+    updatePauseButton(false);
     Button stop = bottomFrame.findViewById(R.id.stop);
     stop.setOnClickListener(v -> onStopClicked());
     UiUtils.updateRedButton(stop);
@@ -128,6 +150,8 @@ public class NavMenu implements DefaultLifecycleObserver
   public void onDestroy(@NonNull LifecycleOwner owner)
   {
     TtsPlayer.removeStateChangedListener(mTtsStateListener);
+    mPauseStartedAtMs = -1L;
+    mHandler.removeCallbacks(mPausedEtaUpdater);
   }
 
   private void onStopClicked()
@@ -273,10 +297,40 @@ public class NavMenu implements DefaultLifecycleObserver
     mSpeedUnits.setText(speedAndUnits.second);
   }
 
+  public void updatePauseButton(boolean paused)
+  {
+    mPauseResume.setText(paused ? R.string.navigation_resume_button : R.string.navigation_pause_button);
+    if (paused)
+    {
+      if (mPauseStartedAtMs < 0)
+      {
+        mPauseStartedAtMs = SystemClock.elapsedRealtime();
+        mHandler.removeCallbacks(mPausedEtaUpdater);
+        mHandler.post(mPausedEtaUpdater);
+      }
+    }
+    else if (mPauseStartedAtMs >= 0)
+    {
+      mPauseStartedAtMs = -1L;
+      mHandler.removeCallbacks(mPausedEtaUpdater);
+      updateTime(mLastRemainingSeconds);
+    }
+  }
+
   public void update(@NonNull RoutingInfo info)
   {
     updateSpeedView(info);
-    updateTime(info.totalTimeInSeconds);
+    if (mPauseStartedAtMs < 0)
+    {
+      mLastRemainingSeconds = info.totalTimeInSeconds;
+      updateTime(mLastRemainingSeconds);
+    }
+    else
+    {
+      final int pausedSeconds = (int) ((SystemClock.elapsedRealtime() - mPauseStartedAtMs) / 1000);
+      updateTimeLeft(mLastRemainingSeconds + pausedSeconds);
+      updateTimeEstimate(mLastRemainingSeconds);
+    }
     mDistanceValue.setText(info.distToTarget.mDistanceStr);
     mDistanceUnits.setText(info.distToTarget.getUnitsStr(mActivity.getApplicationContext()));
     mRouteProgress.setProgressCompat((int) info.completionPercent, true);
@@ -284,6 +338,8 @@ public class NavMenu implements DefaultLifecycleObserver
 
   public interface NavMenuListener
   {
+    void onPauseResumeClicked();
+
     void onStopClicked();
 
     void onSettingsClicked();

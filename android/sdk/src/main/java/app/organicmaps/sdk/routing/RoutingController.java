@@ -138,6 +138,8 @@ public class RoutingController
 
   private BuildState mBuildState = BuildState.NONE;
   private State mState = State.NONE;
+  private boolean mNavigationPaused;
+  private boolean mNavigationManuallyPaused;
   @Nullable
   private PendingPoiPick mPendingPoiPick;
   // Cached computeCanPickMyPosition() of the armed pick. Filled on the first ask, so arming a pick does not call into
@@ -283,6 +285,11 @@ public class RoutingController
     final boolean wasNavigating = mState == State.NAVIGATION;
     mState = newState;
     final boolean isNavigating = mState == State.NAVIGATION;
+    if (!isNavigating)
+    {
+      mNavigationPaused = false;
+      mNavigationManuallyPaused = false;
+    }
 
     if (isNavigating != wasNavigating)
       notifyNavigationState(isNavigating);
@@ -1144,6 +1151,44 @@ public class RoutingController
   public boolean isNavigating()
   {
     return mState == State.NAVIGATION;
+  }
+
+  public boolean isNavigationPaused()
+  {
+    return mNavigationPaused;
+  }
+
+  public boolean isNavigationManuallyPaused()
+  {
+    return mNavigationManuallyPaused;
+  }
+
+  /** Pauses route following without closing the route or deleting its saved points. */
+  public boolean pauseNavigation(boolean manual)
+  {
+    if (!isNavigating() || isFollowingTrack())
+      return false;
+    if (mNavigationPaused)
+    {
+      if (manual)
+        mNavigationManuallyPaused = true;
+      return false;
+    }
+    Framework.nativeDisableFollowing();
+    mNavigationPaused = true;
+    mNavigationManuallyPaused = manual;
+    return true;
+  }
+
+  /** Resumes the existing route; unlike cancel(), this preserves the active route. */
+  public boolean resumeNavigation()
+  {
+    if (!isNavigating() || isFollowingTrack() || !mNavigationPaused)
+      return false;
+    Framework.nativeFollowRoute();
+    mNavigationPaused = false;
+    mNavigationManuallyPaused = false;
+    return true;
   }
 
   public boolean isVehicleNavigation()
