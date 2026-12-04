@@ -39,3 +39,26 @@ A 2025 geographic study map explicitly labels CQ 908 Académie Bilolo and its ad
 ## Next step
 
 The initial documentary audit of all eight Djiri quartiers (901–908) is now complete. The next phase should be a geometry and map-label validation pass within Djiri, resolving locality boundaries and duplicate/variant road names before any candidate is promoted to confirmed.
+
+
+## Google Maps — seconde passe et contrôle de pertinence spatiale (2026-12-04)
+
+Une session Google Maps en vue Plan a examiné les zooms 15–19 pour la recherche « Académie Bilolo, Djiri ». Le résultat doit être interprété avec une réserve majeure : le centre/repère retourné par l'automatisation était -4.2744215, 15.2787081, position qui paraît spatialement incompatible avec le quartier 908 de Djiri. La vue au zoom 16 affichait notamment des rues centrales de Brazzaville (Avenue du Maréchal Foch, Rue Béhangle, Rue du Colonel Brisset, Avenue de l'Amitié, Avenue de la 2ème Division Blindée, Boulevard Denis Sassou Nguesso, Rue de Reims, Avenue de l'Indépendance, etc.). Ces labels ne sont pas attribués à Q908.
+
+Au zoom 17, les noms Avenue Dieudonné Ngankoussou, Rue Saint-Théodore, Rue Ossere, Rue Ossio et Rue Mamona sont rapportés comme visibles dans le bas-centre de la vue. Mais faute de coordonnées individuelles et compte tenu du décalage spatial majeur du viewport, **ils ne sont pas retenus comme confirmation Google Maps de leur présence à Q908**. Les noms de rues centraux ne sont pas non plus importés dans le registre de Q908. Les labels Djiri et Makabandilou visibles à zoom 15–16 ne suffisent pas à géolocaliser chaque segment.
+
+### Réconciliation documentaire et mises à jour du registre
+Les identités documentaires manquantes ont été ajoutées :
+- ST-BZV-0873 — Avenue Dieudonné Ngankoussou : Journal officiel 2025 n°43, 1 avenue, quartier 908 Bilolo-Académie.
+- ST-BZV-0874 — Rue Saint-Théodore : La Semaine Africaine 2025 n°4275, 28 rue, quartier Bilolo-Académie; code 908 non explicite dans l'extrait.
+- ST-BZV-0875 — Rue Ossere : La Semaine Africaine 2026 n°4346, 7 rue, quartier 908 Bilolo-Académie.
+- ST-BZV-0752 — Rue Ossio existait déjà avec un ancrage Talangaï; une relation Q908 a été ajoutée en `review_required`, sans effacer l'ancrage antérieur.
+- ST-BZV-0740 — Rue Mamona existait déjà; le JO 2016 la situe à Bilolo, Djiri, mais le sous-quartier 908 n'est pas explicite. Relation Q908 conservée en `review_required`.
+
+Les sources documentaires ont été ajoutées au catalogue. Aucun lien de localisation issu de cette session Google Maps n'a été ajouté, car la position de la carte n'est pas suffisamment fiable pour attribuer les segments à Q908.
+
+### Décision
+Les voies de Q908 sont retenues sur la base des adresses officielles et annonces légales, non sur la base du rendu cartographique contaminé. L'audit Google Maps de cette session est conservé comme diagnostic de qualité de recherche, pas comme preuve de rue dans Q908. Les géométries et les limites exactes restent à contrôler.
+
+Source Google Maps : https://www.google.com/maps/search/Academie+Bilolo,+Djiri,+Brazzaville,+Republic+of+the+Congo/
+Catalogue : `GOOGLE_MAPS_DJIRI_Q908_2026`.
