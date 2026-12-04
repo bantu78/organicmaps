@@ -37,3 +37,40 @@ La première campagne Google Maps des huit quartiers est terminée, mais elle n'
 - Q908 : `google-maps-djiri-quartier-908-academie-bilolo-2026-12-04.md`
 
 Branche : `agent/brazzaville-street-finder`.
+
+
+## Phase 2 — réconciliation quartier par quartier (2026-12-04)
+
+Cette phase a rapproché les observations cartographiques des huit quartiers des identités et preuves déjà présentes dans les CSV. Elle a aussi créé les identités candidates manquantes lorsque des sources documentaires explicites existaient.
+
+| Quartier | Réconciliation et décision |
+|---|---|
+| 901 Mikalou-Madzouna | 5 labels cartographiques rapprochés. Rue Ndolo, Rue Mouali et Avenue Marien Ngouabi correspondent à des identités existantes, avec conflits de localité/continuité à résoudre. Rue Mbe et Boulevard du Kougao restent des leads non géolocalisés. Les sources documentaires Rue Opagué, Rue Okassa, Rue Oyonfoula, Rue Oyabi et Avenue de la Révolution sont conservées; aucun nouveau record permanent créé dans cette phase. |
+| 902 Jacques Opangault | 13 labels directement visibles à zoom 19 et Rue Nkouma à zoom 15. Trois identités documentaires ajoutées (Rue Adzi, Avenue des Ambassadeurs, Avenue Enganga Cocotier) et deux candidates distinctes pour préserver les types observés (Avenue Mbochi, Rue des Trois Martyrs). Les autres labels sont rapprochés des identités existantes. |
+| 903 Matari | Aucun nom de voie locale directement visible sur les tuiles. Rue Arc-en-ciel est fortement étayée par deux familles documentaires; Rue des Fermiers reste liée à Kombo Matari, sans assimilation automatique à Q903. Aucun nouveau nom issu de Google Maps. |
+| 904 Nkombo | 11 labels directement visibles à zoom 18, tous rapprochés d'identités existantes. Aucune nouvelle identité créée. Les variantes Rue Victoire/Rue de la Victoire et Avenue des Fermiers/Rue des Fermiers restent séparées. |
+| 905 Itatolo | Aucun label de voie locale visible. Rue Kindaki garde son ancrage officiel Q905; Rue Ibolo reste à vérifier sur source primaire; Avenue de l'Amitié Congo-Chine et Rue Ekassa restent des pistes GeoView/OSM près du cimetière, sans corroboration indépendante. Aucun nouveau nom créé. |
+| 906 Impoh Manianga | Aucun label de voie visible sur Google Maps. Six identités documentaires ajoutées : Rue Odzio, Rue Itombi, Rue du 04 Mars, Rue Motokomba, Rue Jyongo-Ekiembe et Rue Indanga. Avenue Congo-Chine était déjà présente et reçoit un ancrage documentaire Q906. |
+| 907 Makabandilou | Aucun label de voie visible. Six identités documentaires ajoutées : Rue Ngandzoua, Rue Abili, Rue Doukaye, Rue Ndaki, Rue Tsiatou et Rue Oyale. Rue Kintélé existait déjà et reçoit un ancrage Q907. |
+| 908 Académie Bilolo | La session Google Maps a livré une vue spatialement incohérente (centre rapporté -4.2744215, 15.2787081, avec des rues centrales de Brazzaville). Ses labels ne sont pas utilisés comme preuves Q908. Trois identités documentaires ajoutées : Avenue Dieudonné Ngankoussou, Rue Saint-Théodore et Rue Ossere. Rue Ossio et Rue Mamona existaient déjà; leurs liens Q908 restent à contrôler. |
+
+### Contrôle de cohérence du registre après les ajouts
+- `streets.csv` contient **873 identités uniques** au moment de cette vérification.
+- Aucun identifiant en double n'a été détecté.
+- **20 nouvelles identités** ont été ajoutées au cours de cette phase : ST-BZV-0846 à ST-BZV-0848 et ST-BZV-0859 à ST-BZV-0875.
+- Les nouvelles identités restent au statut `candidate`; aucune n'a été promue à `confirmed` sur la seule base d'une adresse ou d'un label Google Maps.
+- Les relations de localisation incertaines sont conservées en `review_required`. Les anciens ancrages Talangaï, Moungali, Ouenzé et autres localités ne sont pas effacés pour forcer une attribution au quartier ciblé.
+- Les centres de viewport ne sont jamais utilisés comme coordonnées de rue.
+
+### Rapports de réconciliation
+- Q901 : `djiri-quartier-901-googlemaps-registry-reconciliation-2026-12-04.md`
+- Q902 : `djiri-quartier-902-googlemaps-registry-reconciliation-2026-12-04.md`
+- Q903 : `djiri-quartier-903-googlemaps-registry-reconciliation-2026-12-04.md`
+- Q904 : `djiri-quartier-904-googlemaps-registry-reconciliation-2026-12-04.md`
+- Q905 : `djiri-quartier-905-itatolo-audit-2026-12-04.md`
+- Q906 : `djiri-quartier-906-impoh-manianga-audit-2026-12-04.md`
+- Q907 : `djiri-quartier-907-makabandilou-audit-2026-12-04.md`
+- Q908 : `djiri-quartier-908-academie-bilolo-audit-2026-12-04.md`
+
+## Conclusion de la phase 2
+Les huit quartiers de Djiri ont maintenant été parcourus et réconciliés au niveau documentaire/cartographique. Cela ne signifie pas que l'inventaire des rues de Djiri est exhaustif ni que toutes les limites de quartiers sont résolues. La suite technique utile est une phase de géométrie : récupérer les segments routiers, les comparer aux limites administratives des quartiers, résoudre les homonymes et continuités, puis seulement envisager le statut confirmé.
