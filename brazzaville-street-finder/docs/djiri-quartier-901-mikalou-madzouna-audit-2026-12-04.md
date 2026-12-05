@@ -538,3 +538,52 @@ Un CV indexé mentionne également **11 rue Assina, Mikalou 2, quartier Lycée**
 - Résultats d'examens CEPE 2025, Asseni Scolarité / Inspection Ouenze 2 : https://fr.scribd.com/document/884791910/ADMIS-OUENZE-2-BZV
 - Lycée Thomas Sankara A, fiche annuaire et plus code Q7V7+556 : https://www.africabizinfo.com/fr-CG/lyc%C3%A9e-thomas-sankara-a-06-887-7231
 - Lycée Thomas Sankara B, fiche annuaire et plus code Q7R7+MF2 : https://www.africabizinfo.com/fr-CG/lycee-thomas-sankara-b
+
+
+## Addendum — dix-septième passe : audit croisé de l’inventaire Gemini (2026-12-05)
+
+L’audit Gemini partagé par l’utilisateur a été traité comme un lot de pistes à contrôler, et non comme une source primaire. Les documents originaux retrouvés conduisent aux décisions suivantes.
+
+### Pistes renforcées ou nouvellement documentées
+
+| Voie | Source originale vérifiée | Décision |
+|---|---|---|
+| Rue Ibonga | *La Semaine Africaine* n°3358 (14 janvier 2014) publie « Rue Ibonga (Mikalou Madzouna) » dans une annonce foncière; une occurrence plus ancienne existe aussi dans le n°3207 (2012). | Identité et ancrage historique Mikalou-Madzouna corroborés. Pas de code 901 ni d’adresse numérotée dans la mention 2014 : conserver en secteur Mikalou-Madzouna, Q901 non confirmé. |
+| Rue Cité CNSS | Attestation d’immatriculation publiée sur Scribd, datée du 20 janvier 2023, donne « AF3/15 Rue CITE CNSS, Mikalou Madzouna, Djiri, Brazzaville ». | Adresse explicite dans Mikalou-Madzouna/Djiri; source fiscale individuelle reproduite par un tiers, non acte cadastral public. Candidate à examiner, sans association stricte Q901 faute de code 901. |
+| Deuxième avenue Mikalou II | ADIAC (2 octobre 2013) situe le croisement de Rue Inkouélé avec la deuxième avenue Mikalou II dans le quartier 901. | Association directe Q901 confirmée. Le libellé est un repère descriptif/local; ne pas créer une nouvelle identité routière distincte avant vérification cartographique et du nom officiel. |
+| Rue Madzouna | Un acte d’état civil indexé sur Scribd donne 10 rue Madzouna, Djiri (2016). Une annonce foncière de *La Semaine Africaine* n°3514 donne 15 rue Madzouna (Kombo), code 9-BZV (2015). | Le nom existe dans le secteur large de Djiri/9-BZV, mais les occurrences ne démontrent pas Q901; celle de Kombo est explicitement un autre secteur. Garder les adresses séparées, ne pas fusionner les segments. |
+
+### Pistes non retenues pour Q901
+
+- **Rue Andaïze** : *La Semaine Africaine* n°3187 (27 avril 2012) donne « quartier Kahounga Madzouna (rue Andaïze) » et « rue Andaïze-Matari », avec code 7-BZV. Cela ne constitue pas une preuve d’appartenance à Q901/Djiri; le code et la mention Matari imposent de la conserver comme piste de limite/hors périmètre.
+- **Rue Imagna Kahounga** : le Journal officiel 2018 n°23 donne 3 rue Imagna Kahounga, Mikalou Madzouna, arrondissement 6 Talangaï. Exclue du décompte strict Q901 tant que la contradiction administrative n’est pas résolue.
+- **Rue / avenue 5 Février** : les sources de l’audit montrent plusieurs références à Mikalou/Djiri et une voie desservant Kaounga, mais aussi des adresses attribuées à Talangaï. Le centre de vote École 5 Février est un repère de Q901, pas une preuve que toute la rue appartient au quartier. Conserver la candidate ST-BZV-0899 hors du décompte strict Q901.
+- **Rue Madzouna** ne doit pas être confondue avec le quartier Madzouna ni automatiquement assignée à Q901 à partir du seul arrondissement 9.
+
+### Résultat de la réconciliation
+
+- Une association de voie Q901 déjà documentée est mieux qualifiée : « deuxième avenue Mikalou II » est explicitement un croisement situé dans Q901, mais son statut d’identité routière reste à établir.
+- Rue Ibonga est renforcée comme voie du secteur historique Mikalou-Madzouna, sans preuve suffisante pour le code Q901.
+- Rue Cité CNSS est une nouvelle adresse candidate du secteur Mikalou-Madzouna/Djiri, mais repose sur une attestation individuelle hébergée sur Scribd; aucune géométrie ou limite Q901 n’est établie.
+- Rue Andaïze et Rue Imagna Kahounga ne sont pas promues à Q901.
+- Rue 5 Février et Rue Madzouna restent des pistes de secteur avec ambiguïtés territoriales.
+- **Le décompte strict Q901 ne change pas : 8 identités documentées à ce stade.** Ce nombre mesure les identités ayant des preuves textuelles explicites dans notre grille d’adjudication, pas le nombre réel total de rues du quartier.
+- Aucune géométrie ni coordonnée de rue n’est ajoutée. Aucun changement au registre CSV n’est effectué dans cette passe, car les nouvelles pistes doivent d’abord être comparées aux identifiants existants et à une carte exploitable.
+
+### Sources primaires et pages originales contrôlées
+
+1. ADIAC, 2 octobre 2013, croisement Rue Inkouélé / deuxième avenue Mikalou II dans Q901 : https://www.adiac-congo.com/content/djiri-medecins-dafrique-encourage-les-activites-dhygiene-et-dassainissement-mikalou-madzouna
+2. *La Semaine Africaine* n°3358, 14 janvier 2014, Rue Ibonga (Mikalou Madzouna), p. 10 : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3358.pdf#page=10
+3. *La Semaine Africaine* n°3207, juillet 2012, mention de Rue Ibonga dans une annonce foncière : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3207.pdf
+4. Attestation d’immatriculation, 20 janvier 2023, AF3/15 Rue Cité CNSS, Mikalou Madzouna, Djiri (copie publiée sur Scribd) : https://fr.scribd.com/document/1053352348/ATTESTATION-040084H3PK52LLO7D8PB-000000241535
+5. *La Semaine Africaine* n°3187, 27 avril 2012, Rue Andaïze / Kahounga Madzouna / Matari, code 7-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3187.pdf#page=18
+6. Journal officiel 2018 n°23, 3 rue Imagna Kahounga, Mikalou Madzouna, arrondissement 6 Talangaï : https://archive.gazettes.africa/archive/cg/2018/cg-journal-officiel-dated-2018-06-07-no-23.pdf#page=10
+7. *La Semaine Africaine* n°3514, 24 juillet 2015, 15 rue Madzouna (Kombo), code 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3514.pdf#page=20
+8. Acte d’état civil reproduit sur Scribd, adresse 10 rue Madzouna, Djiri, 2016 : https://fr.scribd.com/document/460907047/Dossier-Succ-DATSE06122019030729-pdf
+9. Journal officiel 2017 n°28, centres de vote du CQ 901 dont École 5 Février : https://www.sgg.cg/JO/2017/congo-jo-2017-28.pdf#page=72
+
+### Suite de travail
+
+1. Vérifier les doublons et les identifiants déjà présents pour Rue Ibonga et Rue Cité CNSS avant toute création dans le registre.
+2. Obtenir une vue cartographique stable de Mikalou-Madzouna/Q901 et relever les labels Google Maps individuellement; la passe visuelle n’est toujours pas validée.
+3. Chercher d’autres adresses numérotées indépendantes pour Rue Cité CNSS et Rue Ibonga, puis comparer leurs points aux limites Q901/Q903 et aux limites d’arrondissement.
