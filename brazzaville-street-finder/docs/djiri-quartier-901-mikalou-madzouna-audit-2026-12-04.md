@@ -378,3 +378,18 @@ Le précédent total de 18 était erroné : il mélangeait des rues de tout Mika
 - voies du reste de Djiri, non attribuables à Q901.
 
 Les rues simplement étiquetées Mikalou II, Djiri ne doivent jamais être comptées automatiquement comme Q901. La recherche continue sur les adresses, les annonces foncières, les intersections et la limite du quartier.
+
+
+## Addendum — douzième passe : séparation des types de voie et renforcement Q901 (2026-12-05)
+
+### Avenue Emeraude n’est pas automatiquement Rue Emeraude
+
+La source académique de 2022 ne cite pas « Rue Emeraude » : elle cite **l’avenue Emeraude** au quartier Mikalou-Madzouna dans le contexte de l’érosion. Pour respecter les types de voie, j’ajoute **ST-BZV-0898 Avenue Emeraude** comme candidate distincte. La candidate existante **ST-BZV-0610 Rue Emeraude** reste séparée et non confirmée. Aucune fusion Rue/Avenue n’est faite sans géométrie ou preuve d’alias.
+
+### Rue Oyabi — statut de l’ancrage Q901
+
+Le libellé « 12, rue Oyabi (quartier 901 Mikalou) » de La Semaine Africaine n°4218 est explicite. Le statut de l’association locale de Rue Oyabi est désormais `corroborated` dans le registre et dans le catalogue de sources. Cela confirme l’adresse Q901, pas les endpoints de la rue.
+
+### Décompte rigoureux à cette étape
+
+Le registre contient maintenant **8 identités de voie avec une preuve textuelle explicite Q901 ou Mikalou-Madzouna associée au secteur Q901** : Rue Opagué, Avenue de la Révolution, Rue Inkouélé, Rue Okassa, Rue Oyabi, Rue Mazingo, Rue Mah et Avenue Emeraude. Certaines restent à arbitrer (Rue Mah à cause d’une adresse contradictoire à Talangaï; Avenue Emeraude à cause du type de voie; Rue Okassa a plusieurs adresses mais pas de tracé complet). **Rue Ibonga** est conservée comme ancrage historique Mikalou-Madzouna sans code 901 explicite et n’est pas incluse dans ce décompte strict. Le total antérieur de 18 était un surcomptage dû à l’inclusion de rues de tout Mikalou II/Djiri.
