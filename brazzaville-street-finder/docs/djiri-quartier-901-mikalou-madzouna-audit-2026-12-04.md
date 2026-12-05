@@ -144,3 +144,56 @@ Source : https://www.adiac-congo.com/content/salubrite-lassociation-trait-dunion
 ### État du périmètre
 Q901 reste ouvert. Les nouvelles adresses élargissent le faisceau d'indices, mais ne remplacent pas le contrôle cartographique des limites et des segments. Le scan Google Maps visuel des labels individuels de Q901 reste à effectuer; aucun point d'adresse ou de centre de carte n'est converti en coordonnées de rue.
 
+## Addendum — quatrième passe Firecrawl + cartes publiques (2026-12-05)
+
+### Nouvelle rue associée explicitement au quartier 901
+
+**Rue Mazingo — ST-BZV-0889.** Firecrawl a lu le PDF original de *La Semaine Africaine*, n°3678 du vendredi 31 mars 2017. L'annonce légale n°297/2017/BZ-C indique une parcelle cadastrale au **87, rue Mazingo, quartier 901 Mikalou-Madzouna, arrondissement 9 Djiri** (réquisition 14629 du 13 juillet 2016; section P14B, bloc 3, parcelles 14 et 15). C'est un ancrage documentaire particulièrement utile : adresse, référence cadastrale, code de quartier et arrondissement figurent ensemble. Il ne donne toutefois pas le point GPS de la parcelle ni le tracé complet de la rue.
+
+### Nouvelles adresses officielles / cadastrales du secteur Mikalou II-Djiri
+
+| Identité | Adresse retrouvée | Source | Adjudication |
+|---|---|---|---|
+| Rue Okassa (ST-BZV-0884) | 20 rue Okassa, Mikalou II, arrondissement 9 Djiri | JO 2018 n°38 | Ancrage historique; le JO 2026 n°40 donne 57 rue Okassa, Q901 explicitement. |
+| Rue Lékoumou (ST-BZV-0888) | 68 rue Lékoumou, Mikalou II, 9-BZV (2014); 69 rue Lékoumou (2019); 03 rue Lékoumou, Mikalou II, Djiri (2024) | La Semaine Africaine 2014; JO 2019 n°13; JO 2024 n°42 | Plusieurs adresses sur une période de dix ans confortent l'identité et l'usage local; code Q901 non explicite dans ces notices. |
+| Rue Olly (ST-BZV-0890) | 04 rue Olly, Mikalou II, près du Lycée Thomas Sankara, arrondissement 9 Djiri | JO 2026 n°15 | Le lycée Thomas Sankara est répertorié comme centre de vote Q901 par le JO 2021 n°10; association probable au voisinage Q901, mais code de quartier absent de l'adresse. |
+| Rue Ngoiva (ST-BZV-0891) | 06 rue Ngoiva, Mikalou II, 9-BZV | La Semaine Africaine 2013 n°3350 | Candidat du secteur Djiri/Mikalou II; graphie à contrôler sur la page image et Q901 non explicite. |
+| Rue Oyonfoula (ST-BZV-0886) | 43 rue Oyonfoula, 9-BZV (2014), en plus de 49 rue Oyonfoula (2013 et 2026) | La Semaine Africaine 2014; JO 2013 et 2026 | Renforce la continuité du nom à Djiri; point de quartier exact non fourni par l'adresse 43. |
+
+### Contrôle anti-confusion des quartiers
+
+La recherche documentaire montre pourquoi il ne faut pas assimiler automatiquement chaque mention « Mikalou II » à Q901 :
+- Un mémoire universitaire de Batola sur les bassins versants de la Mikalou étudie « Mikalou II » dans les arrondissements 6 Talangaï et 7 Mfilou; il cite notamment Rue Ngoulayo et d'autres rues du secteur. Ces noms ne sont donc pas automatiquement importés dans le registre Q901.
+- Des résultats de presse pour « Rue Mazingo » à Mikalou, sans code de quartier, sont conservés comme indices secondaires seulement. Une autre occurrence « 3, rue Mazingo » dans le quartier La Poudrière apparaît dans une annonce foncière distincte; elle n'est pas fusionnée avec la Rue Mazingo de Q901 sans preuve de continuité.
+- Le libellé « Mikalou II » dans une adresse du 9e arrondissement Djiri peut être une zone de Q901, mais le code Q901 n'est retenu que lorsqu'une source le donne explicitement ou qu'un repère Q901 fiable permet de tester l'association.
+
+### Google Maps et autres cartes : résultat de la passe
+
+Firecrawl a ouvert les pages publiques Google Maps, mais les requêtes ciblées « Mikalou Madzouna », « Rue Mazingo » et « Rue Inkouélé » n'ont pas renvoyé de liste fiable de rues du Q901 :
+- « Mikalou Madzouna » est ramené au seul libellé générique « Mikalou ».
+- La requête « Rue Mazingo » renvoie des résultats hors secteur (par exemple Rue Mbaka, Marché Massengo, Moungali) : ces résultats sont rejetés.
+- La requête « Rue Inkouélé » renvoie des rues de Moungali et un résultat homonyme éloigné : rejetés.
+- Yandex Maps expose un POI « Complexe scolaire Thalès de Milet » dans la zone Djiri, Rue Nguele Okassa; ce POI ne constitue pas une preuve que Rue Okassa est la même voie que « Nguele Okassa », ni une coordonnée de Rue Okassa.
+
+Conclusion cartographique : les pages publiques Google Maps et Yandex servent ici de contrôles négatifs/repères de recherche, pas de validation du tracé. Aucune coordonnée de ces POI ou tuiles n'a été attribuée à une rue.
+
+### Sources Firecrawl intégrées au catalogue
+
+- La Semaine Africaine n°3678 (31 mars 2017), annonce cadastrale 87 rue Mazingo, Q901.
+- Journal officiel n°38-2018, 20 rue Okassa, Mikalou II, Djiri.
+- Journal officiel n°42-2024, 03 rue Lékoumou, Mikalou II, Djiri.
+- Journal officiel n°15-2026, 04 rue Olly, Mikalou II, Lycée Thomas Sankara, Djiri.
+- La Semaine Africaine n°3430 (26 septembre 2014), 68 rue Lékoumou et 43 rue Oyonfoula.
+- La Semaine Africaine n°3350 (13 décembre 2013), 06 rue Ngoiva, Mikalou II, 9-BZV.
+- Mémoire de Batola (2011) sur les bassins versants : utilisé pour éviter de confondre Mikalou II de Talangaï/Mfilou avec Q901 Djiri, pas pour importer automatiquement des noms de rues.
+- Google Maps public : pages de recherche Mikalou, Rue Mazingo et Rue Inkouélé; résultat insuffisant ou hors secteur, donc aucune rue ni géométrie n'est validée à partir de ces requêtes.
+
+### Limites de cette passe
+
+- Nouveaux identifiants candidats ajoutés : ST-BZV-0889 à ST-BZV-0891.
+- Rue Mazingo : association Q901 explicitement prouvée par adresse cadastrale.
+- Rue Olly et Rue Ngoiva : secteur Mikalou II/Djiri documenté, mais Q901 non explicitement codé.
+- Rue Lékoumou, Rue Okassa et Rue Oyonfoula : faisceau d'adresses historiques élargi.
+- Aucun tracé complet, endpoint ou point GPS de rue n'est établi par cette passe.
+- Q901 reste ouvert; ne pas passer à Q902 avant une nouvelle passe cartographique/terrain et une réconciliation des limites de Mikalou II.
+
