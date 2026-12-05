@@ -68,3 +68,9 @@ Catalogue : `GOOGLE_MAPS_DJIRI_Q908_2026`.
 La Semaine Africaine n°4296 (août 2025) publie « 5, avenue Papa Armand (quartier 908 Bilolo-A.) », avec arrondissement 9-BZV. Cette adresse fournit un ancrage explicite Q908 et une nouvelle candidate **Avenue Papa Armand**, ajoutée sous ST-BZV-0878. Elle ne fournit pas de géométrie ni d'endpoints.
 
 Source : https://lasemaineafricaine.info/wp-content/uploads/2025/08/4296.pdf
+
+## Complément documentaire — La Semaine Africaine n°4063 (juin 2021)
+
+Une annonce légale publie **« 23, rue Zandes, quartier 908 Bilolo (Académie militaire) »**, arrondissement 9-BZV. Cette adresse constitue un ancrage supplémentaire pour Q908. Une candidate distincte est ajoutée sous **ST-BZV-0880 — Rue Zandes**; la forme du quartier est conservée telle que publiée et la géométrie reste à vérifier.
+
+Source : https://lasemaineafricaine.info/wp-content/uploads/2021/06/4063.pdf
