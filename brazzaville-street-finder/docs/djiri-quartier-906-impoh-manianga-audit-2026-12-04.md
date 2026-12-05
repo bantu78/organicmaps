@@ -94,6 +94,6 @@ Une recherche complémentaire a apporté deux ancrages supplémentaires :
 - **Rue Abondji** : le profil public de l'organisation Enquêtes & Territoires publie « 35 Rue Abondji, Impoh-Manianga, Djiri, Brazzaville ». Rue Abondji existait déjà dans le registre sous ST-BZV-0333; une relation d'adresse au secteur Impoh Manianga est ajoutée en révision. La source ne précise pas le code Q906 et n'est pas une source officielle d'adressage. Source : https://cg.linkedin.com/company/enqu%C3%AAte-territoire
 
 ### Impact sur le registre
-- ST-BZV-0867 — Rue Saint Alcazar : nouvelle candidate, adresse officielle Q906.
+- ST-BZV-0876 — Rue Saint Alcazar : nouvelle candidate, adresse officielle Q906.
 - ST-BZV-0333 — Rue Abondji : identité existante; nouvel ancrage professionnel à Impoh Manianga, code Q906 à vérifier.
 - Aucune des deux voies n'est promue comme géométrie confirmée; aucune coordonnée n'est inventée.
