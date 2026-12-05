@@ -411,3 +411,42 @@ Une piste nouvelle a été extraite de trois documents :
 - **Aucune attribution à Q901** : le JO 2024 ne donne pas le code 901, et l’article ADIAC ne fournit pas le point de départ ni le tracé. Le fait que la voie desserve Kaounga ne permet pas de conclure qu’elle traverse Q901.
 
 Cette piste enrichit l’inventaire du secteur Mikalou/Djiri, mais ne change pas le décompte strict Q901.
+
+
+## Addendum — quatorzième passe : méthode cadastrale retenue et repères institutionnels (2026-12-05)
+
+### Méthode retenue
+
+Pour éviter les dépenses inutiles et obtenir une attribution territoriale défendable, la méthode principale est le **croisement documentaire et géographique sans achat de crédits**. L'ordre de preuve est le suivant :
+
+1. Actes officiels, Journaux officiels, documents cadastraux et références de parcelles.
+2. Adresses vérifiables d'équipements publics et privés (écoles, centres de santé, églises, pharmacies, commerces et administrations).
+3. Cartes et imagerie : Google Maps en priorité pour la découverte des libellés, puis OSM et autres fonds comme contrôle cartographique.
+4. Arbitrage des limites : confronter les adresses, intersections, codes d'arrondissement et géométries; conserver les contradictions sans forcer l'affectation.
+
+Une adresse d'établissement localise un point d'ancrage. Elle ne prouve ni la limite du quartier, ni la totalité du tracé de la rue. Un centre de vote peut desservir un quartier sans être situé dans ce quartier. Les sources cartographiques dérivées d'OSM ne sont pas comptées comme corroborations indépendantes entre elles.
+
+### Repères retrouvés dans cette passe
+
+- Le Journal officiel n°28-2022 répertorie sous l'arrondissement 9 Djiri le **CQ 901 Mikalou-Madzouna** et cinq centres de vote : École 5 février, École Asseni Scolarité, École Michel School 1, École Michel School 2 et Lycée Thomas Sankara. Cela confirme la nomenclature administrative et fournit des repères à rechercher sur les cartes, mais pas leurs positions exactes ni la limite de Q901.
+- Le Journal officiel n°10-2021 reprend les mêmes cinq centres pour CQ 901. La continuité 2017–2021–2022 est donc confirmée par les documents officiels.
+- Le répertoire de la Direction de la pharmacie et du médicament identifie **Pharmacie Mikalou** sur la RN2, arrêt Libanga, dans **Talangaï**. Ce résultat sert de contrôle négatif : le nom commercial « Mikalou » ne suffit pas à rattacher un établissement à Q901.
+- Une fiche de pharmacie locale donne **01 rue Obili** pour Pharmacie Goless Terminus Mikalou. L'adresse est un indice de rue à contrôler, mais le rattachement à Q901 n'est pas établi.
+- Une fiche d'entreprise situe **DJC Business Congo** au **72 rue Ngamaba**, secteur II la Ferme / Mikalou. Cette adresse peut être rapprochée de l'ancrage officiel antérieur au 30 rue Ngamaba, Mikalou II, Djiri; elle ne prouve pas que le segment est dans Q901.
+- Une fiche locale du Centre missionnaire REHOBOTH donne **22 rue Boya**, près du rond-point Mikalou. Le quartier et l'arrondissement exacts ne sont pas établis.
+- Une fiche locale de l'Église de Pentecôte MCEPC donne **19 bis avenue de la Corniche Mikalou** et la situe explicitement à Talangaï : ne pas l'importer dans Q901.
+- Le marché Thomas Sankara est référencé à Mikalou II, 9e arrondissement; c'est un repère commercial, pas une voie ni une preuve de limite de quartier.
+
+### Décisions
+
+- Aucune nouvelle rue n'est créée à partir de ces seules fiches d'établissements : les adresses Obili, Boya et Ngamaba restent des pistes à recouper avec une source officielle, un second établissement indépendant ou une carte suffisamment précise.
+- Aucun crédit MapsScraper n'est dépensé. La recherche documentaire et les sources publiques gratuites sont retenues comme première méthode; une collecte payante ne sera envisagée que si elle devient nécessaire et après accord explicite.
+- Q901 reste ouvert. Les cinq centres de vote doivent être géolocalisés individuellement, puis comparés aux adresses cadastrales et aux limites légales disponibles. Aucune coordonnée de POI n'est transformée en coordonnée de rue.
+
+### Sources consultées
+
+- Journal officiel n°28-2022, CQ 901 sous Djiri : https://sgg.cg/JO/2022/congo-jo-2022-28.pdf#page=136
+- Journal officiel n°10-2021, CQ 901 sous Djiri : https://www.sgg.cg/JO/2021/congo-jo-2021-10.pdf#page=95
+- Direction de la pharmacie et du médicament, liste des pharmacies : https://dpmcongo.org/toutes-les-pharmacies/?p_pharmacie=10
+- MahraPharma, annuaire des pharmacies de Brazzaville : https://mahrapharma.com/annuaire/congo-brazzaville/brazzaville
+- Recherche locale cartographique : Pharmacie Goless Terminus Mikalou (01 rue Obili), DJC Business Congo (72 rue Ngamaba), Centre missionnaire REHOBOTH (22 rue Boya), Église de Pentecôte MCEPC (19 bis avenue de la Corniche Mikalou), Marché Thomas Sankara. Ces fiches sont des pistes de terrain et non des preuves cadastrales.
