@@ -79,7 +79,7 @@ Continue the same workflow with quartier **902 Jacques Opangault**, while keepin
 | Rue Okassa | Journal officiel (2026), 57 rue Okassa, quartier 901 Mikalou-Madzouna. | Candidate inscrite ST-BZV-0884; adresse officielle explicite Q901. |
 | Rue Oyabi | La Semaine Africaine (2024), 12 rue Oyabi, quartier 901 Mikalou. | Candidate inscrite ST-BZV-0885; adresse explicite Q901, source de presse/annonce. |
 | Rue Oyonfoula | Journal officiel (2013) : 49 rue Oyonfoula, Mikalou II, Djiri; Journal officiel (2026) : même numéro, Mikalou-Madzouma, Djiri. | Candidate inscrite ST-BZV-0886; ancrage solide dans Mikalou/Djiri, mais code 901 absent des adresses : association Q901 reste à confirmer. |
-| Rue / Avenue Emeraude | Journal officiel 2015 et ARMP : Rue Emeraude, Mikalou II/Mikalou 2; étude académique 2023 : Avenue Emeraude, quartier Mikalou-Madzouna. | Conserver ST-BZV-0610 comme identité candidate; conflit de type Rue/Avenue non résolu. Association Mikalou-Madzouna notée review_required. |
+| Rue / Avenue Emeraude | Journal officiel 2015 et ARMP : Rue Emeraude, Mikalou II/Mikalou 2; étude académique 2022 : Avenue Emeraude, quartier Mikalou-Madzouna. | Conserver ST-BZV-0610 comme identité candidate; conflit de type Rue/Avenue non résolu. Association Mikalou-Madzouna notée review_required. |
 | Rue Opagué | Journal officiel 2026 : 16 rue Opagué, quartier 901. | ST-BZV-0650 demeure candidat avec ancrage officiel explicite Q901. |
 
 ### Repères et triangulation, sans les transformer en rues
@@ -102,7 +102,7 @@ Continue the same workflow with quartier **902 Jacques Opangault**, while keepin
 
 ### Sources nouvelles ajoutées au catalogue
 
-ADIAC 2013 (Rue Inkouélé); Journal officiel 2019 n°50 (8 rue Inkouele); Journal officiel 2015 n°20 (1 rue Emeraude); ARMP/GALSO GROUP (01 Rue Emeraude); étude académique 2023 (Avenue Emeraude); Journal officiel 2013 n°50 et 2026 n°15 (Rue Oyonfoula); Journal officiel 2026 n°40 (Rue Okassa); La Semaine Africaine n°4218 (Rue Oyabi); rapport technique Banque mondiale 2018 (repères électriques et lycée Thomas Sankara); ACI 2024 (École 5-Février).
+ADIAC 2013 (Rue Inkouélé); Journal officiel 2019 n°50 (8 rue Inkouele); Journal officiel 2015 n°20 (1 rue Emeraude); ARMP/GALSO GROUP (01 Rue Emeraude); étude académique 2022 (Avenue Emeraude); Journal officiel 2013 n°50 et 2026 n°15 (Rue Oyonfoula); Journal officiel 2026 n°40 (Rue Okassa); La Semaine Africaine n°4218 (Rue Oyabi); rapport technique Banque mondiale 2018 (repères électriques et lycée Thomas Sankara); ACI 2024 (École 5-Février).
 
 ### Sources consultées pour la passe
 - ACI 2025 : https://www.aci.cg/brazza-assainissement-appel-aux-populations-a-participer-a-la-salubrite-dans-les-quartiers/
