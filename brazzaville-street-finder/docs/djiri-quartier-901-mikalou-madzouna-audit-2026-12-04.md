@@ -197,3 +197,36 @@ Conclusion cartographique : les pages publiques Google Maps et Yandex servent ic
 - Aucun tracé complet, endpoint ou point GPS de rue n'est établi par cette passe.
 - Q901 reste ouvert; ne pas passer à Q902 avant une nouvelle passe cartographique/terrain et une réconciliation des limites de Mikalou II.
 
+## Addendum — cinquième passe Firecrawl : nouvelles adresses et contrôle administratif (2026-12-05)
+
+### Nouvelles rues / adresses du secteur Mikalou II à Djiri
+
+- **Rue Ngamaba — ST-BZV-0519 déjà existant** : le Journal officiel n°33-2016 donne le siège social au 30 rue Ngamaba, Mikalou II, Djiri (déclaration du 23 novembre 2015). L'association Q901 reste `review_required`, car l'adresse ne donne pas le code 901.
+- **Rue Embouma — ST-BZV-0892** : le Journal officiel n°46-2022 donne 14 rue Embouma, quartier Mikalou II, arrondissement 9 Djiri (déclaration du 7 septembre 2021). L'adresse ne nomme pas explicitement Q901.
+- **Rue Ebou — ST-BZV-0893** : *La Semaine Africaine* n°3676 (2017) donne le siège social au 32 rue Ebou, Mikalou II Bikaroua (Djiri). L'ancrage est professionnel, sans code Q901 ni coordonnées.
+
+### Confirmation de l'appartenance administrative de Mikalou-Madzouna à Djiri
+
+Le Journal officiel n°08-2016, dans la section **ARRONDISSEMENT 9 : DJIRI**, énumère les centres de vote de Mikalou-Madzouna : École 5 Février, École Asseni Scolarité, Lycée Thomas Sankara, École Michel School 2 et École Michel School 1. Cela confirme historiquement que la localité Mikalou-Madzouna est rattachée à Djiri dans ce document. Le JO 2017 n°28 et le JO 2021 n°10 reprennent ensuite les mêmes repères sous la nomenclature des quartiers Q901.
+
+### Alerte de confusion administrative : Mikalou II n'est pas un identifiant de quartier suffisant
+
+Un document foncier publié dans *La Semaine Africaine* n°4280 en 2025 situe **65 rue Mah, Mikalou II, code 6-BZV**, donc arrondissement 6 Talangaï. À l'inverse, les JO 2016, 2018, 2022, 2024 et 2026 comportent des adresses Mikalou II explicitement rattachées à l'arrondissement 9 Djiri. Conclusion : « Mikalou II » est une désignation géographique trop large/ambiguë pour attribuer une rue à Q901 sans autre indice (code d'arrondissement, code quartier, repère fiable ou géométrie). Le code 6-BZV de la Rue Mah est conservé comme contrôle négatif et la rue n'est pas ajoutée à Djiri.
+
+### Nouveaux enregistrements de cette passe
+
+- ST-BZV-0892 Rue Embouma — secteur Mikalou II/Djiri, Q901 à confirmer.
+- ST-BZV-0893 Rue Ebou — secteur Mikalou II Bikaroua/Djiri, Q901 à confirmer.
+- ST-BZV-0519 Rue Ngamaba — nouvel ancrage au 30 rue Ngamaba, Mikalou II/Djiri.
+- Aucune nouvelle coordonnée ni géométrie de rue attribuée.
+
+### Sources ajoutées
+- JO n°33-2016 : 30 rue Ngamaba, Mikalou II, Djiri.
+- JO n°46-2022 : 14 rue Embouma, Mikalou II, arrondissement 9 Djiri.
+- La Semaine Africaine n°3676 (2017) : 32 rue Ebou, Mikalou II Bikaroua (Djiri).
+- JO n°08-2016 : centres de vote de Mikalou-Madzouna sous la section arrondissement 9 Djiri.
+- La Semaine Africaine n°4280 (2025) : 65 rue Mah, Mikalou II, code 6-BZV (Talangaï), utilisé uniquement comme contrôle négatif.
+
+### État de clôture
+Q901 demeure ouvert. La prochaine passe doit examiner les cartes/limites du secteur autour des écoles et du Lycée Thomas Sankara, puis chercher des adresses et intersections supplémentaires. Le nom Mikalou II seul ne suffit pas à attribuer une rue au quartier 901.
+
