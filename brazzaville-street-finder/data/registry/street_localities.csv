@@ -787,3 +787,4 @@
 "ST-BZV-0892","Mikalou II, arrondissement 9 Djiri","address_anchor_in","SGG_JO_2022_46_EMBOUMA","review_required","14 rue Embouma, quartier Mikalou II, arrondissement 9 Djiri; le code 901 n'est pas indiqué."
 "ST-BZV-0893","Mikalou II Bikaroua, Djiri","address_anchor_in","LSA_2017_3676_EBOU","review_required","32 rue Ebou, Mikalou II Bikaroua (Djiri), adresse du siège d'une société; quartier Q901 non précisé."
 "ST-BZV-0519","Mikalou II, arrondissement 9 Djiri","address_anchor_in","SGG_JO_2016_33_NGAMABA","review_required","30 rue Ngamaba, Mikalou II, Djiri; le code 901 n'est pas indiqué."
+"ST-BZV-0894","Mikalou-Madzouna (arrondissement 6 Talangaï selon JO 2018)","address_anchor_in","SGG_JO_2018_23_IMAGNA_KAHOUNGA","review_required","3 rue Imagna Kahounga, quartier Mikalou Madzouna, arrondissement 6 Talangaï; attribution incompatible avec le rattachement Q901/Djiri des sources 2016-2026; conserver comme conflit non résolu, sans l’importer dans Q901."
