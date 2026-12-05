@@ -692,3 +692,48 @@ Les résultats Google Maps/business font ressortir le **Marché Thomas Sankara**
 - source_catalog.csv : 176 sources (hors en-tête).
 - Rue Lebango reçoit un second ancrage d'adresse sur l'identité existante ST-BZV-0633.
 - Aucune coordonnée ou géométrie de rue n'est inventée; aucune nouvelle voie n'est promue à Q901 sans preuve de quartier ou contrôle cartographique.
+
+
+## Addendum — vingt-deuxième passe : application de la règle de confirmation officielle (2026-12-05)
+
+### Règle appliquée
+
+Toute adresse de rue explicitement publiée dans un acte du Journal officiel ou dans une annonce d'immatriculation foncière émise par la Direction de l'Enregistrement, de la Fiscalité Foncière et Domaniale est suffisante pour confirmer l'existence de la rue. La seconde source n'est pas exigée. Le statut d'existence est distinct du rattachement au quartier Q901 et de la validation de la géométrie.
+
+### Identités passées au statut confirmé
+
+- **ST-BZV-0901 — Rue Assiana** : 03 rue Assiana, Mikalou II, code 9-BZV; La Semaine Africaine n°3383 (11 avril 2014), annonce foncière de la Direction de l'Enregistrement. La possible homonymie/variante avec Rue Assina (ST-BZV-0715) reste à examiner; l'existence de l'adresse sous le nom Assiana est néanmoins confirmée.
+- **ST-BZV-0902 — Rue Intsiala** : Rue Intsiala, quartier Mikalou II, code 9-BZV; La Semaine Africaine n°4039 (10 mars 2021), annonce foncière. Aucun numéro de parcelle n'est nécessaire pour confirmer le nom de voie publié.
+- **ST-BZV-0903 — Rue Ngouene** : 02 rue Ngouene, quartier Mikalou, code 9-BZV; La Semaine Africaine n°4262 (27 décembre 2024), annonce foncière.
+- **ST-BZV-0904 — Rue Allembé** : 7 rue Allembé, secteur Lycée Thomas Sankara / Mikalou II; Journal officiel 2020 n°51.
+- **ST-BZV-0905 — Rue Allah** : 28 rue Allah, Mikalou II (Casis); Journal officiel 2019 n°17.
+- **ST-BZV-0906 — Rue Ankari** : 12 rue Ankari, Mikalou II; Journal officiel 2023 n°25.
+- **ST-BZV-0908 — Rue Illebou** : 1 rue Illebou, quartier Mikalou II, code 9-BZV; La Semaine Africaine n°3415 (2014), annonce foncière.
+
+### Identité existante confirmée
+
+- **ST-BZV-0368 — Rue Cité des 17** : 4 rue Cité des 17, Mikalou II, code 9-BZV; La Semaine Africaine n°4104 (15 décembre 2021), annonce de la Direction de l'Enregistrement. L'adresse est attachée à l'identité existante; aucun doublon créé. L'identité distincte « Avenue Cité des 17 » reste à examiner.
+
+### Sources ajoutées / consultées
+
+- La Semaine Africaine n°3383, 03 rue Assiana, Mikalou II, 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3383.pdf#page=22
+- La Semaine Africaine n°4039, Rue Intsiala, Mikalou II, 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2021/03/4039.pdf#page=18
+- La Semaine Africaine n°4104, 4 rue Cité des 17, Mikalou II, 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2021/12/4104.pdf#page=11
+- La Semaine Africaine n°4262, 02 rue Ngouene, Mikalou, 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/12/4262.pdf
+- Journal officiel 2020 n°51, 7 rue Allembé : https://www.unicongo.cg/wp-content/uploads/2023/03/congo-jo-2020-51.pdf
+- Journal officiel 2019 n°17, 28 rue Allah : https://www.unicongo.cg/wp-content/uploads/2023/03/congo-jo-2019-17.pdf
+- Journal officiel 2023 n°25, 12 rue Ankari : https://www.sgg.cg/textes-officiels/journaux-officiels/2023/JO_2023_025.pdf
+- La Semaine Africaine n°3415, 1 rue Illebou, Mikalou II, 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3415.pdf#page=19
+
+### Cas conservés hors Q901 / en attente
+
+- **Rue Mouali** : l'adresse publiée « 9, rue Mouali (quartier Mikalou II) » dans La Semaine Africaine n°3942 est associée au code 6-BZV. Ne pas la rattacher à Djiri/Q901; vérifier l'identité et le secteur correspondant.
+- **Rue Mah** : l'annonce foncière 2025 donne 65 rue Mah, Mikalou II, code 6-BZV; elle entre en conflit avec une autre attribution de Rue Mah à Q901. Conserver le conflit, ne pas déplacer l'identité.
+- **Rue Cité des 17** : existence confirmée à Mikalou II; la géométrie et le rattachement exact à Q901 restent non résolus.
+
+### Bilan
+
+- Le registre général reste à **906 identités**.
+- **8 identités de cette zone** (7 nouvelles confirmations et Rue Cité des 17 déjà enregistrée) ont maintenant un statut d'existence confirmé par source officielle/annonce foncière.
+- Les 8 confirmations d'existence dans le secteur ne signifient pas que toutes sont déjà localisées dans Q901. Les limites de Q901 et les tracés doivent être contrôlés séparément.
+- Aucune nouvelle géométrie ni coordonnée n'a été inventée.
