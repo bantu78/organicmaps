@@ -71,3 +71,11 @@ Google Maps n'a livré aucun nouveau nom de voie pour Q907, mais cela ne réfute
 Sources de la session :
 - Google Maps : https://www.google.com/maps/search/Makabandilou,+Djiri,+Brazzaville,+Republic+of+the+Congo/
 - Catalogue : `GOOGLE_MAPS_DJIRI_Q907_2026`.
+
+## Complément documentaire — annonce légale 2025 n°4269
+
+La Semaine Africaine n°4269 (février 2025), dans le tableau de réquisitions foncières, associe explicitement au quartier 907 Makabandilou :
+- **18, rue Elota** : adresse explicite Q907. Une nouvelle candidate est ajoutée au registre sous ST-BZV-0877.
+- **« Rue Ollouo et Nguie »** : libellé imprimé dans la même colonne de quartier. Le libellé est conservé comme piste composite non résolue; il peut désigner une voie, deux voies ou une forme abrégée. Aucun nom distinct n'est créé avant vérification du document original et d'une autre source.
+
+Source : https://lasemaineafricaine.info/wp-content/uploads/2025/02/4269.pdf
