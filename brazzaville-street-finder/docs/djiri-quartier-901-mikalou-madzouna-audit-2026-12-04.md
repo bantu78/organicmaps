@@ -256,15 +256,15 @@ Le site officiel de l’ONG Médecins d’Afrique rapporte l’inauguration du C
 - La lecture administrative du JO 2016 est confirmée : Mikalou-Madzouna relève de l’arrondissement 9 Djiri dans ce document.
 - Q901 demeure ouvert : la recherche d’adresses, d’intersections et de labels cartographiques individuels continue.
 
-## Addendum — septième passe : résolution de l’historique administratif (2026-12-05)
+## Addendum — septième passe : hypothèse historique sur le rattachement administratif (2026-12-05)
 
-### Le rattachement historique de Mikalou-Madzouna est maintenant expliqué
+### Une explication historique solide, mais qui doit être confrontée aux adresses contradictoires
 
 Le Journal officiel n°11-2008 mentionne 20 rue Inkouélé à Mikalou-Madzouna, arrondissement 7 Mfilou. Ce n’est pas une erreur à corriger en Djiri rétroactivement.
 
 L’ouvrage collectif **Géographie du Congo — Mélanges offerts au Professeur Bonaventure Maurice Mengho** (L’Harmattan, 2017), dirigé par Patrice Moundza, explique que les anciens quartiers 713 Mikalou-Madzouna, 714 Nkombo-Matari et 715 Itatolo ont été retirés de Mfilou-Ngamaba au profit du 9e arrondissement à la suite de la loi n°9-2011 du 17 mai 2011. La loi n°9-2011, publiée au Journal officiel le 26 mai 2011, crée l’arrondissement 9 Djiri et en décrit les limites territoriales.
 
-La séquence documentaire devient donc cohérente :
+La séquence documentaire est partiellement expliquée, mais pas entièrement réconciliée :
 1. **2008** — 20 rue Inkouélé, Mikalou-Madzouna, arrondissement 7 Mfilou (ancienne situation administrative).
 2. **2011** — création de Djiri; la source géographique universitaire de 2017 documente le transfert de l’ancien quartier 713 Mikalou-Madzouna vers le 9e arrondissement.
 3. **2013** — ADIAC situe explicitement le croisement Rue Inkouélé / deuxième avenue Mikalou II dans le quartier 901, sous Djiri.
@@ -276,3 +276,29 @@ La séquence documentaire devient donc cohérente :
 ### Limite qui demeure
 
 La loi et l’étude historique règlent le changement d’arrondissement à l’échelle du quartier; elles ne donnent pas le tracé exact de Rue Inkouélé, du CSCOM ni des voies voisines. La géométrie et les limites de Q901 doivent encore être vérifiées par cartographie et par triangulation des adresses.
+
+
+## Addendum — huitième passe : conflit administratif détecté dans le JO 2018 (2026-12-05)
+
+### Nouvelle adresse officielle : Rue Imagna Kahounga
+
+Le Journal officiel n°23-2018, récépissé n°0156 du 22 mai 2018, donne **3 rue Imagna Kahounga, quartier Mikalou Madzouna, arrondissement 6 Talangaï**. L’adresse est suffisamment explicite pour enregistrer une nouvelle identité candidate de rue : **ST-BZV-0894 Rue Imagna Kahounga**.
+
+### Conflit non résolu avec la délimitation de Q901
+
+Cette adresse de 2018 contredit :
+- l’étude géographique publiée en 2017, qui indique que l’ancien quartier 713 Mikalou-Madzouna a été retiré de Mfilou-Ngamaba au profit de Djiri à la suite de la loi n°9-2011;
+- le Journal officiel n°08-2016, qui place Mikalou-Madzouna sous l’arrondissement 9 Djiri;
+- les Journaux officiels de 2017, 2021, 2022 et 2026 qui identifient le quartier 901 Mikalou-Madzouna sous Djiri.
+
+La loi n°9-2011 crée Djiri et décrit ses limites, mais le texte légal consulté ne nomme pas directement Mikalou-Madzouna ni le code 901. L’étude de 2017 apporte l’interprétation historique du transfert; le JO 2018 constitue un contre-exemple administratif explicite qu’il ne faut pas écarter.
+
+### Décision conservatrice
+
+- Rue Imagna Kahounga est ajoutée au registre général comme candidate fondée sur une adresse officielle.
+- Son association est enregistrée séparément avec la mention « Mikalou-Madzouna (arrondissement 6 Talangaï selon JO 2018) » et le statut `review_required`.
+- **Rue Imagna Kahounga n’est pas ajoutée à Q901/Djiri** tant qu’une carte, une adresse complémentaire ou une preuve indépendante ne résout pas le conflit.
+- L’explication historique du transfert de 2011 reste une hypothèse fortement soutenue par l’étude géographique, mais l’attribution précise de cette adresse de 2018 demeure ouverte.
+- Aucun point GPS ni tracé n’est attribué à cette rue.
+
+Source : Journal officiel n°23-2018, récépissé n°0156, https://sgg.cg/JO/2018/congo-jo-2018-23.pdf#page=10.
