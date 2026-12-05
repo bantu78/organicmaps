@@ -1,6 +1,6 @@
 "street_id","locality_name","relationship","evidence_id","review_status","notes"
-"ST-BZV-0001","Moungali","traverses","E-LOCAL-0001","reported","Adresse témoin : 03 rue Bomitaba, croisement avenue Maya-Maya."
-"ST-BZV-0001","Poto-Poto 2","traverses","E-LOCAL-0001","reported","La rue se prolonge jusqu'à Poto-Poto 2 selon témoignage local."
+"ST-BZV-0001","Moungali","traverses","E-LOCAL-0001","corroborated","Ancrages concordants : 03 rue Bomitaba au croisement avenue Maya-Maya; 3 bis rue Bomitaba dans le JO 2025; autres adresses publiées à Moungali. L'existence de la rue dans Moungali est corroborée; limites exactes du segment non cartographiées."
+"ST-BZV-0001","Poto-Poto 2","traverses","E-LOCAL-0001","corroborated","Présence de Rue Bomitaba à Poto-Poto 2 corroborée par deux adresses publiées en 2017 : 23 bis rue Bomitaba, arrêt marché Moungali, et 55 rue Bomitaba, derrière le marché de Moungali. Ces points confirment le secteur; le tracé complet et la continuité géométrique restent à vérifier."
 "ST-BZV-0002","Moungali","traverses","E-LOCAL-0002","reported","Quartier traversé selon témoignage local."
 "ST-BZV-0002","Poto-Poto 2","traverses","E-LOCAL-0002","reported","Quartier traversé selon témoignage local."
 "ST-BZV-0002","Ouenze","traverses","E-LOCAL-0002","reported","Quartier traversé selon témoignage local."
