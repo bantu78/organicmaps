@@ -450,3 +450,54 @@ Une adresse d'établissement localise un point d'ancrage. Elle ne prouve ni la l
 - Direction de la pharmacie et du médicament, liste des pharmacies : https://dpmcongo.org/toutes-les-pharmacies/?p_pharmacie=10
 - MahraPharma, annuaire des pharmacies de Brazzaville : https://mahrapharma.com/annuaire/congo-brazzaville/brazzaville
 - Recherche locale cartographique : Pharmacie Goless Terminus Mikalou (01 rue Obili), DJC Business Congo (72 rue Ngamaba), Centre missionnaire REHOBOTH (22 rue Boya), Église de Pentecôte MCEPC (19 bis avenue de la Corniche Mikalou), Marché Thomas Sankara. Ces fiches sont des pistes de terrain et non des preuves cadastrales.
+
+
+## Addendum — quinzième passe : contrôle des centres de vote et des coordonnées indirectes (2026-12-05)
+
+### Réconciliation des listes officielles
+
+Le contrôle croisé des Journaux officiels 2017 n°28, 2021 n°10, 2022 n°28 et 2026 n°10 confirme que les cinq établissements suivants sont utilisés comme centres de vote du CQ 901 Mikalou-Madzouna sous l'arrondissement 9 Djiri :
+- École 5 Février;
+- École Asseni Scolarité;
+- École Michel School 1;
+- École Michel School 2;
+- Lycée Thomas Sankara.
+
+Le JO 2014 n°37 et le JO 2008 n°24 mentionnaient déjà plusieurs de ces établissements dans le secteur historique Mikalou-Madzouma, alors que celui-ci figurait encore dans la nomenclature antérieure de Mfilou. Cela confirme la continuité des repères scolaires, mais les listes électorales ne donnent pas leurs adresses ni leurs coordonnées.
+
+### Coordonnées trouvées : distinction entre école et équipement électrique
+
+Le rapport technique de la Banque mondiale sur les postes électriques de Brazzaville donne deux points utiles dans le voisinage du Lycée Thomas Sankara :
+- Poste « Intelco », décrit comme étant « après le lycée Tomas Sankara » : 04°12'08,9" S ; 15°15'37,6" E.
+- Poste « Lycée Thomas Sankara », décrit comme étant « derrière le petit marché du lycée » : 04°12'28,5" S ; 15°15'44,9" E.
+
+Ces coordonnées sont celles de **postes électriques**, pas celles du lycée, du marché ou d'une rue. Elles sont conservées comme repères techniques de voisinage uniquement et ne sont pas converties en coordonnées d'établissement ou de voie.
+
+Un annuaire cartographique tiers donne le plus code **Q7V7+556** pour Lycée Thomas Sankara A, et Yandex Maps le répertorie dans la commune de Djiri. Le plus code est un indice de localisation à vérifier sur le fond Google Maps; il n'est pas utilisé ici pour fabriquer une coordonnée GPS ni pour tracer une rue.
+
+### État de géolocalisation des cinq centres
+
+| Centre de vote | Résultat de la passe | Décision cadastrale |
+|---|---|---|
+| École 5 Février | Mentionnée dans les JO successifs; article de 2025 confirme l'école 5 Février 1979 dans le 9e arrondissement, sans adresse ni coordonnées. | Repère Q901 officiel; position exacte non validée. |
+| École Asseni Scolarité | Mentionnée dans les JO successifs; annuaires scolaires et cartographiques la répertorient, mais aucune adresse/coordonnée suffisamment fiable n'a été trouvée. | Repère Q901 officiel; position exacte non validée. |
+| École Michel School 1 | Mentionnée dans les JO successifs; aucune adresse ou coordonnée indépendante suffisamment fiable retrouvée. | Repère Q901 officiel; position exacte non validée. |
+| École Michel School 2 | Même constat que Michel School 1; ne pas supposer que les deux sites sont contigus. | Repère Q901 officiel; position exacte non validée. |
+| Lycée Thomas Sankara | Annuaire tiers : plus code Q7V7+556; Yandex : Djiri; rapport Banque mondiale : deux postes électriques situés « après » ou « derrière le petit marché » du lycée, avec coordonnées des postes uniquement. | Localisation de proximité documentée, mais coordonnées propres de l'établissement à confirmer par carte ou relevé terrain. |
+
+### Décision
+
+Aucun des cinq établissements n'est encore positionné avec une coordonnée GPS propre et suffisamment vérifiée dans le registre cadastral. Les listes officielles établissent leur rôle de centres de vote pour Q901, mais **ne démontrent pas que chacun se trouve à l'intérieur du polygone du quartier**. Les deux coordonnées du rapport Banque mondiale restent des points d'équipements électriques, non des points de rue.
+
+Aucune rue nouvelle, association Q901 supplémentaire, géométrie ou coordonnée de rue n'est créée à cette passe. La prochaine étape est une vérification cartographique visuelle des plus codes et des fiches individuelles, puis une recherche d'adresses officielles des établissements et des commerces immédiatement voisins.
+
+### Sources consultées
+
+- JO 2017 n°28, tableau officiel CQ 901 : https://www.sgg.cg/JO/2017/congo-jo-2017-28.pdf#page=72
+- JO 2021 n°10, tableau officiel CQ 901 : https://www.sgg.cg/JO/2021/congo-jo-2021-10.pdf#page=95
+- JO 2022 n°28, tableau officiel CQ 901 : https://archive.gazettes.africa/archive/cg/2022/cg-journal-officiel-dated-2022-07-14-no-28.pdf#page=136
+- JO 2026 n°10, tableau officiel CQ 901 : https://sgg.cg/JO/2026/congo-jo-2026-10-2.pdf#page=49
+- Rapport Banque mondiale, inventaire des postes électriques, p. 85 : https://documents1.worldbank.org/curated/en/944121540540755140/pdf/RAPPORT-NIES-REHABILITATION-25-POSTES-BRAZZAVILLE-VERSION-FINALE-A4357-ISSA-AUF.pdf#page=85
+- Lycée Thomas Sankara A, annuaire tiers donnant le plus code Q7V7+556 : https://www.africabizinfo.com/fr-CG/lyc%C3%A9e-thomas-sankara-a-06-887-7231
+- Lycée Thomas Sankara, fiche Yandex Maps : https://yandex.com/maps/org/170817897735/
+- Brazzavillois, article du 3 juillet 2025 sur la réhabilitation de l'École 5 Février 1979 : https://brazzavillois.com/2025/07/03/djiri-redecouvre-son-ecole-5-fevrier-1979-500-millions-promis-pour-sa-renaissance/
