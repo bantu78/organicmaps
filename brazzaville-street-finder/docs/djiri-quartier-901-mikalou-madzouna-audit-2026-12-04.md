@@ -608,3 +608,24 @@ Les résultats de recherche ont aussi retrouvé 21 bis rue Diélé, quartier Mik
 - Prochaine priorité : examiner les rues candidates autour du marché Thomas Sankara, du secteur II la Ferme et du repère de la Rue Tala-na-miso, puis confronter leurs tracés et limites à Google Maps.
 
 **Source nouvelle :** *L’Horizon Africain*, 7 mai 2026, « Djiri : un ravin menace de faire disparaître une bonne partie du Quartier Madzouna », https://www.lhorizonafricain.com/societe/djiri-un-ravin-menace-de-faire-disparaitre-une-bonne-partie-du-quartier-madzouna/.
+
+## Addendum — dix-neuvième passe : trois nouvelles pistes documentaires Mikalou/Djiri (2026-12-05)
+
+Trois identités supplémentaires sont relevées dans des tableaux fonciers publiés par *La Semaine Africaine* et ajoutées au registre général comme candidates, sans affectation stricte au Q901 :
+
+- **Rue Assiana** — 03 rue Assiana, Mikalou II, code 9-BZV, n°3383 (11 avril 2014). Enregistrée sous ST-BZV-0901. À comparer à Rue Assina (ST-BZV-0715) : variante orthographique ou homonyme possible; aucune fusion automatique.
+- **Rue Intsiala** — mentionnée dans le quartier Mikalou II, code 9-BZV, n°4039 (2021). Enregistrée sous ST-BZV-0902. Pas de numéro d’adresse ni de géométrie.
+- **Rue Ngouene** — 02 rue Ngouene, quartier Mikalou, code 9-BZV, n°4262 (27 décembre 2024). Enregistrée sous ST-BZV-0903. Le quartier Mikalou est trop imprécis pour l’affecter au Q901.
+
+Ces trois sources établissent des noms de voies dans le secteur élargi de Mikalou/Djiri, mais pas le CQ 901. Les associations sont conservées en `review_required`; aucune géométrie n’est ajoutée.
+
+**Sources :**
+1. *La Semaine Africaine* n°3383, 11 avril 2014, 03 rue Assiana Mikalou II, code 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3383.pdf#page=22
+2. *La Semaine Africaine* n°4039, 2021, Rue Intsiala, quartier Mikalou II, code 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2021/03/4039.pdf#page=18
+3. *La Semaine Africaine* n°4262, 27 décembre 2024, 02 rue Ngouene, quartier Mikalou, code 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/12/4262.pdf
+
+### Bilan cumulatif de la passe
+
+- Nouvelles candidates ajoutées dans cette continuation : Rue Tala-na-miso, Rue Assiana, Rue Intsiala et Rue Ngouene.
+- Rue Diélé bénéficie de nouvelles adresses corroborantes, mais reste une seule identité existante (ST-BZV-0378).
+- Le total strict Q901 reste à 8; les nouvelles identités sont des candidates Mikalou/Djiri, pas des voies Q901 confirmées.
