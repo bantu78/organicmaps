@@ -629,3 +629,34 @@ Ces trois sources établissent des noms de voies dans le secteur élargi de Mika
 - Nouvelles candidates ajoutées dans cette continuation : Rue Tala-na-miso, Rue Assiana, Rue Intsiala et Rue Ngouene.
 - Rue Diélé bénéficie de nouvelles adresses corroborantes, mais reste une seule identité existante (ST-BZV-0378).
 - Le total strict Q901 reste à 8; les nouvelles identités sont des candidates Mikalou/Djiri, pas des voies Q901 confirmées.
+
+## Addendum — vingtième passe : secteur Lycée Thomas Sankara / Mikalou II (2026-12-05)
+
+### Nouvelles identités candidates
+
+- **Rue Allembé** — JO 2020 n°51 : 7 rue Allembé, Lycée Thomas Sankara, Mikalou II, arrondissement 9 Djiri. Identité candidate ST-BZV-0904.
+- **Rue Allah** — JO 2019 n°17 : 28 rue Allah, quartier Mikalou II (Casis), arrondissement 9 Djiri. Identité candidate ST-BZV-0905.
+- **Rue Ankari** — JO 2023 n°25 reproduit un récépissé donnant 12 rue Ankari, quartier Mikalou II, Djiri. Identité candidate ST-BZV-0906.
+- **Avenue Jacques Opangault** — un rapport technique sur les postes électriques situe un poste Ikonga avenue Jacques Opangault à Mikalou; les coordonnées publiées sont celles du poste, pas de l'avenue. Identité candidate ST-BZV-0907.
+
+### Conflit / homonymie à vérifier
+
+- **Rue Ombélé** — le JO 2018 n°24 donne 40 rue Ombélé, quartier Mikalou II, arrondissement 9 Djiri. Le registre contient déjà ST-BZV-0662, associée à une adresse 17 rue Ombélé à Talangaï. J'ai conservé une nouvelle association documentaire sur l'identité existante, mais elle est explicitement en `review_required`: homonyme, continuité inter-arrondissements ou erreur d'adresse possibles. Aucune fusion spatiale n'est présumée.
+
+### Points de repère cartographiques
+
+Les résultats Google Maps/business font ressortir le **Marché Thomas Sankara** (libellé Mikalou II, 9e arrondissement) et le **Marché La Ferme de Mikalou** (plus code Q7M8+GR), ainsi que des équipements du secteur. Ces POI servent de repères de recherche, pas de preuves que les voies environnantes sont dans le Q901. Le lycée Thomas Sankara est un centre de vote associé au Q901 dans les listes électorales, mais la présence d'un commerce ou d'une rue à proximité ne suffit pas à attribuer le quartier.
+
+### Bilan
+
+- Quatre nouvelles identités candidates ajoutées : Allembé, Allah, Ankari, avenue Jacques Opangault.
+- Rue Ombélé reçoit un ancrage Mikalou II contradictoire sur l'identité existante; conflit conservé.
+- Les pistes de Mikalou II/Djiri augmentent, mais aucune de ces nouvelles voies n'est comptée comme confirmée Q901.
+- Décompte strict Q901 : **8 voies confirmées**. Prochaine tâche : vérifier les labels visibles et la géométrie autour des marchés Thomas Sankara et La Ferme, sans utiliser les centres de postes électriques comme coordonnées de rues.
+
+**Sources :**
+1. JO 2020 n°51, 7 rue Allembé : https://archive.gazettes.africa/archive/cg/2020/cg-journal-officiel-dated-2020-12-24-no-51.pdf#page=10
+2. JO 2019 n°17, 28 rue Allah : https://www.unicongo.cg/wp-content/uploads/2023/03/congo-jo-2019-17.pdf#page=41
+3. JO 2023 n°25, 12 rue Ankari : https://archive.gazettes.africa/archive/cg/2023/cg-journal-officiel-dated-2023-06-22-no-25.pdf#page=12
+4. JO 2018 n°24, 40 rue Ombélé : https://www.unicongo.cg/wp-content/uploads/2023/03/congo-jo-2018-24.pdf#page=91
+5. Rapport technique postes électriques, avenue Jacques Opangault à Mikalou : https://fr.scribd.com/document/963612984/Rapport-Nies-Rehabilitation-25-Postes-Brazzaville-Version-Finale-a4357-Issa-Auf
