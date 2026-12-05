@@ -230,3 +230,28 @@ Un document foncier publié dans *La Semaine Africaine* n°4280 en 2025 situe **
 ### État de clôture
 Q901 demeure ouvert. La prochaine passe doit examiner les cartes/limites du secteur autour des écoles et du Lycée Thomas Sankara, puis chercher des adresses et intersections supplémentaires. Le nom Mikalou II seul ne suffit pas à attribuer une rue au quartier 901.
 
+## Addendum — sixième passe : vérification historique et administrative (2026-12-05)
+
+### Rectification de lecture du Journal officiel de 2016
+
+Le contrôle direct des pages du **Journal officiel n°08-2016** confirme que Mikalou-Madzouna figure bien sous l’en-tête **ARRONDISSEMENT 9 : DJIRI** (page 285 environ dans la pagination imprimée; PDF p. 56-57). Les centres listés sont l’École 5 Février, l’École Asseni Scolarité, le Lycée Thomas Sankara et les deux établissements Michel School. Une recherche partielle avait fait remonter un autre passage du même volume sous l’arrondissement 6 Talangaï; ce passage ne concerne pas Mikalou-Madzouna. Il n’y a donc pas de preuve, dans ce JO 2016, d’un rattachement de Q901 à Talangaï.
+
+Le JO n°28-2017 est encore plus explicite : sous **ARRONDISSEMENT N°9 : DJIRI**, il identifie le **QUARTIER 901 : MIKALOU-MADZOUNA** et reprend les cinq centres de vote. Cette continuité est également visible dans les publications officielles de 2021, 2022 et 2026.
+
+### Ancien ancrage Rue Inkouélé — à ne pas surinterpréter
+
+Le JO n°11-2008 mentionne **20 rue Inkouélé, quartier Mikalou Madzouna, arrondissement 7 Mfilou**. C’est un ancrage historique utile pour l’usage du nom Rue Inkouélé dans le secteur Mikalou-Madzouna, mais son code administratif (7 Mfilou) diffère des sources ultérieures qui associent Mikalou-Madzouna à Djiri. Il faut traiter cette différence comme une question historique de limites, de nomenclature ou d’évolution administrative à résoudre; elle ne permet ni d’attribuer automatiquement le n°20 à Q901 actuel, ni d’invalider le croisement de 2013.
+
+La source ADIAC du 2 octobre 2013 reste la preuve locale directe du croisement **Rue Inkouélé × deuxième avenue Mikalou II** dans le quartier 901. Le JO 2019 apporte en outre l’adresse **8 rue Inkouele, Mikalou II, Djiri**. Les trois éléments sont conservés avec leur contexte et leur date.
+
+### Repère supplémentaire confirmé en 2014
+
+Le site officiel de l’ONG Médecins d’Afrique rapporte l’inauguration du CSCOM de Mikalou-Madzouna le 9 septembre 2014, avec la participation du maire de l’arrondissement 9 Djiri et des chefs de quartiers de cet arrondissement. C’est un repère de terrain indépendant qui corrobore l’association Mikalou-Madzouna/Djiri en 2014; l’article ne donne toutefois ni adresse de rue ni coordonnées du centre.
+
+### Décision de cette passe
+
+- Aucune nouvelle identité de rue n’est créée.
+- Rue Inkouélé (ST-BZV-0883) conserve son association Q901 fondée sur le croisement documenté en 2013; l’adresse 20 rue Inkouélé de 2008 est ajoutée comme preuve historique avec rattachement administratif distinct.
+- Le repère CSCOM Médecins d’Afrique est catalogué comme POI, jamais comme rue ni comme coordonnée de rue.
+- La lecture administrative du JO 2016 est confirmée : Mikalou-Madzouna relève de l’arrondissement 9 Djiri dans ce document.
+- Q901 demeure ouvert : la recherche d’adresses, d’intersections et de labels cartographiques individuels continue.
