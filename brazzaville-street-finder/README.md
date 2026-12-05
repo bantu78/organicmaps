@@ -94,6 +94,28 @@ Chaque proposition doit pointer vers un identifiant de segment OSM existant. Le 
 
 Un nom n'est proposé pour un segment que si une preuve relie le nom à sa position : document officiel, plan de ville géoréférencé, panneau photographié géolocalisé ou source cartographique traçable. La proximité seule n'est pas une preuve suffisante. Toute correction doit être validée humainement.
 
+## Règle de décision — existence d'une rue et rattachement au quartier
+
+**Dès qu'une source officielle primaire (Journal officiel, acte ou arrêté administratif,
+document cadastral ou document public authentifié) nomme une rue à une adresse située
+dans un secteur donné, l'existence de cette rue est considérée comme confirmée.**
+Il n'est pas nécessaire d'attendre une deuxième source pour enregistrer son identité.
+La source, l'adresse exacte et sa portée sont consignées dans le registre.
+
+Cette confirmation porte sur l'existence du nom de rue à l'adresse attestée. Elle ne
+prouve pas automatiquement :
+- le tracé complet, les extrémités ou la géométrie de la rue ;
+- que toutes les occurrences du même nom désignent le même axe (homonymes possibles) ;
+- l'appartenance au quartier Q901 si le document ne nomme pas explicitement Q901
+  ou si une vérification géographique fiable ne permet pas de rattacher l'adresse à
+  ses limites.
+
+**Conséquence opérationnelle :** une rue confirmée officiellement est inscrite comme
+identité confirmée dans le registre général, même si son rattachement à Q901 reste
+« à vérifier ». Les statuts d'existence et de localisation doivent être suivis séparément.
+Une annonce légale ou une source secondaire utile à la découverte reste une candidate
+documentaire tant qu'elle ne constitue pas elle-même une source officielle primaire.
+
 ## Modèle des rues traversant plusieurs quartiers
 
 Une rue conserve une identité unique même lorsqu'elle traverse plusieurs quartiers ou arrondissements. Le quartier décrit une adresse ou une portion locale ; il ne sert pas à créer une nouvelle identité de rue. La rue est ensuite reliée à plusieurs tronçons, et chaque tronçon ne sera associé à un way OSM qu'après vérification de sa géométrie.
