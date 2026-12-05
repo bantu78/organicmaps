@@ -84,3 +84,16 @@ Les relations de localisation documentaires ont été ajoutées dans street_loca
 Google Maps n'affiche aucun nom de rue local sur les tuiles consultées pour Q906, mais le quartier dispose de plusieurs voies nommées documentées. L'absence de labels n'invalide pas les sources locales ou officielles. Les six nouvelles identités ont été ajoutées comme candidates, aucune n'est confirmée sur la seule base de Google Maps.
 
 Source Google Maps : https://www.google.com/maps/search/Impoh+Manianga,+Djiri,+Brazzaville,+Republic+of+the+Congo/
+
+
+## Complément documentaire — nouvelles adresses repérées (2026-12-05)
+
+Une recherche complémentaire a apporté deux ancrages supplémentaires :
+
+- **Rue Saint Alcazar** : le Journal officiel de la République du Congo n°51-2024 publie l'adresse « 01, rue Saint Alcazar, quartier Impoh-Manianga, arrondissement 9 Djiri ». Cette adresse officielle permet d'ajouter Rue Saint Alcazar comme candidate et d'associer son ancrage au Q906. Elle ne fournit ni coordonnées ni tracé complet. Source : https://sgg.cg/JO/2024/congo-jo-2024-51.pdf
+- **Rue Abondji** : le profil public de l'organisation Enquêtes & Territoires publie « 35 Rue Abondji, Impoh-Manianga, Djiri, Brazzaville ». Rue Abondji existait déjà dans le registre sous ST-BZV-0333; une relation d'adresse au secteur Impoh Manianga est ajoutée en révision. La source ne précise pas le code Q906 et n'est pas une source officielle d'adressage. Source : https://cg.linkedin.com/company/enqu%C3%AAte-territoire
+
+### Impact sur le registre
+- ST-BZV-0867 — Rue Saint Alcazar : nouvelle candidate, adresse officielle Q906.
+- ST-BZV-0333 — Rue Abondji : identité existante; nouvel ancrage professionnel à Impoh Manianga, code Q906 à vérifier.
+- Aucune des deux voies n'est promue comme géométrie confirmée; aucune coordonnée n'est inventée.
