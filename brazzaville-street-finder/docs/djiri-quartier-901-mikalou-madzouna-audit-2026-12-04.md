@@ -302,3 +302,35 @@ La loi n°9-2011 crée Djiri et décrit ses limites, mais le texte légal consul
 - Aucun point GPS ni tracé n’est attribué à cette rue.
 
 Source : Journal officiel n°23-2018, récépissé n°0156, https://sgg.cg/JO/2018/congo-jo-2018-23.pdf#page=10.
+
+
+## Addendum — neuvième passe : contrôle géospatial OpenStreetMap / Overpass (2026-12-05)
+
+### Résolution des limites disponibles
+
+- Nominatim ne renvoie aucun objet pour les recherches exactes **Mikalou-Madzouna** et **Mikalou II** dans Brazzaville. Aucun polygone Q901 n’est donc disponible par ce canal.
+- « Mikalou » renvoie surtout des tronçons du cours d’eau Mikalou, dont certains sont associés à Djiri; ce cours d’eau n’est pas un polygone de quartier.
+- La relation OSM de l’arrondissement 9 Djiri est la relation **16370647**. Une requête Overpass sur les voies nommées y renvoie 73 ways portant `highway` et `name`. Cela donne un inventaire cartographique à l’échelle de tout Djiri, pas de Q901.
+
+### Repères scolaires : prudence sur la localisation
+
+Nominatim localise le POI **Lycée Thomas Sankara** au bord de la RN2 et l’étiquette **Itatolo / Makabandilou / Djiri**. Or les Journaux officiels 2016 et 2017 le listent parmi les centres de vote rattachés à Mikalou-Madzouna/Q901. Un centre de vote peut desservir un quartier sans être situé à l’intérieur de ses limites : le lycée est donc un repère électoral de Q901, mais sa présence dans les listes ne suffit pas à prouver qu’il est géographiquement dans Q901. L’adresse 04 rue Olly « près du Lycée Thomas Sankara » reste une adresse du secteur Mikalou II/Djiri, pas une preuve Q901.
+
+Nominatim ne localise pas non plus l’École 5 Février ni le CSCOM de Mikalou-Madzouna. Aucune coordonnée de ces POI n’est donc utilisée pour placer une rue.
+
+### Voies visibles dans la fenêtre cartographique au sud de Djiri
+
+La fenêtre de contrôle autour du POI lycée (bbox 15.253,-4.218,15.274,-4.197) renvoie 30 ways nommés. Parmi eux figurent notamment Rue Embélé, Rue Lékoumou, Rue Ngamaba, Rue Diélé, Rue Marie Bela, Rue Maman Mboualé, Rue Mah, Rue Otari, Rue Tsambitso, Rue PK Rouge, Rue 5 Juin, Rue Mouali, Rue Ello et Rue Cité des 17.
+
+La majorité de ces noms existaient déjà comme candidats dans le registre. **Rue Maman Mboualé** n’y figurait pas : elle est ajoutée comme **ST-BZV-0895**, candidate OSM dans Djiri, avec le quartier exact non déterminé. Son way OSM est 322431490; les ways Rue Lékoumou (327464178) et Rue Ngamaba (328667446) ont aussi été consultés en détail. Les centres de voies ne sont pas transformés en coordonnées d’adresse ou en points de rue.
+
+### Contrôle des adresses Q901 par Nominatim
+
+Les recherches structurées d’adresses 87 rue Mazingo, 57 rue Okassa, 16 rue Opagué, 12 rue Oyabi et 8 rue Inkouele n’ont retourné aucun résultat Nominatim. Cela signifie seulement que ces adresses ne sont pas géocodées par Nominatim à la date du contrôle; cela ne contredit pas les adresses documentaires et ne prouve pas l’absence de ces rues.
+
+### Décision
+
+- ST-BZV-0895 Rue Maman Mboualé est ajoutée au registre comme candidate cartographique à l’échelle de Djiri, sans affectation à Q901.
+- Les voies OSM déjà connues ne sont pas dupliquées.
+- Aucun polygone Q901, tracé complet de rue ou nouveau point GPS de rue n’est validé.
+- Q901 reste ouvert; il faut encore obtenir une limite de quartier fiable et confronter les adresses aux voies et aux centres de vote sans supposer que les centres se trouvent dans le quartier qu’ils desservent.
