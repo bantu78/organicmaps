@@ -763,3 +763,11 @@ Source : https://sgg.cg/JO/2026/congo-jo-2026-10-2.pdf#page=46
 - Le nombre strict reste **8 rues explicitement rattachées à Q901**.
 - Rue Obeli est conservée avec une association territoriale en examen; Rue Oyonfoula est confirmée à Djiri, mais son rattachement précis à Q901 reste à établir.
 - Les adresses scolaires et les centres de vote sont traités comme repères de recherche, jamais comme preuve automatique d'appartenance d'une voie.
+
+
+### Complément documentaire à la vingt-troisième passe
+
+- **Rue Oyonfoula — deuxième ancrage** : Les Dépêches de Brazzaville, février 2016, mentionne le n°2 rue Oyonfoula, derrière CIESPAC à Mikalou 2. Cet ancrage complète le 49 rue Oyonfoula du JO 2026 et le 43 rue Oyonfoula de 2014. L'existence de la rue à Mikalou/Djiri est désormais soutenue par plusieurs adresses; l'association exacte à CQ 901 reste non explicitement indiquée.
+- **Rue Obeli — corroboration complémentaire** : une candidature de 2022 et des CV publiés en 2024-2025 réutilisent l'adresse 19 rue Obeli, Bikaroua / Lycée Thomas Sankara, Djiri. Ces documents personnels ne remplacent pas l'attestation DGID, mais montrent que l'adresse n'est pas une occurrence isolée. Le conflit avec l'ancien 22 rue Obeli, Mikalou II, Talangaï reste ouvert.
+- Source ajoutée pour Oyonfoula : https://www.lesdepechesdebrazzaville.fr/_zbhfiles/download.php?doc=20160222_DBZ_KIN_ALL.pdf#page=10
+- Repère 2026 : le Journal officiel place les centres de vote de Q901 sous le même groupe administratif; aucun centre n'est associé dans cet arrêté à une adresse de rue. Aucun nouveau nom n'est donc ajouté au décompte strict.
