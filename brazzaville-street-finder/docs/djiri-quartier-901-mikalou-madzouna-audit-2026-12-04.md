@@ -587,3 +587,24 @@ L’audit Gemini partagé par l’utilisateur a été traité comme un lot de pi
 1. Vérifier les doublons et les identifiants déjà présents pour Rue Ibonga et Rue Cité CNSS avant toute création dans le registre.
 2. Obtenir une vue cartographique stable de Mikalou-Madzouna/Q901 et relever les labels Google Maps individuellement; la passe visuelle n’est toujours pas validée.
 3. Chercher d’autres adresses numérotées indépendantes pour Rue Cité CNSS et Rue Ibonga, puis comparer leurs points aux limites Q901/Q903 et aux limites d’arrondissement.
+
+## Addendum — dix-huitième passe : nouvelle piste Rue Tala-na-miso (2026-12-05)
+
+### Nouvelle voie candidate
+
+- **Rue Tala-na-miso** — le reportage de terrain de *L’Horizon Africain* du 7 mai 2026 décrit une érosion « au fin-fond de la Rue Tala-na-miso » et situe cette rue dans le quartier Madzouna, à Djiri (9e arrondissement). La localisation la rattache au secteur de Mikalou-Madzouna, mais le reportage ne mentionne pas le code CQ 901 et ne fournit ni numéro d’adresse ni coordonnées.
+- Décision : création de l’identité candidate **ST-BZV-0900** dans le registre général, association à « Madzouna, arrondissement 9 Djiri » avec statut `review_required`. Elle n’est **pas ajoutée au décompte strict Q901** tant que le code ou la géométrie ne permet pas de confirmer le quartier.
+- Source cataloguée sous **LHA_2026_TALA_NA_MISO**; aucune géométrie ni coordonnée n’a été inventée.
+
+### Réexamen de Rue Diélé
+
+Les résultats de recherche ont aussi retrouvé 21 bis rue Diélé, quartier Mikalou, code 9-BZV dans *La Semaine Africaine* n°3279 (2013), 14 rue Diélé, quartier Mikalou II, code 9-BZV dans le n°3964, et 71 rue Diélé, Mikalou II, dans une annonce locale de novembre 2026. Rue Diélé existe donc bien dans le secteur Mikalou/Djiri; son identité est déjà enregistrée sous **ST-BZV-0378**. Ces adresses ne prouvent toutefois pas le rattachement au Q901.
+
+### Bilan de cette passe
+
+- Une nouvelle identité candidate est ajoutée au registre général : Rue Tala-na-miso.
+- Rue Diélé est renforcée par de nouveaux ancrages d’adresse, sans nouvelle identité ni affectation Q901.
+- Le décompte strict des voies explicitement confirmées dans Q901 reste **8**; le nombre de pistes du secteur augmente.
+- Prochaine priorité : examiner les rues candidates autour du marché Thomas Sankara, du secteur II la Ferme et du repère de la Rue Tala-na-miso, puis confronter leurs tracés et limites à Google Maps.
+
+**Source nouvelle :** *L’Horizon Africain*, 7 mai 2026, « Djiri : un ravin menace de faire disparaître une bonne partie du Quartier Madzouna », https://www.lhorizonafricain.com/societe/djiri-un-ravin-menace-de-faire-disparaitre-une-bonne-partie-du-quartier-madzouna/.
