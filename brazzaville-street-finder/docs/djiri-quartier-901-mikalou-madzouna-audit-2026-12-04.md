@@ -660,3 +660,35 @@ Les résultats Google Maps/business font ressortir le **Marché Thomas Sankara**
 3. JO 2023 n°25, 12 rue Ankari : https://archive.gazettes.africa/archive/cg/2023/cg-journal-officiel-dated-2023-06-22-no-25.pdf#page=12
 4. JO 2018 n°24, 40 rue Ombélé : https://www.unicongo.cg/wp-content/uploads/2023/03/congo-jo-2018-24.pdf#page=91
 5. Rapport technique postes électriques, avenue Jacques Opangault à Mikalou : https://fr.scribd.com/document/963612984/Rapport-Nies-Rehabilitation-25-Postes-Brazzaville-Version-Finale-a4357-Issa-Auf
+
+
+## Addendum — vingt-et-unième passe : élargissement des adresses Mikalou/Djiri (2026-12-05)
+
+### Nouvelle identité candidate ajoutée
+
+- **Rue Illebou — ST-BZV-0908.** La Semaine Africaine n°3415 (2014), tableau d'annonces foncières, mentionne **1 rue Illebou, quartier Mikalou II**, avec code **9-BZV**. Le code confirme l'arrondissement 9 / Djiri, mais le libellé Mikalou II ne donne pas le quartier 901. La candidate est ajoutée au registre général avec statut de revue; elle n'est pas comptée parmi les voies strictement confirmées Q901.
+
+### Ancrage complémentaire d'une identité existante
+
+- **Rue Lebango — ST-BZV-0633.** La Semaine Africaine n°4262 (27 décembre 2024) mentionne **3 rue Lebango**, code 9-BZV. Cette adresse complète l'ancrage officiel déjà présent au 33 rue Lebango, quartier Lycée Thomas Sankara, Djiri (SGG 2023). Les deux adresses renforcent l'existence de la voie dans Djiri, sans prouver qu'elles appartiennent au même segment ni au Q901. Aucune nouvelle identité n'est créée.
+
+### Contrôle de périmètre
+
+- Les adresses 9-BZV permettent de rattacher les références à l'arrondissement 9, mais elles ne suffisent pas à identifier Q901 parmi les quartiers de Djiri.
+- Les mentions Mikalou II, Mikalou et quartier Lycée Thomas Sankara restent des indices de secteur. Elles ne sont pas automatiquement converties en Q901.
+- Les résultats du moteur de recherche fournissent des extraits de tableaux fonciers; l'image originale des pages doit être contrôlée lorsque l'OCR ou l'alignement des colonnes est ambigu.
+- **Le décompte strict Q901 reste inchangé à 8**, tandis que le registre général passe à **906 identités**. Ce total de 8 est une borne documentaire stricte provisoire, pas une estimation du nombre réel de rues du quartier.
+
+### Sources
+
+1. La Semaine Africaine n°3415, tableau foncier, 1 rue Illebou, Mikalou II, 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3415.pdf#page=19
+2. La Semaine Africaine n°4262, 27 décembre 2024, 3 rue Lebango, 9-BZV : https://lasemaineafricaine.info/wp-content/uploads/2024/12/4262.pdf
+3. SGG, arrêté n°11675 de 2023, 33 rue Lebango, quartier Lycée Thomas Sankara, Djiri : https://www.sgg.cg/textes-officiels/arretes/2023/congo-arrete-2023-11675.pdf
+
+### Bilan de registre
+
+- streets.csv : 906 identités (hors en-tête), dont ST-BZV-0908 Rue Illebou.
+- street_localities.csv : 809 associations d'adresses/localités (hors en-tête).
+- source_catalog.csv : 176 sources (hors en-tête).
+- Rue Lebango reçoit un second ancrage d'adresse sur l'identité existante ST-BZV-0633.
+- Aucune coordonnée ou géométrie de rue n'est inventée; aucune nouvelle voie n'est promue à Q901 sans preuve de quartier ou contrôle cartographique.
