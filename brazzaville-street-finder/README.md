@@ -344,6 +344,7 @@ Les zones non étiquetées ou non parcourues sur Google Maps restent inconnues. 
 - `data/evidence/google_maps_moungali_pass2_review.csv`
 - `data/evidence/google_maps_potopoto_pass2_review.csv`
 - `data/evidence/google_maps_ouenze_pass2_review.csv`
+- `data/evidence/google_maps_q901_anchor_recheck_2026-12-05.csv` et `docs/google-maps-osm-q901-anchor-recheck-2026-12-05.md`
 - `data/evidence/ministry_official_address_review.csv`
 - `data/evidence/vectormapshop_street_index_review.csv`
 - `data/evidence/sgg_official_address_review.csv`
