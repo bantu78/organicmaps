@@ -354,3 +354,27 @@ Ces découvertes enrichissent le secteur Mikalou II/Djiri mais ne font pas augme
 Sources officielles :
 - JO n°7-2015, p. 213 : https://www.sgg.cg/JO/2015/congo-jo-2015-07.pdf#page=65
 - JO n°41-2018, p. 1287 : https://www.unicongo.cg/wp-content/uploads/2023/03/congo-jo-2018-41.pdf#page=12
+
+
+## Addendum — onzième passe : nouvelles preuves explicites Q901 et adresses historiques (2026-12-05)
+
+### Rue Oyabi : preuve Q901 renforcée
+
+Le contrôle du PDF de **La Semaine Africaine n°4218 du 23 février 2024** confirme l’adresse **12 rue Oyabi (quartier 901 Mikalou)**. L’association de Rue Oyabi (ST-BZV-0885) passe de `review_required` à `corroborated` pour le rattachement explicite Q901. La source donne une adresse, pas le tracé complet de la rue.
+
+### Rue Mah : adresse officielle explicite Q901, mais conflit géographique
+
+Le Journal officiel n°21-2022, récépissé n°163, indique **71 rue Mah, quartier 901 Mikalou Madzouma, arrondissement 9 Djiri**. Cette preuve est explicite pour Q901. Toutefois, La Semaine Africaine n°4280 (2025) mentionne **65 rue Mah, Mikalou II, code 6-BZV/Talangaï**. Sans géométrie, il est impossible de savoir s’il s’agit d’une voie homonyme, d’une rue qui traverse une limite administrative ou d’une erreur de libellé. L’association Q901 de Rue Mah (ST-BZV-0447) est donc ajoutée au statut `review_required`, avec le conflit conservé. Ne pas supprimer l’ancrage Q901, ni fusionner les segments sans preuve.
+
+### Rue Ibonga : ancrage historique du secteur
+
+La Semaine Africaine n°3207 du 10 juillet 2012 contient une réquisition foncière pour **44 rue Ibonga, Mikalou-Madzouna**. Rue Ibonga (ST-BZV-0897) est ajoutée comme candidate historique du secteur Mikalou-Madzouna, mais n’est pas comptée comme Q901 confirmée : le code 901 n’est pas écrit dans cette annonce.
+
+### Correction du décompte et méthode
+
+Le précédent total de 18 était erroné : il mélangeait des rues de tout Mikalou II/Djiri avec les voies rattachées à Q901. Après contrôle du registre, il faut distinguer :
+- rues explicitement associées à Q901 par au moins une source locale/adresse;
+- rues associées seulement à Mikalou II/Djiri, dont l’inclusion dans Q901 reste inconnue;
+- voies du reste de Djiri, non attribuables à Q901.
+
+Les rues simplement étiquetées Mikalou II, Djiri ne doivent jamais être comptées automatiquement comme Q901. La recherche continue sur les adresses, les annonces foncières, les intersections et la limite du quartier.
