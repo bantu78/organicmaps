@@ -1,5 +1,5 @@
 "street_id","name","official_name","aliases","identity_status","notes"
-"ST-BZV-0001","Rue Bomitaba","","","reported","Identité de rue unique ; ne pas la scinder par quartier. Tracé et segments OSM non encore validés."
+"ST-BZV-0001","Rue Bomitaba","","","confirmed","Identité unique confirmée par plusieurs adresses officielles et documentaires à Moungali et Poto-Poto. Les ancrages de 03 rue Bomitaba au croisement avenue Maya-Maya, 3 bis rue Bomitaba (JO 2025, Moungali), 2 rue Bomitaba (JO 2022, arrondissement 3 Poto-Poto), ainsi que 23 bis et 55 rue Bomitaba (Poto-Poto 2, 2017) montrent une présence dans plusieurs secteurs. Ne pas scinder en rues homonymes sans preuve contraire; géométrie complète et limites exactes des segments restent à valider."
 "ST-BZV-0002","Rue Lénine","","","reported","Identité de rue unique ; ne pas la scinder par quartier. Tracé et segments OSM non encore validés."
 "ST-BZV-0003","Rue Mayama","","","candidate","Candidat découvert dans le répertoire officiel ARMP; adresse(s) citée(s) comme ancrage(s), géométrie et identité/alias à vérifier."
 "ST-BZV-0004","Rue MBIEMO","","","candidate","Candidat découvert dans le répertoire officiel ARMP; adresse(s) citée(s) comme ancrage(s), géométrie et identité/alias à vérifier."
