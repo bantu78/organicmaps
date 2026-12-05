@@ -869,3 +869,8 @@
 "ST-BZV-0100","Moungali, arrondissement 4","address_anchor_in","SGG_JO_2026_48_BZV_ADRESSES","corroborated","Adresse officielle : 21 rue Loukouo."
 "ST-BZV-0217","Ouenzé, Brazzaville (croisement rue Sainte-Anne)","cross_street_anchor_in","SGG_JO_2026_48_BZV_ADRESSES","corroborated","Le JO n°48-2026 cite le croisement avec la rue Sainte-Anne; l’ancrage confirme la voie mais pas sa géométrie complète."
 "ST-BZV-0837","Moungali, arrondissement 4","address_anchor_in","SGG_JO_2026_48_BZV_ADRESSES","corroborated","Adresse officielle : 89 avenue Boueta Mbongo."
+"ST-BZV-0926","Kinsoundi, arrondissement 1 Makélékélé","address_anchor_in","SGG_JO_2026_49_BZV_ADRESSES","corroborated","Adresse officielle : 28 rue La Souque."
+"ST-BZV-0927","Itsali, arrondissement 7 Mfilou","address_anchor_in","SGG_JO_2026_49_BZV_ADRESSES","corroborated","Adresse officielle : 40 rue Tsamou."
+"ST-BZV-0925","Itsali, quartier 712, arrondissement 7 Mfilou","address_anchor_in","SGG_JO_2026_49_BZV_ADRESSES","corroborated","Adresse officielle : 50 avenue de l’Union africaine; second ancrage du même axe que l’adresse antérieure au Bled, tracé commun à vérifier."
+"ST-BZV-0173","Moungali, arrondissement 4 (adresses 122 rue Masoukou et 66 rue Massoukou)","address_anchor_in","SGG_JO_2026_49_BZV_ADRESSES","corroborated","Le JO n°49-2026 fournit ces deux adresses avec une variation d’orthographe; garder comme variantes en attendant confirmation cartographique."
+"ST-BZV-0160","Mpila, arrondissement 3 Poto-Poto","address_anchor_in","SGG_JO_2026_49_BZV_ADRESSES","corroborated","Adresse officielle : 117 avenue Félix Éboué."
