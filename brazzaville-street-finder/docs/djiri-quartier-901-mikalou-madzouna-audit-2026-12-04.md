@@ -393,3 +393,21 @@ Le libellé « 12, rue Oyabi (quartier 901 Mikalou) » de La Semaine Africaine n
 ### Décompte rigoureux à cette étape
 
 Le registre contient maintenant **8 identités de voie avec une preuve textuelle explicite Q901 ou Mikalou-Madzouna associée au secteur Q901** : Rue Opagué, Avenue de la Révolution, Rue Inkouélé, Rue Okassa, Rue Oyabi, Rue Mazingo, Rue Mah et Avenue Emeraude. Certaines restent à arbitrer (Rue Mah à cause d’une adresse contradictoire à Talangaï; Avenue Emeraude à cause du type de voie; Rue Okassa a plusieurs adresses mais pas de tracé complet). **Rue Ibonga** est conservée comme ancrage historique Mikalou-Madzouna sans code 901 explicite et n’est pas incluse dans ce décompte strict. Le total antérieur de 18 était un surcomptage dû à l’inclusion de rues de tout Mikalou II/Djiri.
+
+
+## Addendum — treizième passe : Rue 5 Février, adresse Mikalou/Djiri et conflit de limite (2026-12-05)
+
+Une piste nouvelle a été extraite de trois documents :
+
+1. **Journal officiel n°25-2024**, récépissé n°133 : siège au **15 rue 5 février, quartier Mikalou, arrondissement 9 Djiri**.
+2. **ADIAC, 9 octobre 2019** : décrit une **rue 5-février** rouverte à la circulation et menant jusqu’au quartier Kaounga, à Djiri. Le même article situe l’école 5-Février 1979 dans le quartier Mikalou de l’arrondissement 6.
+3. **La Semaine Africaine n°4273 (2025)** : tableau foncier mentionnant **02 rue 5 février**, code **6-BZV**, donc secteur administratif de Talangaï.
+
+### Décision de registre
+
+- Création de **ST-BZV-0899 — Rue 5 Février (Mikalou-Djiri)**, distincte de ST-BZV-0034 (Rue 5 Février, Poto-Poto), car une même dénomination peut désigner des voies homonymes.
+- Enregistrement de l’adresse 15 rue 5 février, Mikalou, arrondissement 9 Djiri, et de la référence vers Kaounga.
+- Conservation du conflit avec l’adresse 02 rue 5 février, code 6-BZV/Talangaï. Il peut s’agir d’une voie traversant une limite, d’un homonyme ou d’une erreur d’adresse.
+- **Aucune attribution à Q901** : le JO 2024 ne donne pas le code 901, et l’article ADIAC ne fournit pas le point de départ ni le tracé. Le fait que la voie desserve Kaounga ne permet pas de conclure qu’elle traverse Q901.
+
+Cette piste enrichit l’inventaire du secteur Mikalou/Djiri, mais ne change pas le décompte strict Q901.
