@@ -334,3 +334,23 @@ Les recherches structurées d’adresses 87 rue Mazingo, 57 rue Okassa, 16 rue O
 - Les voies OSM déjà connues ne sont pas dupliquées.
 - Aucun polygone Q901, tracé complet de rue ou nouveau point GPS de rue n’est validé.
 - Q901 reste ouvert; il faut encore obtenir une limite de quartier fiable et confronter les adresses aux voies et aux centres de vote sans supposer que les centres se trouvent dans le quartier qu’ils desservent.
+
+
+## Addendum — dixième passe : nouvelles adresses du secteur Mikalou II / Djiri (2026-12-05)
+
+Deux autres adresses officielles ont été retrouvées dans les Journaux officiels :
+
+- **9 rue Thomas Sankara**, Mikalou II, Djiri : récépissé n°634 du 31 décembre 2014, publié au JO n°7-2015 (AHAMU).
+- **4 rue Alima**, quartier Mikalou II, arrondissement 9 Djiri : récépissé n°378 du 24 septembre 2018, publié au JO n°41-2018 (Revivre le Lycée Thomas Sankara).
+
+**Adjudication prudente :**
+- Rue Thomas Sankara est ajoutée au registre général comme **ST-BZV-0896**, avec association au secteur Mikalou II/Djiri, statut `review_required`.
+- Rue Alima existait déjà comme **ST-BZV-0780**; le nouvel ancrage officiel 4 rue Alima est ajouté à son association locale Mikalou II/Djiri.
+- Ces deux documents ne disent pas « quartier 901 ». Ils ne suffisent donc pas à confirmer l’appartenance à Q901.
+- Le même JO 2018 n°41 mentionne aussi **30 rue Enganga Cocotier**, mais dans le **quartier Lycée Thomas Sankara**, arrondissement 9 Djiri. Cette désignation est conservée séparément et ne doit pas être confondue avec Q901.
+
+Ces découvertes enrichissent le secteur Mikalou II/Djiri mais ne font pas augmenter le nombre de rues confirmées dans Q901. Il faut encore établir le contour de Q901 et localiser les adresses par rapport à celui-ci.
+
+Sources officielles :
+- JO n°7-2015, p. 213 : https://www.sgg.cg/JO/2015/congo-jo-2015-07.pdf#page=65
+- JO n°41-2018, p. 1287 : https://www.unicongo.cg/wp-content/uploads/2023/03/congo-jo-2018-41.pdf#page=12
