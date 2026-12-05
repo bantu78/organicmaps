@@ -501,3 +501,40 @@ Aucune rue nouvelle, association Q901 supplémentaire, géométrie ou coordonné
 - Lycée Thomas Sankara A, annuaire tiers donnant le plus code Q7V7+556 : https://www.africabizinfo.com/fr-CG/lyc%C3%A9e-thomas-sankara-a-06-887-7231
 - Lycée Thomas Sankara, fiche Yandex Maps : https://yandex.com/maps/org/170817897735/
 - Brazzavillois, article du 3 juillet 2025 sur la réhabilitation de l'École 5 Février 1979 : https://brazzavillois.com/2025/07/03/djiri-redecouvre-son-ecole-5-fevrier-1979-500-millions-promis-pour-sa-renaissance/
+
+
+## Addendum — seizième passe : Rue Assina et vérification des établissements scolaires (2026-12-05)
+
+### Rue Assina : nouvelle voie documentée, mais attribution Q901 non démontrée
+
+Trois indices distincts confirment l'usage de l'adresse **Rue Assina, Mikalou II** :
+- Journal officiel du 7 décembre 2023, arrêté relatif à un établissement pharmaceutique de vente en gros : siège/adresse situé rue Assina, Mikalou II. Le texte consulté ne donne pas de code de quartier ni d'arrondissement dans l'extrait.
+- La Semaine Africaine n°3784 (mars 2024) : siège d'AT Construction au **11 rue Assina, Mikalou II, arrondissement 7 Mfilou**.
+- Annuaire professionnel : Ets La Belle Copie, **22 rue Assina**, Brazzaville. Cette fiche confirme une autre adresse portant le même nom, mais n'établit pas l'arrondissement.
+
+Un CV indexé mentionne également **11 rue Assina, Mikalou 2, quartier Lycée**. Ces données créent une ambiguïté territoriale : les références de Mikalou II se répartissent entre Mfilou (arrondissement 7) et des documents plus récents/moins précis qui ne nomment que Mikalou II. Il est donc prématuré d'affecter Rue Assina à Q901/Djiri. La voie est à conserver comme candidate du secteur Mikalou II, avec conflit administratif à arbitrer, sans créer d'association Q901.
+
+### Établissements scolaires : résultats et limites
+
+- **Asseni Scolarité** apparaît dans le répertoire éducatif OpenAlfa et dans des listes d'examens scolaires 2024–2025. Ces sources confirment l'existence et l'activité de l'établissement, mais ne fournissent pas une adresse de rue fiable dans Mikalou/Djiri. Une liste 2025 l'associe à l'inspection Ouenze 2, ce qui constitue un signal de possible homonymie ou de rattachement administratif distinct; ne pas utiliser cette fiche pour géolocaliser le centre de vote Q901 sans contrôle supplémentaire.
+- Les recherches exactes sur **Michel School 1** et **Michel School 2** n'ont pas permis de retrouver des adresses indépendantes ou des coordonnées fiables. Ne pas fusionner ces deux sites.
+- **École 5 Février** : les résultats disponibles confirment son rôle de centre de vote Q901 et son existence dans le 9e arrondissement, mais pas son adresse précise.
+- **Lycée Thomas Sankara** : un annuaire donne le plus code Q7V7+MF2 pour le site B et un autre Q7V7+556 pour le site A. Ces codes désignent des fiches distinctes; ils ne sont pas convertis ici en coordonnées ni fusionnés. Le rapport Banque mondiale conserve uniquement les deux coordonnées des postes électriques proches, jamais celles du lycée.
+
+### Décision de cette passe
+
+- Nouvelle voie identifiée : **Rue Assina**, secteur Mikalou II, mais pas encore créée dans le registre général ni associée à Q901 en raison du conflit d'arrondissement et de l'absence de géométrie vérifiée.
+- Aucun des cinq centres de vote Q901 n'obtient une nouvelle coordonnée GPS validée.
+- Aucune rue n'est ajoutée au décompte strict Q901; le total strict reste inchangé à **8 identités candidates documentées**, dont certaines restent à arbitrer.
+- Q901 demeure ouvert. Priorité suivante : confronter Rue Assina et les sites scolaires à Google Maps visuel et aux limites administratives, puis chercher des annonces foncières avec code Q901 explicite.
+
+### Sources consultées
+
+- Journal officiel du 7 décembre 2023, n°49, arrêté relatif à un établissement pharmaceutique, rue Assina (Mikalou II) : https://www.sgg.cg/JO/2023/congo-jo-2023-49.pdf#page=23
+- La Semaine Africaine n°3784, mars 2024, AT Construction, 11 rue Assina, Mikalou II, arrondissement 7 Mfilou : https://lasemaineafricaine.info/wp-content/uploads/2024/03/3784.pdf#page=11
+- Ets La Belle Copie, fiche annuaire, 22 rue Assina : https://www.findglocal.com/CG/Brazzaville/103003521761087/Ets-La-BELLE-COPIE
+- Répertoire éducatif OpenAlfa, fiche Asseni Scolarité : https://rues-congo.openalfa.com/brazzaville/education
+- Résultats d'examens BEPC 2024, Asseni Scolarité : https://fr.scribd.com/document/819339713/CONGOEDUSOFT-Editeur-de-logiciels-scolaires-3
+- Résultats d'examens CEPE 2025, Asseni Scolarité / Inspection Ouenze 2 : https://fr.scribd.com/document/884791910/ADMIS-OUENZE-2-BZV
+- Lycée Thomas Sankara A, fiche annuaire et plus code Q7V7+556 : https://www.africabizinfo.com/fr-CG/lyc%C3%A9e-thomas-sankara-a-06-887-7231
+- Lycée Thomas Sankara B, fiche annuaire et plus code Q7R7+MF2 : https://www.africabizinfo.com/fr-CG/lycee-thomas-sankara-b
