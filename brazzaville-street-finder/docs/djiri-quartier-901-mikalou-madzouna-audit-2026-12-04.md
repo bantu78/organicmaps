@@ -125,3 +125,22 @@ ADIAC 2013 (Rue Inkouélé); Journal officiel 2019 n°50 (8 rue Inkouele); Journ
 4. Géolocaliser chaque adresse d'ancrage séparément; ne tracer aucune rue complète à partir d'un seul numéro.
 5. Q901 ne sera déclaré terminé qu'après une passe cartographique et une réconciliation des sources et du registre.
 
+## Addendum — troisième passe documentaire (2026-12-05)
+
+### Nouveaux ancrages officiels, attribution Q901 non encore démontrée
+
+Deux autres adresses du Journal officiel de 2019 renforcent la présence de rues nommées dans le secteur Mikalou 2 / Mikalou II de l'arrondissement 9 :
+- **54 rue CIESPAC, quartier Mikalou 2, arrondissement 9 Djiri** (JO n°02-2019) — ajoutée comme ST-BZV-0887.
+- **69 rue Lékoumou, quartier Mikalou II, arrondissement 9 Djiri** (JO n°13-2019) — ajoutée comme ST-BZV-0888.
+
+Ces adresses ne mentionnent pas le code Q901. Elles restent donc liées au secteur Mikalou de Djiri avec statut `review_required`, sans être comptées comme preuve explicite d'appartenance à Mikalou-Madzouna.
+
+### Piste à ne pas attribuer trop vite : Rue 5-Février
+
+ADIAC (9 octobre 2019) rapporte que la « rue 5-Février » mène jusqu'au quartier Kaounga, à Djiri, mais situe l'école 5-Février dans le Mikalou du sixième arrondissement Talangaï. Il faut donc vérifier le tracé et le franchissement de la limite administrative avant d'associer la rue 5-Février à Q901. L'identité ST-BZV-0034 déjà au registre n'est pas fusionnée ni réattribuée sur cette seule base.
+
+Source : https://www.adiac-congo.com/content/salubrite-lassociation-trait-dunion-assainit-lecole-5-fevrier-1979-106842
+
+### État du périmètre
+Q901 reste ouvert. Les nouvelles adresses élargissent le faisceau d'indices, mais ne remplacent pas le contrôle cartographique des limites et des segments. Le scan Google Maps visuel des labels individuels de Q901 reste à effectuer; aucun point d'adresse ou de centre de carte n'est converti en coordonnées de rue.
+
