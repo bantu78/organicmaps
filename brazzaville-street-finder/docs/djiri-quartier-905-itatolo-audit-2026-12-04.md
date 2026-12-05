@@ -60,3 +60,11 @@ La source `GOOGLE_MAPS_DJIRI_Q905_2026` a été ajoutée au catalogue de preuves
 
 ## Conclusion révisée
 La passe Google Maps ne découvre pas de nouveau nom de voie pour Q905, mais elle n'invalide pas les sources documentaires. Rue Kindaki reste une candidate officielle solidement ancrée; Rue Ibolo reste une candidate à vérifier sur source primaire; Avenue de l'Amitié Congo-Chine et Rue Ekassa restent des pistes de la seule famille OSM/GeoView.
+
+## Complément documentaire — La Semaine Africaine n°4296 (22 août 2025)
+
+Le tableau de réquisitions foncières publie explicitement **« Rue Elondie (quartier 905 Itatolo) »**, avec arrondissement 9-BZV. Cette mention confirme une piste de voie nommée dans Q905, mais sans numéro de maison, coordonnées ni endpoints. Une candidate est ajoutée sous **ST-BZV-0879 — Rue Elondie**.
+
+Le même tableau mentionne **« 18, rue Nzabana Rene (Quartier 3 Poteaux) »**. Comme 3 Poteaux est documenté comme zone/localité d'Itatolo mais que cette ligne ne porte pas explicitement le code Q905, elle reste une piste liée à la zone et n'est pas attribuée formellement au registre Q905.
+
+Source : https://lasemaineafricaine.info/wp-content/uploads/2025/08/4296.pdf
