@@ -737,3 +737,29 @@ Toute adresse de rue explicitement publiée dans un acte du Journal officiel ou 
 - **8 identités de cette zone** (7 nouvelles confirmations et Rue Cité des 17 déjà enregistrée) ont maintenant un statut d'existence confirmé par source officielle/annonce foncière.
 - Les 8 confirmations d'existence dans le secteur ne signifient pas que toutes sont déjà localisées dans Q901. Les limites de Q901 et les tracés doivent être contrôlés séparément.
 - Aucune nouvelle géométrie ni coordonnée n'a été inventée.
+
+
+## Addendum — vingt-troisième passe : adresses DGID et repères électoraux 2026 (2026-12-05)
+
+### Nouvelles confirmations d'existence
+
+- **ST-BZV-0886 — Rue Oyonfoula** : statut d'existence passé à confirmé. Le Journal officiel n°15-2026 publie l'adresse 49 rue Oyonfoula, quartier Mikalou-Madzouma, arrondissement 9 Djiri. Une annonce antérieure de 2014 donne 43 rue Oyonfoula, arrondissement 9 Djiri. La rue existe donc dans le secteur administratif de Djiri; cependant, aucune de ces adresses ne cite explicitement CQ 901. Elle n'est pas ajoutée au décompte strict des rues Q901.
+- **ST-BZV-0802 — Rue Obeli** : statut d'existence passé à confirmé. Une attestation d'immatriculation émise par la Direction générale des Impôts et des Domaines le 2 novembre 2022 indique 19 rue Obeli, Mikalou Madzouna, Djiri. La copie consultée est hébergée sur Scribd et non sur un portail gouvernemental; l'émetteur indiqué est toutefois l'administration fiscale.
+
+### Conflit territorial conservé : Rue Obeli
+
+Le registre contient déjà un ancrage officiel plus ancien au 22 rue Obeli, Mikalou II, Talangaï (source E-SGG-2008-BATCH1). La nouvelle attestation indique 19 rue Obeli, Mikalou Madzouna, Djiri. Trois hypothèses restent ouvertes : continuité d'une même rue au travers d'une limite administrative, homonymie, ou erreur d'adressage. Les deux localités sont conservées sur une seule identité jusqu'à comparaison cartographique des numéros et des tracés. L'adresse DGID n'est pas utilisée comme preuve définitive d'appartenance à Q901.
+
+### Repère administratif actualisé pour Q901
+
+Le Journal officiel n°10-2026, arrêté n°234 du 27 février 2026, classe sous CQ 901 Mikalou-Madzouna les centres de vote suivants : Ecole 5 Février, Ecole Asseni Scolarité, Ecole Michel School 1, Ecole Michel School 2 et Lycée Thomas Sankara. Cette liste officielle confirme les repères institutionnels du quartier, mais ne donne ni adresses de rues ni coordonnées. Elle ne suffit donc pas à convertir les rues proches de ces établissements en rues Q901.
+
+Source : https://sgg.cg/JO/2026/congo-jo-2026-10-2.pdf#page=46
+
+### Résultat de la passe
+
+- Deux identités supplémentaires ont un statut d'existence confirmé : Rue Oyonfoula et Rue Obeli.
+- Aucune nouvelle rue n'est ajoutée au compteur strict Q901 lors de cette passe.
+- Le nombre strict reste **8 rues explicitement rattachées à Q901**.
+- Rue Obeli est conservée avec une association territoriale en examen; Rue Oyonfoula est confirmée à Djiri, mais son rattachement précis à Q901 reste à établir.
+- Les adresses scolaires et les centres de vote sont traités comme repères de recherche, jamais comme preuve automatique d'appartenance d'une voie.
