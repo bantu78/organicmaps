@@ -1,0 +1,16 @@
+inventory_entry_id,canonical_name,way_count,connected_components_at_2m,component_sizes,original_length_m_total,review_status,note
+PPT-071,Rue Bangangoulou,1,1,1,791.4,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-072,Rue Bakoukouya,1,1,1,298.8,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-080,Rue du 5-Février,2,1,2,867.9,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-081,Rue des Martyrs,1,1,1,542.8,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-082,Avenue Marien Ngouabi,4,1,4,1998.4,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-086,Rue Nkouka Batéké,3,1,3,2429.9,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-087,Rue Tsaba,3,2,2;1,1658.6,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-088,Rue Bankoua,1,1,1,37.2,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-089,Rue Gamboma,7,3,4;2;1,2330.1,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-092,Rue Moukoukoulou,2,2,1;1,157.2,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-094,Rue Lénine,2,1,2,1210.3,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-097,Rue Lékana,4,2,3;1,1547.9,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-098,Rue Moundzombo,6,3,3;2;1,3131.7,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-100,Rue Ossélé,2,2,1;1,704.9,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.
+PPT-101,Rue M’Vouti,2,2,1;1,1150.4,pending,Overture exact-name discovery is OSM-derived; endpoint connectivity is not locality or street-identity validation.

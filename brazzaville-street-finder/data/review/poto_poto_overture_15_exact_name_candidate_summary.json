@@ -1,0 +1,15 @@
+{
+  "source_road_features": 15657,
+  "overture_exact_name_inventory_entries": 15,
+  "original_way_geometries_found": 41,
+  "missing_original_geometries": 0,
+  "reused_primary_candidate_way_ids": 0,
+  "new_supplemental_way_ids": 41,
+  "ways_single_endpoint_component_at_2m": 8,
+  "ways_multiple_endpoint_components_at_2m": 7,
+  "endpoint_snap_tolerance_m": 2.0,
+  "all_features_remain_review_required": true,
+  "validated_features": 0,
+  "source_lineage_note": "All source occurrences in the reviewed Overture sample reported OpenStreetMap; this is a discovery crosswalk, not independent corroboration.",
+  "locality_note": "Full commune ways are preserved. No Poto-Poto legal boundary or locality is inferred."
+}
