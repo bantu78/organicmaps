@@ -93,3 +93,17 @@ La Phase C exige donc un changement explicite dans le moteur natif de rendu, et 
 Aucun rendu natif des 174 candidats n'est ajouté à ce stade : leur statut reste `review_required`. Les 24 entrées multi-composantes et les 8 ways courts doivent faire l'objet d'une revue, mais un raccordement géométrique à 2 mètres ne constitue jamais une validation de nom ou de localité. Les 40 entrées sans candidat dans le masque de découverte exigent une recherche complémentaire et ne doivent pas être supprimées de l'inventaire.
 
 **Prochaine porte de passage :** revue d'identité/localité et de géométrie par rue, enrichissement du registre d'évidence, validation des tronçons acceptés, puis seulement implémentation native et tests Android. Aucun fichier OSM/MWM n'est modifié par cette procédure.
+
+## Résultat de la collecte #378 — 6 décembre 2026
+
+La collecte #378 (run `47664116181`) a réussi avec les tests, la validation du registre, la collecte Overpass, les deux extractions supplémentaires et la persistance des fichiers.
+
+- 5 variantes de noms ont été retrouvées exactement dans les ways OSM communaux ; 15 ways nouveaux restent en revue après exclusion de 3 doublons déjà présents dans la couche principale.
+- PPT-074 / Rue de Maya-Maya : 1 way nouveau (129265831) ; les trois autres ways de cette variante étaient déjà dans le premier jeu de revue.
+- PPT-075 / Rue Kinkala : 6 ways ; PPT-085 / Rue de Franceville : 6 ways ; PPT-095 / Avenue de la Pointe Hollandaise : 1 way ; PPT-099 / Rue Dispensaire : 1 way.
+- Les 15 restent `possible_alias_unverified`, `unresolved_spatial_review_required`, `pending`. Aucun alias maître n'est fusionné automatiquement.
+- Les 170 lignes du registre principal restent `candidate/pending`, avec 4 identités non résolues ; la couche de publication validée reste à 0 entité.
+
+Fichiers ajoutés : `data/review/poto_poto_possible_alias_geometry_review.geojson`, `data/review/poto_poto_possible_alias_ways_review.csv`, `data/review/poto_poto_possible_alias_summary.json` et `data/exports/poto-poto-possible-alias-review.kml`.
+
+Archive de collecte et de revue #378 : artifact GitHub Actions `15993942145`. Les tracés originaux sont destinés à la revue visuelle, pas à une publication dans la carte principale.
