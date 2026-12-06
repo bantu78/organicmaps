@@ -129,3 +129,14 @@ La référence juridique primaire de la limite est le [Journal officiel de la R�
 La compatibilité de l'export KML groupé a été contrôlée dans le code du moteur Organic Maps : `libs/kml/serdes.hpp` déclare `MultiGeometry` comme géométrie multiple de traces, et `libs/kml/serdes.cpp` reconnaît les `LineString` enfants d'un `MultiGeometry` dans un même `Placemark`. Le parseur accumule les lignes dans la géométrie de la trace. Le regroupement de plusieurs tronçons sous un seul nom canonique est donc pris en charge par le parseur KML du moteur.
 
 Cette vérification du code ne remplace pas un test d'import sur un appareil Android. Le statut de ce travail reste : KML compatible au niveau du parseur source, import sur téléphone à tester, APK non reconstruit dans cette étape. Le KML de revue reste un overlay de traces/favoris et non une intégration des voies dans le graphe routable.
+
+
+## Nouvelle référence cadastrale riveraine (à ne pas confondre avec Hydro Congo)
+
+Le Journal officiel n°10 du 7 mars 2024, décret n°2024-81/82, publie un plan cadastral de la section Q, domaine fluvial, centre-ville, arrondissement n°3 Poto-Poto, d'une superficie d'environ 98 091,16 m². Le décret fournit les sommets A à M en coordonnées UTM (voir la source officielle : https://www.sgg.cg/JO/2024/congo-jo-2024-10.pdf#page=4).
+
+Cette parcelle est une référence cadastrale officielle du secteur riverain du fleuve Congo, mais le texte ne l'identifie pas comme le dépôt Hydro Congo et ne permet pas de l'utiliser comme limite Est de ce dépôt. Les coordonnées ne doivent pas être converties en WGS84 ni intégrées à la frontière de l'arrondissement avant confirmation du fuseau UTM et de l'emprise exacte sur le plan cadastral. Elle constitue une pièce de contexte pour le côté sud/rive fluviale, pas un substitut à la limite foncière exigée par la loi de 2011.
+
+Le Journal officiel n°51 du 19 décembre 2024 contient également un plan cadastral section R, bloc 20, parcelle 09, « Centre-Ville (entrée du Port) », arrondissement n°3 Poto-Poto, avec une superficie de 14 308,38 m². Cette référence confirme l'existence de documents cadastraux géoréférencés supplémentaires dans le secteur du port, mais aucune relation au dépôt Hydro Congo n'est établie par le seul extrait : https://www.sgg.cg/JO/2024/congo-jo-2024-51.pdf#page=27.
+
+**Décision de données :** conserver ces références comme objets cadastraux séparés. Ne pas les fusionner avec la limite administrative de Poto-Poto, ni avec le dépôt Hydro Congo, sans correspondance parcellaire explicite.
