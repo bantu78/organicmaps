@@ -63,3 +63,11 @@ The railway crossing at node 4551536266 is topologically shared by CFCO way 2778
 Local business/address references do independently place Rue Lénine near Pont Madoukou M'foa (including 40 Rue Lénine, Poto-Poto), but they do not identify the precise road centerline or bridge crossing. The evidence is catalogued in `data/evidence/poto_poto_rue_lenine_madoukou_evidence.csv`.
 
 **Decision:** retain the 723 m railway geometry as a candidate from the Pont du Centenaire bridge complex to a mapped road crossing, but do not label that endpoint as the legally confirmed Rue Lénine crossing until the road identity is resolved.
+
+### Independent Rue Lénine–Madoukou anchors added
+
+Two additional records help locate the legally described road-watercourse connection:
+- A municipal planning document reproduced in the IRD archive (1985) describes Rue Lénine from Pont Madoukoutsekélé to CEP GAMFO-OLILOU.
+- A 2023 legal notice gives 43 Rue Lénine at the crossing with Madoukou de la Mfoa, in arrondissement 4 Moungali.
+
+These support the existence and corridor of the Rue Lénine–Madoukou connection, but neither provides surveyed centerline coordinates. The 2023 address is explicitly in Moungali, so it is a useful cross-arrondissement anchor, not a reason to extend the Poto-Poto polygon beyond the law. The source records and limitations are tracked in `data/evidence/poto_poto_rue_lenine_madoukou_evidence.csv`.
