@@ -108,9 +108,9 @@ def export_geojson_to_kml(input_path: Path, output_path: Path) -> int:
         placemark = ET.SubElement(document, qname("Placemark"))
         _add_text(placemark, "name", str(props["name"]))
         description = (
-            f"StreetFinder ID: {props['street_id']}\\n"
-            f"Arrondissement: Poto-Poto\\n"
-            f"Localité: {props.get('locality', 'Non précisée')}\\n"
+            f"StreetFinder ID: {props['street_id']}\n"
+            f"Arrondissement: Poto-Poto\n"
+            f"Localité: {props.get('locality', 'Non précisée')}\n"
             f"Source: {props['source_attribution']}"
         )
         _add_text(placemark, "description", description)
