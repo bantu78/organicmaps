@@ -56,6 +56,24 @@ class PotoPotoBoundaryCandidateDataTests(unittest.TestCase):
         self.assertEqual(line["geometry"]["coordinates"][0], [15.2899355, -4.2594856])
         self.assertEqual(line["geometry"]["coordinates"][-1], [15.2892405, -4.262933])
 
+    def test_gare_pv_connector_is_partial_and_gap_is_preserved(self):
+        data = load_geojson("poto_poto_gare_pv_connector_partial_candidate.geojson")
+        meta = data["metadata"]
+        self.assertEqual(meta["legal_component_id"], 8)
+        self.assertEqual(meta["approach_way_id"], 23500533)
+        self.assertEqual(meta["approach_start_node_id"], 435983986)
+        self.assertEqual(meta["approach_end_node_id"], 3309605670)
+        self.assertEqual(meta["approximate_approach_length_m"], 325)
+        self.assertEqual(meta["nearest_roundabout_way_id"], 422488340)
+        self.assertAlmostEqual(meta["approximate_gap_to_roundabout_m"], 193.3, places=1)
+        self.assertEqual(meta["boundary_status"], "partial_approach_only_missing_connection_not_legally_validated")
+        approach = next(f for f in data["features"] if f["properties"]["feature_role"] == "unnamed_road_approach_candidate")
+        self.assertEqual(len(approach["geometry"]["coordinates"]), 6)
+        self.assertEqual(approach["geometry"]["coordinates"][0], [15.2892405, -4.262933])
+        self.assertEqual(approach["geometry"]["coordinates"][-1], [15.2914283, -4.260992])
+        branch = next(f for f in data["features"] if f["properties"]["feature_role"] == "non_continuing_residential_branch")
+        self.assertEqual(branch["properties"]["osm_way_id"], 324237858)
+
     def test_rue_lenine_chain_reaches_madoukou_bridge(self):
         data = load_geojson("poto_poto_rue_lenine_madoukou_boundary_candidate.geojson")
         meta = data["metadata"]
