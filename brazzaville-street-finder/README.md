@@ -355,3 +355,26 @@ Les zones non étiquetées ou non parcourues sur Google Maps restent inconnues. 
 Les contrôles de cohérence du registre ont été exécutés : identifiants de rues et de preuves uniques, aucune référence locale orpheline, et nombre de colonnes cohérent dans les quatre tables principales. Les contrôles CI des lots déjà terminés sont à suivre dans GitHub Actions ; les données ne doivent être considérées comme validées qu'après réussite du workflow correspondant.
 
 - **VectorMapShop** : 124 libellés dans une fenêtre de 4 × 4 km centrée près de Rue Bangala ; 120 noms à préfixe routier, tous déjà présents dans le registre, et 4 ronds-points exclus. La page attribue explicitement les données à Overture Maps et OpenStreetMap : ce contrôle ne constitue donc pas une corroboration indépendante. Revue : `data/evidence/vectormapshop_street_index_review.csv`.
+
+## Couche StreetFinder validée — Poto-Poto
+
+Le fichier `data/map/poto_poto_streetfinder_validated.geojson` est la couche indépendante destinée au rendu StreetFinder. Il ne modifie aucune donnée OpenStreetMap. Le fichier est initialement vide tant qu'aucun tronçon n'a passé la revue humaine.
+
+Pour ajouter un tronçon à cette couche, renseigner `data/registry/street_segments.csv` avec :
+- `geometry_status=validated` et `review_status=accepted` ;
+- `geometry_source` et `geometry_evidence_id` (référence existante dans le registre de preuves ou le catalogue des sources) ;
+- `geometry_reviewed_by` et `geometry_reviewed_on` ;
+- un `osm_way_id` correspondant à une géométrie source LineString ou MultiLineString.
+
+La rue doit également avoir `identity_status=confirmed` et une relation territoriale Poto-Poto explicitement corroborée (`traverses` ou `borders`). Une simple adresse-ancre ne suffit pas à attribuer tout un tracé à Poto-Poto.
+
+Générer la couche à partir d'un export GeoJSON routier OSM conservant les identifiants de ways :
+
+```bash
+python -m src.build_streetfinder_layer \
+  --source-geojson data/collection_runs/<run>/roads/brazzaville_roads.geojson \
+  --output data/map/poto_poto_streetfinder_validated.geojson
+```
+
+Le générateur n'importe jamais les géométries de revue et ne promeut aucun candidat automatiquement. Les segments incomplets sont exclus et comptabilisés. Un résultat vide est valide et signifie qu'aucun tracé ne satisfait encore toutes les conditions de publication.
+
