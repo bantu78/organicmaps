@@ -1,0 +1,171 @@
+{
+  "type": "FeatureCollection",
+  "name": "Poto-Poto hydrographic control candidates from OpenStreetMap",
+  "metadata": {
+    "retrieved_at_utc": "2026-12-06",
+    "source": "OpenStreetMap API 0.6",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "source_urls": [
+      "https://api.openstreetmap.org/api/0.6/node/3297570839",
+      "https://api.openstreetmap.org/api/0.6/way/588638346/full",
+      "https://api.openstreetmap.org/api/0.6/way/363574855/full",
+      "https://api.openstreetmap.org/api/0.6/node/252754026",
+      "https://api.openstreetmap.org/api/0.6/way/281247314/full"
+    ],
+    "interpretation": "OSM contributor-mapped hydrography; candidate controls for following the legal description, not surveyed or legally authoritative boundary geometry.",
+    "warning": "Node 3297570839 is the mapped junction at which the named Ravin du Tchad way ends and a separate culvert-tagged stream way begins. WaterwayMap describes this node as the Ravin du Tchad inflow to an unnamed river. The legal boundary clause must still be traced from the Congo River along the named ravine to Avenue d'Ornano; these features do not establish that complete boundary path."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/3297570839",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3297570839,
+        "role": "Ravin du Tchad junction candidate",
+        "version": 2,
+        "timestamp": "2019-10-04T15:12:20Z",
+        "source_url": "https://api.openstreetmap.org/api/0.6/node/3297570839"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2771548,
+          -4.2779116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/588638346",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 588638346,
+        "name": "Ravin du Tchad",
+        "waterway": "stream",
+        "version": 1,
+        "timestamp": "2018-05-16T10:56:14Z",
+        "role": "named tributary approaching junction node 3297570839",
+        "source_url": "https://api.openstreetmap.org/api/0.6/way/588638346/full"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2767605,
+            -4.2772563
+          ],
+          [
+            15.2768638,
+            -4.2774262
+          ],
+          [
+            15.2769469,
+            -4.277612
+          ],
+          [
+            15.2770301,
+            -4.2777083
+          ],
+          [
+            15.2771548,
+            -4.2779116
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363574855",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 363574855,
+        "waterway": "stream",
+        "tunnel": "culvert",
+        "layer": "-1",
+        "version": 3,
+        "timestamp": "2016-12-15T19:10:20Z",
+        "role": "culvert-tagged continuation from junction node; downstream/upstream relation requires field/map validation",
+        "source_url": "https://api.openstreetmap.org/api/0.6/way/363574855/full"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2771548,
+            -4.2779116
+          ],
+          [
+            15.277658,
+            -4.2781442
+          ],
+          [
+            15.2785932,
+            -4.2779943
+          ],
+          [
+            15.278643,
+            -4.2779863
+          ],
+          [
+            15.2787041,
+            -4.2779765
+          ],
+          [
+            15.2788862,
+            -4.2778787
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/252754026",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 252754026,
+        "role": "Mfoa inflow candidate identified by WaterwayMap",
+        "version": 2,
+        "timestamp": "2014-05-12T06:30:40Z",
+        "source_url": "https://api.openstreetmap.org/api/0.6/node/252754026"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2797835,
+          -4.2675535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/281247314",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 281247314,
+        "waterway": "stream",
+        "tunnel": "yes",
+        "layer": "-1",
+        "boat": "no",
+        "version": 1,
+        "timestamp": "2014-05-12T06:30:30Z",
+        "role": "short mapped Mfoa stream segment connected to node 252754026",
+        "source_url": "https://api.openstreetmap.org/api/0.6/way/281247314/full"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2797835,
+            -4.2675535
+          ],
+          [
+            15.2799047,
+            -4.2680811
+          ]
+        ]
+      }
+    }
+  ]
+}
