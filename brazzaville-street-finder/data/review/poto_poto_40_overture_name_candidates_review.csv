@@ -1,0 +1,41 @@
+entry_id,canonical_name,overture_exact_name_match,overture_candidate_count,source_osm_record_ids,review_status,decision
+PPT-065,Rue Yaoundé,none,0,,no_exact_name_match,No automatic match
+PPT-066,Rue Bandas,none,0,,no_exact_name_match,No automatic match
+PPT-067,Rue Kassai,none,0,,no_exact_name_match,No automatic match
+PPT-068,Rue Dahomey,none,0,,no_exact_name_match,No automatic match
+PPT-069,Rue Haoussa,none,0,,no_exact_name_match,No automatic match
+PPT-070,Rue Banziris,none,0,,no_exact_name_match,No automatic match
+PPT-071,Rue Bangangoulou,Rue Bangangoulou,9,w50656603@4,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-072,Rue Bakoukouya,Rue Bakoukouya,3,w326454832@3,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-073,Rue Docteur Cureau,none,0,,no_exact_name_match,No automatic match
+PPT-074,Rue Maya-Maya,none,0,,alias_candidate_review_required,Review possible Rue de Maya-Maya separately
+PPT-075,Rue de Kinkala,none,0,,alias_candidate_review_required,Review possible Rue Kinkala separately
+PPT-076,Rue de la Mosquée,none,0,,no_exact_name_match,No automatic match
+PPT-077,Rue Loangos,none,0,,alias_candidate_review_required,Review possible Rue Loango separately
+PPT-078,Rue Minduoli,none,0,,no_exact_name_match,No automatic match
+PPT-079,Rue Paul Kamba,none,0,,no_exact_name_match,No automatic match
+PPT-080,Rue du 5-Février,Rue du 5 Février,6,w129476762@11;w327467029@5,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-081,Rue des Martyrs,Rue des Martyrs,4,w129269736@4,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-082,Avenue Marien Ngouabi,Avenue Marien Ngouabi,54,w260748793@21;w589251644@5;w589251649@7;w618281866@3,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-083,Rue Charles Foucault,none,0,,no_exact_name_match,No automatic match
+PPT-084,Rue Campel,none,0,,no_exact_name_match,No automatic match
+PPT-085,Rue Franceville,none,0,,alias_candidate_review_required,Review possible Rue de Franceville separately
+PPT-086,Rue Nkouka Batéké,Rue Nkouka Batéké,15,w48565953@15;w652563724@2;w652563725@2,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-087,Rue Tsaba,Rue Tsaba,16,w129079662@6;w129079675@5;w129079693@4,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-088,Rue Bankoua,Rue Bankoua,5,w129079738@3,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-089,Rue Gamboma,Rue Gamboma,25,w129077712@7;w129265816@6;w260614073@6;w263118396@3;w322542377@5;w339555539@2;w50656551@5,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-090,Rue Boundji,none,0,,no_exact_name_match,No automatic match
+PPT-091,Rue Lastour,none,0,,no_exact_name_match,No automatic match
+PPT-092,Rue Moukoukoulou,Rue Moukoukoulou,6,w125509458@7;w322900620@3,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-093,Rue Paul Karoba,none,0,,no_exact_name_match,No automatic match
+PPT-094,Rue Lénine,Rue Lenine,13,w336089341@8;w423908768@3,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-095,Rue de la Pointe Hollandaise,none,0,,alias_candidate_review_required,Review possible Avenue de la Pointe Hollandaise separately
+PPT-096,Avenue d'Ornano,none,0,,no_exact_name_match,No automatic match
+PPT-097,Rue Lékana,Rue Lekana,14,w129077754@9;w129079723@5;w129265840@4;w129265854@5,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-098,Rue Moundzombo,Rue Moundzombo,27,w129077699@6;w129265820@8;w263093531@6;w263093532@5;w50656571@6;w616995897@2,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-099,Rue du Dispensaire,none,0,,alias_candidate_review_required,Review possible Rue Dispensaire separately
+PPT-100,Rue Ossélé,Rue Osselé,8,w129265810@7;w260614074@3,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-101,Rue M’Vouti,Rue Mvouti,12,w326454834@4;w50656582@6,exact_name_candidate_spatial_review_required,Do not promote to Poto-Poto
+PPT-102,Rue Djoué,none,0,,no_exact_name_match,No automatic match
+PPT-103,Rue du CFCO,none,0,,no_exact_name_match,No automatic match
+PPT-104,Rue Bomitaba,none,0,,no_exact_name_match,No automatic match
