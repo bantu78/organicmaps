@@ -1,0 +1,6 @@
+{
+  "type": "FeatureCollection",
+  "name": "StreetFinder — Poto-Poto validated street centerlines",
+  "description": "Only validated LineString or MultiLineString features may be added. Coordinates use WGS84 longitude,latitude order. No coordinates are fabricated.",
+  "features": []
+}
