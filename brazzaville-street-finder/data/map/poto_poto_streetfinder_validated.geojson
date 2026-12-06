@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "name": "StreetFinder — Poto-Poto — voies validées",
+  "metadata": {
+    "schema_version": "1.0",
+    "layer_status": "publishable_validated_segments",
+    "locality": "Poto-Poto",
+    "geometry_types": [
+      "LineString",
+      "MultiLineString"
+    ],
+    "source_registry": "data/registry/",
+    "warning": "Couche indépendante StreetFinder. Aucune géométrie n'est encore validée; les candidats de revue sont exclus.",
+    "feature_count": 0
+  },
+  "features": []
+}
