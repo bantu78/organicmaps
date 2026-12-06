@@ -1,0 +1,105 @@
+entry_id,canonical_name,street_id,registry_match_status,matched_osm_way_count,osm_way_ids,map_status,geometry_status
+PPT-001,Avenue Albert 1er,ST-BZV-0250,exact_unique_name_match,4,326455579;37704069;458768721;618914595,review_required,candidate_clipped_to_unverified_relation
+PPT-002,Avenue Albert Bassandza,ST-BZV-0251,exact_unique_name_match,1,23382945,review_required,candidate_clipped_to_unverified_relation
+PPT-003,Avenue Alfassa,ST-BZV-0252,exact_unique_name_match,2,37363116;422456225,review_required,candidate_clipped_to_unverified_relation
+PPT-004,Avenue Alphonse Fondère,ST-BZV-0254,exact_unique_name_match,4,23342356;23342431;361273739;618564823,review_required,candidate_clipped_to_unverified_relation
+PPT-005,Avenue Amilcar Cabral,ST-BZV-0162,exact_unique_name_match,6,37363370;37366031;422471826;4692540;628167839;628167840,review_required,candidate_clipped_to_unverified_relation
+PPT-006,Avenue Auxence Ickonga,ST-BZV-0164,exact_unique_name_match,3,37357740;422489589;422489599,review_required,candidate_clipped_to_unverified_relation
+PPT-007,Avenue Blanche Mountou Gomès,ST-BZV-0258,exact_unique_name_match,1,37363309,review_required,candidate_clipped_to_unverified_relation
+PPT-008,Avenue de France,ST-BZV-0260,exact_unique_name_match,1,37368717,review_required,candidate_clipped_to_unverified_relation
+PPT-009,Avenue de l'Amitié,ST-BZV-0225,exact_unique_name_match,2,422488323;4692535,review_required,candidate_clipped_to_unverified_relation
+PPT-010,Avenue de l'Indépendance,ST-BZV-0167,exact_unique_name_match,10,281247317;281247320;422488324;422488325;422488326;422488333;422488346;4692460;617415151;617415152,review_required,candidate_clipped_to_unverified_relation
+PPT-011,Avenue de la 2ème Division Blindée,ST-BZV-0224,exact_unique_name_match,1,37365209,review_required,candidate_clipped_to_unverified_relation
+PPT-012,Avenue de la Libération de Paris,ST-BZV-0268,exact_unique_name_match,2,1536486794;4692437,review_required,candidate_clipped_to_unverified_relation
+PPT-013,Avenue de la Morgue,ST-BZV-0269,exact_unique_name_match,3,23383035;618497916;618497917,review_required,candidate_clipped_to_unverified_relation
+PPT-014,Avenue de la Paix,ST-BZV-0270,exact_unique_name_match,1,37362778,review_required,candidate_clipped_to_unverified_relation
+PPT-015,Avenue des Anciens Enfants de Troupe (AET),ST-BZV-0276,exact_unique_name_match,8,1381842047;1381842048;322669989;37362282;619192544;619192545;620930858;620930859,review_required,candidate_clipped_to_unverified_relation
+PPT-016,Avenue des Bornous,ST-BZV-0277,exact_unique_name_match,2,1103102213;37362791,review_required,candidate_clipped_to_unverified_relation
+PPT-017,Avenue du Camp,ST-BZV-0281,exact_unique_name_match,4,23342376;37363828;422471835;422471841,review_required,candidate_clipped_to_unverified_relation
+PPT-018,Avenue du Cardinal Émile Biayenda (ex-Foch),,possible_alias_candidate_review_required,3,1381845094;37361717;72309340,review_required,candidate_clipped_to_unverified_relation
+PPT-019,Avenue du Chaillu,ST-BZV-0282,exact_unique_name_match,1,37359859,review_required,candidate_clipped_to_unverified_relation
+PPT-020,Avenue du Port,ST-BZV-0287,exact_unique_name_match,1,153731492,review_required,candidate_clipped_to_unverified_relation
+PPT-021,Avenue du Sergent Malamine,ST-BZV-0288,exact_unique_name_match,3,23342339;322956955;339555540,review_required,candidate_clipped_to_unverified_relation
+PPT-022,Avenue Félix Éboué,ST-BZV-0160,exact_unique_name_match,1,37366390,review_required,candidate_clipped_to_unverified_relation
+PPT-023,Avenue Loutassi,ST-BZV-0222,exact_unique_name_match,2,627744169;627744170,review_required,candidate_clipped_to_unverified_relation
+PPT-024,Avenue Monseigneur Augouard,ST-BZV-0226,exact_unique_name_match,1,4692452,review_required,candidate_clipped_to_unverified_relation
+PPT-025,Avenue Nelson Mandela,ST-BZV-0166,exact_unique_name_match,1,322380591,review_required,candidate_clipped_to_unverified_relation
+PPT-026,Avenue Orsi,ST-BZV-0311,exact_unique_name_match,2,153731493;4692537,review_required,candidate_clipped_to_unverified_relation
+PPT-027,Avenue Paul Doumer,ST-BZV-0169,exact_unique_name_match,3,23383168;422471828;422471829,review_required,candidate_clipped_to_unverified_relation
+PPT-028,Boulevard Alfred Raoul,ST-BZV-0182,exact_unique_name_match,3,1381842046;1381842049;277890150,review_required,candidate_clipped_to_unverified_relation
+PPT-029,Boulevard Denis Sassou-Nguesso,ST-BZV-0230,exact_unique_name_match,5,153731496;37362548;37362671;422471827;4692249,review_required,candidate_clipped_to_unverified_relation
+PPT-030,Boulevard du Maréchal Lyautey,ST-BZV-0223,exact_unique_name_match,5,422489593;422489595;459259776;459259777;4692262,review_required,candidate_clipped_to_unverified_relation
+PPT-031,Route de la Corniche,ST-BZV-0231,exact_unique_name_match,12,322374105;400728798;422456208;422456212;422456216;422456219;422456220;422456221;422458099;422458100;448547804;618529860,review_required,candidate_clipped_to_unverified_relation
+PPT-032,Route du Cimetière,ST-BZV-0327,exact_unique_name_match,1,37364103,review_required,candidate_clipped_to_unverified_relation
+PPT-033,Rue Bacongo,ST-BZV-0341,exact_unique_name_match,3,23500618;50491999;50492030,review_required,candidate_clipped_to_unverified_relation
+PPT-034,Rue Bakotas,ST-BZV-0342,exact_unique_name_match,2,129265877;50491963,review_required,candidate_clipped_to_unverified_relation
+PPT-035,Rue Bangala,ST-BZV-0189,exact_unique_name_match,2,37358135;617407614,review_required,candidate_clipped_to_unverified_relation
+PPT-036,Rue Batéké,ST-BZV-0213,exact_unique_name_match,3,37364662;50492022;618304890,review_required,candidate_clipped_to_unverified_relation
+PPT-037,Rue Bayas,ST-BZV-0129,exact_unique_name_match,2,50492033;618304891,review_required,candidate_clipped_to_unverified_relation
+PPT-038,Rue Béhangle,ST-BZV-0227,exact_unique_name_match,3,1421572833;1421572834;4692536,review_required,candidate_clipped_to_unverified_relation
+PPT-039,Rue Colbert,ST-BZV-0139,exact_unique_name_match,1,23342383,review_required,candidate_clipped_to_unverified_relation
+PPT-040,Rue d'Impfondo,ST-BZV-0369,exact_unique_name_match,1,23500640,review_required,candidate_clipped_to_unverified_relation
+PPT-041,Rue de la Mfoa,ST-BZV-0233,exact_unique_name_match,3,322380590;422488327;422488328,review_required,candidate_clipped_to_unverified_relation
+PPT-042,Rue de la Musique Tambourinée,ST-BZV-0373,exact_unique_name_match,2,322374104;37362863,review_required,candidate_clipped_to_unverified_relation
+PPT-043,Rue de Maya-Maya,ST-BZV-0244,exact_unique_name_match,3,422489601;459245687;737187627,review_required,candidate_clipped_to_unverified_relation
+PPT-044,Rue de Reims,ST-BZV-0012,exact_unique_name_match,1,23342445,review_required,candidate_clipped_to_unverified_relation
+PPT-045,Rue des Balaris,ST-BZV-0186,exact_unique_name_match,1,331592700,review_required,candidate_clipped_to_unverified_relation
+PPT-046,Rue des Sénégalais,ST-BZV-0243,exact_unique_name_match,1,37361927,review_required,candidate_clipped_to_unverified_relation
+PPT-047,Rue du 18 Mars 1977,ST-BZV-0385,exact_unique_name_match,1,48986325,review_required,candidate_clipped_to_unverified_relation
+PPT-048,Rue du Colonel Brisset,ST-BZV-0229,exact_unique_name_match,6,23342586;37365839;422456223;422456224;923422346;923422347,review_required,candidate_clipped_to_unverified_relation
+PPT-049,Rue Enyelle,,ambiguous_duplicate_master_name,1,325876794,review_required,candidate_clipped_to_unverified_relation
+PPT-050,Rue Gouverneur Général Bayardelle,ST-BZV-0401,exact_unique_name_match,3,23342581;618497918;618497919,review_required,candidate_clipped_to_unverified_relation
+PPT-051,Rue Kouyous,ST-BZV-0419,exact_unique_name_match,2,23500628;50492025,review_required,candidate_clipped_to_unverified_relation
+PPT-052,Rue Likouala,ST-BZV-0024,exact_unique_name_match,1,338536358,review_required,candidate_clipped_to_unverified_relation
+PPT-053,Rue Louingui,ST-BZV-0146,exact_unique_name_match,3,324236619;382049060;50491972,review_required,candidate_clipped_to_unverified_relation
+PPT-054,Rue Louis Trichot,ST-BZV-0435,exact_unique_name_match,1,37365590,review_required,candidate_clipped_to_unverified_relation
+PPT-055,Rue Makoko,ST-BZV-0152,exact_unique_name_match,3,129265879;50492001;50492004,review_required,candidate_clipped_to_unverified_relation
+PPT-056,Rue Makoua,ST-BZV-0450,exact_unique_name_match,3,23500620;50492019;50492036,review_required,candidate_clipped_to_unverified_relation
+PPT-057,Rue Massoukou Brazzaville,ST-BZV-0467,exact_unique_name_match,1,37368440,review_required,candidate_clipped_to_unverified_relation
+PPT-058,Rue Mbakas,ST-BZV-0483,exact_unique_name_match,1,37364789,review_required,candidate_clipped_to_unverified_relation
+PPT-059,Rue Mbetis,ST-BZV-0020,exact_unique_name_match,3,324236618;50492015;50492035,review_required,candidate_clipped_to_unverified_relation
+PPT-060,Rue Mbochi,ST-BZV-0070,exact_unique_name_match,9,23342572;23342580;336089321;336089322;336089324;37364862;422489586;628167835;628167836,review_required,candidate_clipped_to_unverified_relation
+PPT-061,Rue Mbokos,ST-BZV-0187,exact_unique_name_match,3,129265806;261370359;50491978,review_required,candidate_clipped_to_unverified_relation
+PPT-062,Rue Père Bressieux,ST-BZV-0540,exact_unique_name_match,1,50473825,review_required,candidate_clipped_to_unverified_relation
+PPT-063,Rue Yakomas,ST-BZV-0564,exact_unique_name_match,4,1201017126;1394176097;1394176098;50492013,review_required,candidate_clipped_to_unverified_relation
+PPT-064,Rue Zandé,ST-BZV-0567,exact_unique_name_match,1,129265808,review_required,candidate_clipped_to_unverified_relation
+PPT-065,Rue Yaoundé,ST-BZV-0621,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-066,Rue Bandas,ST-BZV-0056,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-067,Rue Kassai,ST-BZV-0108,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-068,Rue Dahomey,ST-BZV-0048,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-069,Rue Haoussa,ST-BZV-0017,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-070,Rue Banziris,ST-BZV-0134,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-071,Rue Bangangoulou,ST-BZV-0221,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-072,Rue Bakoukouya,ST-BZV-0036,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-073,Rue Docteur Cureau,ST-BZV-0083,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-074,Rue Maya-Maya,ST-BZV-0069,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-075,Rue de Kinkala,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-076,Rue de la Mosquée,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-077,Rue Loangos,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-078,Rue Minduoli,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-079,Rue Paul Kamba,ST-BZV-0009,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-080,Rue du 5-Février,ST-BZV-0190,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-081,Rue des Martyrs,ST-BZV-0047,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-082,Avenue Marien Ngouabi,ST-BZV-0303,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-083,Rue Charles Foucault,ST-BZV-0228,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-084,Rue Campel,ST-BZV-0066,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-085,Rue Franceville,ST-BZV-0011,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-086,Rue Nkouka Batéké,ST-BZV-0109,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-087,Rue Tsaba,ST-BZV-0027,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-088,Rue Bankoua,ST-BZV-0348,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-089,Rue Gamboma,ST-BZV-0014,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-090,Rue Boundji,ST-BZV-0101,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-091,Rue Lastour,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-092,Rue Moukoukoulou,,ambiguous_duplicate_master_name,0,,no_osm_geometry_candidate,missing
+PPT-093,Rue Paul Karoba,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-094,Rue Lénine,ST-BZV-0002,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-095,Rue de la Pointe Hollandaise,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-096,Avenue d'Ornano,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-097,Rue Lékana,,ambiguous_duplicate_master_name,0,,no_osm_geometry_candidate,missing
+PPT-098,Rue Moundzombo,ST-BZV-0019,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-099,Rue du Dispensaire,ST-BZV-0065,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-100,Rue Ossélé,,ambiguous_duplicate_master_name,0,,no_osm_geometry_candidate,missing
+PPT-101,Rue M’Vouti,ST-BZV-0511,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-102,Rue Djoué,ST-BZV-0579,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
+PPT-103,Rue du CFCO,,no_exact_name_match,0,,no_osm_geometry_candidate,missing
+PPT-104,Rue Bomitaba,ST-BZV-0001,exact_unique_name_match,0,,no_osm_geometry_candidate,missing
