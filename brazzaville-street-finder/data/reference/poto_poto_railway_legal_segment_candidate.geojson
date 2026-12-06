@@ -46,7 +46,10 @@
     ],
     "approximate_length_m": 695,
     "boundary_status": "candidate_geometry_not_legally_validated",
-    "warning": "OSM topological candidate: the railway way and Rue d'Impfondo (old_name Rue Lénine) share level-crossing node 4551536266. The railway intersects two mapped Pont du Centenaire bridge ways at nearby points. The legal wording is authoritative; the exact bridge-side endpoint and current Rue Lénine identity still require map/source review. This is not the complete Poto-Poto boundary."
+    "warning": "OSM topological candidate: the railway way and Rue d'Impfondo (old_name Rue Lénine) share level-crossing node 4551536266. The railway intersects two mapped Pont du Centenaire bridge ways at nearby points. The legal wording is authoritative; the exact bridge-side endpoint and current Rue Lénine identity still require map/source review. This is not the complete Poto-Poto boundary.",
+    "approximate_length_m_to_first_bridge_span": 695,
+    "approximate_length_m_to_second_bridge_span": 723,
+    "boundary_endpoint_note": "Candidate line extends to the farther mapped bridge-span intersection (way 422527000) so both Pont du Centenaire span intersections are included in the bridge-complex envelope. The legal boundary's exact bridge-side endpoint still requires adjudication."
   },
   "features": [
     {
@@ -61,7 +64,7 @@
         "linked_road_way_id": 23500640,
         "linked_road_name": "Rue d'Impfondo",
         "linked_road_old_name": "Rue Lénine",
-        "approximate_length_m": 695,
+        "approximate_length_m": 723,
         "geometry_status": "candidate_from_osm_topological_crossing",
         "map_status": "review_required",
         "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
@@ -103,8 +106,8 @@
             -4.2613531
           ],
           [
-            15.264707252605318,
-            -4.261422510181722
+            15.264467704030066,
+            -4.2614955810724435
           ]
         ]
       }
