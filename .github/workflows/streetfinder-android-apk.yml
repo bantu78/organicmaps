@@ -28,6 +28,17 @@ jobs:
         with:
           fetch-depth: 200
 
+      # Organic Maps derives Android versionCode from the date and commit count.
+      # Use a CI-only synthetic commit date so this debug build always gets a valid,
+      # deterministic positive versionCode without changing repository history.
+      - name: Set CI-only Android build version
+        run: |
+          GIT_AUTHOR_DATE="2099-01-01T00:00:00Z" \
+          GIT_COMMITTER_DATE="2099-01-01T00:00:00Z" \
+          git -c user.name="StreetFinder CI" \
+              -c user.email="actions@users.noreply.github.com" \
+              commit --allow-empty -m "CI: set deterministic Android debug version"
+
       - name: Set up Gradle
         uses: ./.github/actions/setup-gradle
         with:
