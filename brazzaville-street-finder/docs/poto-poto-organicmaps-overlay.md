@@ -149,3 +149,14 @@ Ces références sont des objets cadastraux séparés. Le seul extrait publié n
 Ces références servent à collecter des objets physiques distincts : hydrographie, ravins, rails, ouvrages de franchissement et réseau routier. Les jonctions légales (pont, ponceau, confluences, croisements) doivent être modélisées comme des nœuds de raccordement. Elles ne doivent pas être approximées par un simple contour polygonal.
 
 **Statut :** ces données servent à la découverte dans une emprise issue du polygone OSM provisoire non vérifié. Elles ne constituent pas encore la frontière légale de Poto-Poto.
+
+
+## Nouvelle pièce de découverte : confluence du ravin du Tchad
+
+Le répertoire hydrographique WaterwayMap, fondé sur OpenStreetMap, décrit un cours d'eau non nommé à Brazzaville recevant deux affluents : la Mfoa et le Ravin du Tchad. Il identifie leur confluence au nœud OSM **3297570839**. Source : https://waterwaymap.org/river/unnamed%20000252753786/.
+
+Cette référence localise un nœud hydrographique candidat à examiner dans le contexte de la limite légale. Elle ne suffit pas à établir que ce nœud est exactement la confluence visée par la loi de 2011. Le nœud, les ways amont/aval et leurs géométries doivent être récupérés dans OSM, puis comparés au texte légal et aux cartes historiques.
+
+La carte hydrographique publiée par D. Loembe (communication présentée en avril 1986, document accessible dans Geo-Eco-Trop) représente le Ravin du Tchad et le réseau d'écoulement de Brazzaville. Source : https://www.geoecotrop.be/uploads/publications/pub_101_03.pdf#page=5.
+
+**Décision :** enregistrer le nœud 3297570839 comme point de contrôle hydrographique à vérifier, jamais comme sommet définitif de la frontière administrative.
