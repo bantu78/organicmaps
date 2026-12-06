@@ -46,11 +46,11 @@
     ],
     "approximate_length_m": 695,
     "boundary_status": "candidate_geometry_not_legally_validated",
-    "warning": "The 1969/1970 official Journal officiel boundary describes Rue Impfondo from the Pont Madoukoutsékélé to its CFCO crossing and as Moungali's southern boundary. The 2011 law describes the same bridge–Rue Lénine–CFCO sequence in reverse. OSM way 23500640 is named Rue d'Impfondo, tagged old_name=Rue Lénine, and shares crossing node 4551536266 with CFCO mainline way 277878972. This is a strong historical route-identity match. However, the mapped road geometry does not yet establish the complete continuation from the railway crossing to the Madoukou bridge. The candidate railway segment is not the full legal boundary.",
+    "warning": "The railway segment follows CFCO mainline way 277878972 from the Pont du Centenaire bridge complex to shared level-crossing node 4551536266 on Rue d'Impfondo way 23500640 (old_name=Rue Lénine). The 1970 official boundary describes Rue Impfondo from the Madoukoutsékélé bridge to the CFCO crossing; the 2011 law describes Rue Lénine from Pont du Centenaire along CFCO to the same road crossing. This is a strong historical route and topology match. The line remains a candidate until the exact bridge-side legal boundary line placement is reviewed.",
     "approximate_length_m_to_first_bridge_span": 695,
     "approximate_length_m_to_second_bridge_span": 723,
     "boundary_endpoint_note": "Candidate line extends to the farther mapped bridge-span intersection (way 422527000) so both Pont du Centenaire span intersections are included in the bridge-complex envelope. The legal boundary's exact bridge-side endpoint still requires adjudication.",
-    "rue_lenine_candidate_identity_status": "official_historical_route_match_geometry_incomplete"
+    "rue_lenine_candidate_identity_status": "official_historical_route_match"
   },
   "features": [
     {
@@ -69,8 +69,8 @@
         "geometry_status": "candidate_from_osm_topological_crossing",
         "map_status": "review_required",
         "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
-        "warning": "The crossing node is shared by CFCO mainline and OSM way 23500640 (Rue d'Impfondo, old_name Rue Lénine). The official 1970 and 2011 boundary descriptions support the historical route identity, but the road's full continuation to the Madoukou bridge is not yet mapped.",
-        "linked_road_identity_status": "official_historical_route_match_geometry_incomplete"
+        "warning": "Candidate railway line from the Pont du Centenaire bridge complex to shared crossing node 4551536266 on Rue d'Impfondo (old_name Rue Lénine). Official 1970 and 2011 boundary descriptions support this historical route identity; review the exact bridge-side legal line placement before validation.",
+        "linked_road_identity_status": "official_historical_route_match"
       },
       "geometry": {
         "type": "LineString",
