@@ -137,6 +137,18 @@ jobs:
             --topology-csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_geometry_topology_review.csv" \
             --summary-json "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_original_way_geometry_summary.json" \
             --kml "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-original-way-geometry-review.kml"
+      - name: Build supplemental exact-name Overture candidate geometry review
+        if: steps.collect.outcome == 'success'
+        run: |
+          python -m src.build_poto_poto_overture_supplemental_candidates \
+            --roads "data/collection_runs/ci-${GITHUB_RUN_ID}/roads/brazzaville_roads.geojson" \
+            --overture-review data/review/poto_poto_40_overture_name_candidates_review.csv \
+            --primary-review "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_original_way_geometry_review.geojson" \
+            --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_candidate_geometries.geojson" \
+            --ways-csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_candidate_ways.csv" \
+            --topology-csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_topology.csv" \
+            --summary-json "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_candidate_summary.json" \
+            --kml "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-overture-15-exact-name-review.kml"
       - name: Build candidate segment registry import queue
         if: steps.collect.outcome == 'success'
         run: |
@@ -156,12 +168,17 @@ jobs:
           cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_original_way_geometry_summary.json" data/review/poto_poto_original_way_geometry_summary.json
           cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.csv" data/review/poto_poto_104_map_review.csv
           cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" data/review/poto_poto_104_map_review.geojson
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_candidate_geometries.geojson" data/review/poto_poto_overture_15_exact_name_candidate_geometries.geojson
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_candidate_ways.csv" data/review/poto_poto_overture_15_exact_name_candidate_ways.csv
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_topology.csv" data/review/poto_poto_overture_15_exact_name_topology.csv
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_overture_15_exact_name_candidate_summary.json" data/review/poto_poto_overture_15_exact_name_candidate_summary.json
           mkdir -p data/exports
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-overture-15-exact-name-review.kml" data/exports/poto-poto-overture-15-exact-name-review.kml
           cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-original-way-geometry-review.kml" data/exports/poto-poto-original-way-geometry-review.kml
           python -m src.validate_street_registry
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/registry/street_segments.csv data/review/poto_poto_street_segments_identity_unresolved.csv data/review/poto_poto_street_segments_candidate_import_summary.json data/review/poto_poto_original_way_geometry_review.geojson data/review/poto_poto_geometry_topology_review.csv data/review/poto_poto_original_way_geometry_summary.json data/review/poto_poto_104_map_review.csv data/review/poto_poto_104_map_review.geojson data/exports/poto-poto-original-way-geometry-review.kml
+          git add data/registry/street_segments.csv data/review/poto_poto_street_segments_identity_unresolved.csv data/review/poto_poto_street_segments_candidate_import_summary.json data/review/poto_poto_original_way_geometry_review.geojson data/review/poto_poto_geometry_topology_review.csv data/review/poto_poto_original_way_geometry_summary.json data/review/poto_poto_104_map_review.csv data/review/poto_poto_104_map_review.geojson data/review/poto_poto_overture_15_exact_name_candidate_geometries.geojson data/review/poto_poto_overture_15_exact_name_candidate_ways.csv data/review/poto_poto_overture_15_exact_name_topology.csv data/review/poto_poto_overture_15_exact_name_candidate_summary.json data/exports/poto-poto-original-way-geometry-review.kml data/exports/poto-poto-overture-15-exact-name-review.kml
           if ! git diff --cached --quiet; then
             git commit -m "data(streetfinder): seed pending Poto-Poto segments [skip ci]"
             git fetch origin "${GITHUB_REF_NAME}"
