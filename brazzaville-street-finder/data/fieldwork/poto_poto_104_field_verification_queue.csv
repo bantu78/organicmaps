@@ -103,3 +103,4 @@ entry_id,street_id,official_or_inventory_name,arrondissement,existing_geometry_s
 "PPT-102","","Rue Djoué","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
 "PPT-103","","Rue du CFCO","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
 "PPT-104","","Rue Bomitaba","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
+"PPT-MONGO","ST-BZV-0881","Rue Mongo","Poto-Poto / A3","official address anchor: 1 rue Mongo opposite the Marian grotto of Sainte-Anne, avenue Orsy","not_collected","","","","","","","","Start at the Marian grotto opposite 1 rue Mongo; record actual street entrance, every bend/intersection, and terminal junction; do not use basilica centroid as road coordinate","pending_field_review"
