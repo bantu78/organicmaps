@@ -120,3 +120,12 @@ Le script `src/link_poto_poto_inventory.py` rapproche les segments candidats iss
 La sortie liée porte l'identifiant temporaire d'inventaire `PPT-xxx` et le nom canonique StreetFinder. Les géométries restent `review_required`, car le rapprochement d'un nom ne valide ni l'appartenance administrative du tronçon ni sa continuité. Le CSV de correspondance conserve les segments OSM associés à chacune des 64 identités, les variantes observées et les statuts manquants.
 
 Dans l'export KML de revue, plusieurs tronçons OSM d'une même identité sont regroupés en une seule entrée avec une géométrie multiple. L'utilisateur retrouve ainsi un seul intitulé canonique par rue, précédé de « À VÉRIFIER », plutôt qu'une entrée séparée pour chaque segment OSM.
+
+
+## Références juridiques et compatibilité KML confirmées
+
+La référence juridique primaire de la limite est le [Journal officiel de la République du Congo n°21 du 26 mai 2011, page 585, loi n°11-2011, article 2](https://www.sgg.cg/JO/2011/congo-jo-2011-21.pdf#page=5). Le texte fixe la superficie de Poto-Poto à 9,32 km² et décrit la limite dans l'ordre Nord, Est, Sud et Ouest. Le CSV `data/registry/poto_poto_legal_boundary_components.csv` conserve les 18 composants opérationnels de cette description et les candidats OSM à examiner.
+
+La compatibilité de l'export KML groupé a été contrôlée dans le code du moteur Organic Maps : `libs/kml/serdes.hpp` déclare `MultiGeometry` comme géométrie multiple de traces, et `libs/kml/serdes.cpp` reconnaît les `LineString` enfants d'un `MultiGeometry` dans un même `Placemark`. Le parseur accumule les lignes dans la géométrie de la trace. Le regroupement de plusieurs tronçons sous un seul nom canonique est donc pris en charge par le parseur KML du moteur.
+
+Cette vérification du code ne remplace pas un test d'import sur un appareil Android. Le statut de ce travail reste : KML compatible au niveau du parseur source, import sur téléphone à tester, APK non reconstruit dans cette étape. Le KML de revue reste un overlay de traces/favoris et non une intégration des voies dans le graphe routable.
