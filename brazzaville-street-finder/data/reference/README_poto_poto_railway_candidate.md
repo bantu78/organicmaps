@@ -107,3 +107,12 @@ At the Rue des Balaris end, OSM way **331592700** is named Rue des Balaris. It s
 
 The watercourse and crossing candidate are stored in `data/reference/poto_poto_madoukou_balaris_boundary_candidate.geojson`. Component 7 continues along Rue des Balaris from the bridge/crossing area toward the Gare PV roundabout. The evidence and limitations are tracked in `data/evidence/poto_poto_rue_lenine_madoukou_evidence.csv`.
 
+
+### Component 7: Rue des Balaris road segment
+
+OSM way **331592700** is named Rue des Balaris. It connects the Madoukou/Rue des Balaris bridge-side node **3431715803** to the next junction node **435983986** over approximately **395 m** (15 coordinates). This line is stored in `data/reference/poto_poto_rue_des_balaris_boundary_candidate.geojson`. The junction also connects to several residential roads and Avenue de France.
+
+### Component 8: Gare PV roundabout confirmed; connector still open
+
+OSM way **422488340** is explicitly named **Rond-point de la Gare PV**. It confirms the legal destination of component 8. Rue des Balaris ends at junction node 435983986; candidate connecting ways include residential ways 23500530 and 23500533, residential way 331592701, and Avenue de France way 37368717. None has yet been traced continuously to the Gare PV roundabout, so the unnamed connector remains unresolved and no name is assigned.
+
