@@ -23,7 +23,7 @@ def validate_registry(registry_dir: Path = REGISTRY) -> list[str]:
     errors: list[str] = []
     try:
         streets = read_csv(registry_dir / "streets.csv", {"street_id", "name", "identity_status"})
-        segments = read_csv(registry_dir / "street_segments.csv", {"segment_id", "street_id", "sequence", "osm_way_id"})
+        segments = read_csv(registry_dir / "street_segments.csv", {"segment_id", "street_id", "sequence", "osm_way_id", "geometry_status", "review_status", "geometry_source", "geometry_evidence_id", "geometry_reviewed_by", "geometry_reviewed_on", "notes"})
         localities = read_csv(registry_dir / "street_localities.csv", {"street_id", "locality_name", "relationship", "evidence_id"})
         evidence = read_csv(registry_dir / "street_evidence.csv", {"evidence_id", "evidence_type", "claim_scope"})
     except (OSError, ValueError) as exc:
@@ -59,6 +59,25 @@ def validate_registry(registry_dir: Path = REGISTRY) -> list[str]:
         # Empty OSM IDs are intentionally allowed until geometry is verified.
         if row["osm_way_id"].strip() and not row["osm_way_id"].strip().isdigit():
             errors.append(f"Tronçon {row['segment_id']}: osm_way_id doit être numérique ou vide.")
+        geometry_status = row["geometry_status"].strip()
+        review_status = row["review_status"].strip()
+        if review_status == "accepted" and geometry_status != "validated":
+            errors.append(f"Tronçon {row['segment_id']}: accepted exige geometry_status=validated.")
+        if geometry_status == "validated" or review_status == "accepted":
+            required_geometry_fields = (
+                "geometry_source", "geometry_evidence_id", "geometry_reviewed_by", "geometry_reviewed_on"
+            )
+            missing_fields = [field for field in required_geometry_fields if not row[field].strip()]
+            if missing_fields:
+                errors.append(
+                    f"Tronçon {row['segment_id']}: métadonnées de validation manquantes: "
+                    + ", ".join(missing_fields)
+                )
+            elif row["geometry_evidence_id"].strip() not in known_evidence:
+                errors.append(
+                    f"Tronçon {row['segment_id']}: geometry_evidence_id inconnu "
+                    f"'{row['geometry_evidence_id'].strip()}'."
+                )
     for row in localities:
         sid, eid = row["street_id"].strip(), row["evidence_id"].strip()
         if sid not in known_streets:
