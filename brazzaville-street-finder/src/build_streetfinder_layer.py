@@ -20,11 +20,14 @@ ALLOWED_LOCALITY_RELATIONSHIPS = {"traverses", "borders"}
 ALLOWED_GEOMETRIES = {"LineString", "MultiLineString"}
 
 
-def read_csv(path: Path) -> list[dict[str, str]]:
+def read_csv(path: Path, required_fields: set[str] | None = None) -> list[dict[str, str]]:
     with path.open(encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
         if not reader.fieldnames:
             raise ValueError(f"{path}: CSV header is missing")
+        if required_fields and not required_fields.issubset(reader.fieldnames):
+            missing = ", ".join(sorted(required_fields - set(reader.fieldnames)))
+            raise ValueError(f"{path}: missing required columns: {missing}")
         return list(reader)
 
 
@@ -43,19 +46,15 @@ def build_layer(
     source_geojson_path: Path,
     locality_filter: str = "Poto-Poto",
 ) -> tuple[dict[str, Any], dict[str, int]]:
-    streets = read_csv(streets_path)
-    segments = read_csv(segments_path)
-    localities = read_csv(localities_path)
-    evidence = read_csv(evidence_path)
     required_segment_fields = {
         "segment_id", "street_id", "sequence", "osm_way_id", "geometry_status",
         "review_status", "geometry_source", "geometry_evidence_id",
         "geometry_reviewed_by", "geometry_reviewed_on", "notes",
     }
-    if not segments or not required_segment_fields.issubset(segments[0]):
-        raise ValueError(
-            "street_segments.csv must include: " + ", ".join(sorted(required_segment_fields))
-        )
+    streets = read_csv(streets_path)
+    segments = read_csv(segments_path, required_segment_fields)
+    localities = read_csv(localities_path)
+    evidence = read_csv(evidence_path)
 
     street_by_id = {r["street_id"].strip(): r for r in streets if r.get("street_id", "").strip()}
     evidence_ids = {r["evidence_id"].strip() for r in evidence if r.get("evidence_id", "").strip()}
