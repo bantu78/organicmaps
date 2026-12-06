@@ -69,3 +69,12 @@ Le JO n°31-2025, page imprimée 988 (PDF officiel : https://sgg.cg/JO/2025/cong
 - Géométrie de l'axe : toujours non validée.
 - Segments OSM existants : restent candidats; aucune promotion automatique.
 - Prochaine action géométrique : comparer les segments candidats au plan cadastral à l'échelle 1/500 et à l'extrait 1/2500, en gardant les limites de parcelles distinctes de l'axe routier. Ne pas géoréférencer le plan de 2025 avec le tableau incohérent; ne pas géoréférencer le plan de 2024 tant que son référentiel complet n'est pas confirmé.
+
+
+## Contrôle du référentiel géodésique — source officielle complémentaire
+
+Un document officiel distinct, le décret n° 2014-189 du 30 avril 2014 publié par le SGG (annexe 1, paramètres du système de coordonnées), définit un « Local coordinate reference system » en UTM zone 32S, méridien central 9°E, datum local « Pointe Noire », ellipsoïde Clarke 1880 (IGN). Cette définition est explicitement liée à la carte et aux coordonnées du permis d'exploitation Foukanda II (points X autour de 758 100 m, Y autour de 9 480 000 m). Elle ne constitue pas une preuve que les plans cadastraux de Brazzaville utilisent ce même référentiel : le périmètre documenté concerne un autre site et un autre contexte de levé.
+
+Conséquence : ne pas appliquer EPSG:32733 (WGS 84 / UTM 33S), EPSG:28232 (Pointe-Noire / UTM 32S), ni un autre CRS aux coordonnées des plans de Poto-Poto sans métadonnée cadastrale propre au levé ou points de contrôle indépendants. La proximité numérique des coordonnées du plan 2024 avec des coordonnées UTM 33S de Brazzaville peut aider à formuler une hypothèse de travail, mais ne prouve pas le datum ni la transformation. La géoréférence reste suspendue jusqu'à obtention du système exact ou à un calage documenté sur des points de contrôle indépendants avec erreur résiduelle publiée.
+
+Source officielle : https://www.finances.gouv.cg/fr/download/file/fid/3292 (décret n° 2014-189, annexe 1, paramètres aux pages 3-4 du PDF). Le champ « Local Datum: Pointe Noire » et le contexte Foukanda II sont conservés ensemble; ne pas généraliser ce référentiel à l'ensemble du territoire.
