@@ -1,39 +1,41 @@
 # Poto-Poto — contrôle des géométries OSM originales et continuité
 
 **Date du contrôle :** 6 décembre 2026  
-**Collecte source :** GitHub Actions run `47660184438`, commit de collecte `aa7d2a99397859a5b4179d0ae7d98e64bc10d543`  
+**Collecte source :** GitHub Actions run `47662064590` (exécution #368), commit de workflow `2c05c8d842917b1e611a1ecb06d2b2c9f7713a27`  
 **Zone de collecte :** commune de Brazzaville, relation OSM `16370691`  
 **Attribution :** © OpenStreetMap contributors, ODbL 1.0
 
 ## Résultat du rapprochement source
 
-La collecte contenait 15 250 voies communales. Les 170 identifiants `way` du calque de revue des 104 rues ont tous été retrouvés dans le GeoJSON routier communal d'origine.
+La collecte communale contient 15 657 voies. Le calque de revue des 104 noms comprend 174 identifiants OSM `way`, tous retrouvés dans le GeoJSON routier communal d'origine. Les géométries extraites sont des LineString valides et conservent le tracé original non découpé.
 
 | Indicateur | Résultat |
 |---|---:|
-| Identifiants OSM examinés | 170 |
-| Géométries originales retrouvées | 170 |
-| Géométries LineString invalides ou absentes | 0 |
-| Entrées d'inventaire ayant au moins un candidat géométrique | 62 |
-| Tronçons rattachés à un identifiant maître | 166 |
-| Tronçons avec identité maître non résolue | 4 |
+| Noms dans l'inventaire de départ | 104 |
+| Entrées avec au moins un candidat OSM | 64 |
+| Entrées sans candidat OSM dans cet extrait | 40 |
+| Identifiants OSM examinés | 174 |
+| Géométries originales retrouvées | 174 |
+| Géométries absentes ou invalides | 0 |
+| Tronçons rattachés à un identifiant maître | 170 |
+| Tronçons sans identité maître résolue | 4 |
 | Géométries promues au statut validé | **0** |
 
-Les 4 identités toujours non résolues sont les trois ways de **PPT-018 — Avenue du Cardinal Émile Biayenda (ex-Foch)** et le way de **PPT-049 — Rue Enyelle**. Elles restent explicitement sans `street_id`.
+Les 4 identités non résolues sont les trois ways de **PPT-018 — Avenue du Cardinal Émile Biayenda (ex-Foch)** et le way de **PPT-049 — Rue Enyelle**. Aucune affectation automatique de `street_id` n'a été faite.
 
 ## Contrôle de continuité
 
-Les géométries originales non découpées ont été comparées par extrémités, avec une tolérance de connexion de 2 mètres calculée par distance haversine sur WGS84. Les ways d'une même entrée ont été regroupés lorsqu'au moins une paire de leurs extrémités était à 2 m ou moins.
+Les géométries originales non découpées ont été comparées par extrémités avec une tolérance de connexion de 2 mètres, calculée par distance haversine sur WGS84. Les ways d'une même entrée ont été regroupés dès qu'au moins une paire de leurs extrémités était distante de 2 m ou moins.
 
 | Indicateur | Résultat |
 |---|---:|
-| Entrées avec une seule composante connectée dans l'extrait | 39 |
-| Entrées avec plusieurs composantes | 23 |
+| Entrées avec une seule composante connectée dans l'extrait | 40 |
+| Entrées avec plusieurs composantes | 24 |
 | Ways de moins de 10 m | 8 |
 
 ### Plus grands écarts entre composantes
 
-| Inventaire | Rue | Ways | Composantes | Écart minimal entre les composantes les plus éloignées |
+| Inventaire | Rue | Ways | Composantes | Écart minimal |
 |---|---|---:|---:|---:|
 | PPT-029 | Boulevard Denis Sassou-Nguesso | 5 | 5 | 2 689,4 m |
 | PPT-021 | Avenue du Sergent Malamine | 3 | 3 | 1 440,6 m |
@@ -46,25 +48,28 @@ Les géométries originales non découpées ont été comparées par extrémité
 | PPT-053 | Rue Louingui | 3 | 3 | 58,4 m |
 | PPT-031 | Route de la Corniche | 12 | 4 | 53,4 m |
 
-Un écart élevé n'est pas une preuve d'erreur : une voie peut être segmentée à des carrefours, inclure plusieurs tronçons ou être mal rapprochée par son nom. De même, une seule composante connectée ne prouve ni l'appartenance à Poto-Poto ni l'exhaustivité de la rue. Les 23 entrées multi-composantes constituent une file prioritaire de revue spatiale.
+Un écart élevé n'est pas une preuve d'erreur : une voie peut être segmentée à des carrefours, contenir plusieurs sections, ou avoir été rapprochée à tort par son nom. De même, une seule composante connectée ne prouve ni l'identité de la rue, ni son exhaustivité, ni son appartenance à Poto-Poto. Les 24 entrées multi-composantes sont une file prioritaire de revue spatiale.
 
-## Artefacts générés
+## Artefacts de revue
 
-La commande `src.screen_poto_poto_original_ways` produit à chaque collecte :
+La commande `src.screen_poto_poto_original_ways` produit :
 
-- `poto_poto_original_way_geometry_review.geojson` : les 170 ways avec leurs **géométries originales non découpées**, nom d'inventaire, identifiant OSM et avertissements ;
-- `poto_poto_geometry_topology_review.csv` : un rapport de continuité par entrée d'inventaire ;
-- `poto_poto_original_way_geometry_summary.json` : les compteurs de contrôle ;
-- `poto-poto-original-way-geometry-review.kml` : une couche KML regroupée par rue, importable pour revue visuelle dans Organic Maps.
+- `poto_poto_original_way_geometry_review.geojson` : 174 ways et leurs géométries originales non découpées ;
+- `poto_poto_geometry_topology_review.csv` : continuité par entrée d'inventaire ;
+- `poto_poto_original_way_geometry_summary.json` : compteurs et statuts ;
+- `poto-poto-original-way-geometry-review.kml` : KML regroupé par rue, pour inspection visuelle ;
+- `poto_poto_104_map_review.csv/.geojson` : les 104 entrées et leurs rapprochements candidats.
 
-Tous ces éléments sont marqués `review_required`. Le KML est un support de vérification et non une couche de rues validées ; les géométries originales peuvent dépasser l'arrondissement.
+Le registre contient actuellement 170 lignes `candidate/pending`, avec 4 voies gardées dans la file d'identités non résolues. Aucune ligne n'a d'approbation géométrique ou de publication.
+
+Le KML est un support de revue. Dans Organic Maps, un KML importé est géré comme des favoris/traces ; il ne constitue pas une couche native permanente de noms de rues sur la carte. Il ne remplace donc pas l'intégration applicative native nécessaire pour un affichage de noms à différents niveaux de zoom.
 
 ## Règles de publication maintenues
 
-1. La relation OSM `16357198` demeure un masque provisoire de recherche, jamais une limite administrative légale.
-2. La superficie légale de Poto-Poto reste 9,32 km² selon la loi 11-2011 ; aucune géométrie de frontière n'est inventée pour faire correspondre les ways.
-3. Aucun `map_status=ready` ni `geometry_status=validated` n'est généré par ce contrôle.
+1. La relation OSM `16357198` reste un masque provisoire de recherche, jamais une limite administrative légale.
+2. La superficie légale de Poto-Poto reste 9,32 km² selon la loi 11-2011 ; aucune frontière n'est inventée pour faire correspondre les ways.
+3. Aucun `map_status=ready` ni `geometry_status=validated` n'est produit par ce contrôle.
 4. Aucun changement n'est apporté aux données OpenStreetMap.
-5. La validation finale exige encore l'identité de rue et l'attribution locale confirmées, le tracé complet au niveau de la rue, puis une revue cartographique.
+5. La validation de chaque rue exige encore une identité fiable, une attribution locale établie, une géométrie complète et une revue cartographique.
 
-**Conclusion :** la géométrie source est maintenant disponible et contrôlée pour les 170 candidates ; l'étape de continuité a isolé 23 rues à revoir. Le lot est prêt pour une revue spatiale plus fine, pas pour une publication comme couche cartographique validée.
+**Conclusion :** les 174 géométries candidates sont maintenant récupérées et contrôlées depuis les ways OSM originaux. Le lot est prêt pour revue spatiale, mais n'est pas encore une couche de rues validées ni un affichage natif prêt pour la production.
