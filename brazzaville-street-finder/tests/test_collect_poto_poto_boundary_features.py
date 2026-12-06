@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.collect_poto_poto_boundary_features import bbox_from_geojson, build_query, parse_elements, write_outputs
+from src.collect_poto_poto_boundary_features import bbox_from_geojson, build_query, parse_elements, write_outputs, write_outputs
 
 
 class BoundaryFeatureCollectorTests(unittest.TestCase):
@@ -40,6 +40,15 @@ class BoundaryFeatureCollectorTests(unittest.TestCase):
         self.assertEqual(features[0]["geometry"]["type"], "Point")
         self.assertEqual(features[1]["properties"]["name"], "Ravin du Tchad")
 
+
+    def test_output_metadata_keeps_legal_area_separate_from_search_mask(self):
+        with tempfile.TemporaryDirectory() as folder:
+            write_outputs([], [], "https://overpass.example/api", (-4.3, 15.2, -4.2, 15.3), Path(folder))
+            metadata = json.loads((Path(folder) / "poto_poto_boundary_features_metadata.json").read_text(encoding="utf-8"))
+            self.assertEqual(metadata["official_area_km2"], 9.32)
+            self.assertEqual(metadata["official_area_status"], "validated_by_law_11_2011_article_2")
+            self.assertEqual(metadata["search_mask_status"], "unverified_osm_relation_used_for_discovery_only")
+            self.assertEqual(metadata["boundary_status"], "legal_boundary_reconstruction_in_progress")
 
 if __name__ == "__main__":
     unittest.main()
