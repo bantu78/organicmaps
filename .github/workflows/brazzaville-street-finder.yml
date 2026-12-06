@@ -157,6 +157,8 @@ jobs:
           git add data/registry/street_segments.csv data/review/poto_poto_street_segments_identity_unresolved.csv data/review/poto_poto_street_segments_candidate_import_summary.json
           if ! git diff --cached --quiet; then
             git commit -m "data(streetfinder): seed pending Poto-Poto segments [skip ci]"
+            git fetch origin "${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           else
             echo "Candidate registry is unchanged; no commit required."
