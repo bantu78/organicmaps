@@ -18,7 +18,7 @@ L'enveloppe de collecte `15.10,-4.40,15.45,-4.10` couvre une zone plus vaste que
 
 - 15 entrées ont au moins un nom Overture exactement identique après normalisation (accents, ponctuation et casse ignorés).
 - 25 entrées n'ont aucun nom Overture exact dans l'enveloppe.
-- 5 variantes proches sont signalées pour revue d'alias : PPT-074, PPT-075, PPT-077, PPT-085, PPT-095 et PPT-099 (six entrées).
+- 6 variantes proches sont signalées pour revue d'alias : PPT-074, PPT-075, PPT-077, PPT-085, PPT-095 et PPT-099 (six entrées).
 - Aucun résultat n'est encore attribué à Poto-Poto : les candidats exacts doivent être contrôlés spatialement, et les noms proches ne sont pas des alias acceptés.
 
 Les correspondances exactes identifiées :
