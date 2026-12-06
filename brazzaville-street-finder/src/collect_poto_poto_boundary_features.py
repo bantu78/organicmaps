@@ -142,8 +142,11 @@ def write_outputs(rows: list[dict[str, Any]], features: list[dict[str, Any]],
         "node_count": sum(1 for f in features if f["geometry"]["type"] == "Point"),
         "way_count": sum(1 for f in features if f["geometry"]["type"] == "LineString"),
         "query_scope": "railway, waterway, bridges, fords, selected man_made and named Madoukou/Tchad features",
-        "boundary_status": "discovery_bbox_only_unverified_osm_relation",
-        "warning": "This is a discovery extract, not the legal Poto-Poto boundary. It is not clipped to or evidence of the legal boundary.",
+        "official_area_km2": 9.32,
+        "official_area_status": "validated_by_law_11_2011_article_2",
+        "search_mask_status": "unverified_osm_relation_used_for_discovery_only",
+        "boundary_status": "legal_boundary_reconstruction_in_progress",
+        "warning": "The legal Poto-Poto area is fixed at 9.32 km2 by Law 11-2011, Article 2. This extract uses the larger OSM relation only as a discovery window; it is not the legal boundary and must not replace the 18-component legal description.",
         "attribution": "© OpenStreetMap contributors, ODbL 1.0",
     }
     (output_dir / "poto_poto_boundary_features_metadata.json").write_text(
@@ -162,7 +165,7 @@ def main() -> None:
     rows, features = parse_elements(payload)
     write_outputs(rows, features, endpoint, bbox, args.output_dir)
     print(f"Collecte terminée : {len(features)} objets ({endpoint})")
-    print("ATTENTION : emprise de découverte seulement, frontière légale non validée.")
+    print("Superficie légale : 9,32 km² (validée par la loi). Emprise OSM : recherche uniquement; reconstruction du contour légal en cours.")
 
 
 if __name__ == "__main__":
