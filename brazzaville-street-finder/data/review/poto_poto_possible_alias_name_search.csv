@@ -1,0 +1,7 @@
+entry_id,canonical_name,possible_alias_name,alias_status,notes
+PPT-074,Rue Maya-Maya,Rue de Maya-Maya,possible_alias_unverified,May overlap PPT-043; do not merge
+PPT-075,Rue de Kinkala,Rue Kinkala,possible_alias_unverified,Variant lacks article de
+PPT-077,Rue Loangos,Rue Loango,possible_alias_unverified,No exact match expected in current commune extract
+PPT-085,Rue Franceville,Rue de Franceville,possible_alias_unverified,Variant includes article de
+PPT-095,Rue de la Pointe Hollandaise,Avenue de la Pointe Hollandaise,possible_alias_unverified,Street class differs; do not merge
+PPT-099,Rue du Dispensaire,Rue Dispensaire,possible_alias_unverified,Variant lacks article du
