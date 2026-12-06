@@ -49,3 +49,23 @@ Il ne permet pas, à lui seul, de valider une ligne centrale routière complète
 ## Prochaine action ciblée
 
 Géoréférencer le plan cadastral sur ses propres sommets de parcelles, après résolution du système de coordonnées, puis numériser séparément les segments de voirie réellement représentés. Conserver la source, l'échelle, les points de contrôle, l'erreur résiduelle et les limites de couverture. Les tracés numériques resteront candidats tant que leur axe et leur continuité ne sont pas suffisamment établis.
+
+## Deuxième plan officiel — boulevard Denis Sassou-Nguesso
+
+Une deuxième pièce primaire a été repérée dans le Journal officiel n°40-2019, page imprimée 1185 (PDF officiel : https://www.sgg.cg/JO/2019/congo-jo-2019-40.pdf#page=23). Le plan de situation parcellaire, dressé en juin 2018 par les services du Cadastre, indique dans son cartouche : section R, bloc 14, pile 1 (ex 26), superficie 1 055,14 m², lieu « A. Boulevard Denis SASSOU NGUESSO », arrondissement n°3 Poto-Poto, Brazzaville, échelle 1/500. Le plan porte les mentions du service cadastral et ses visas.
+
+Cette source constitue un second ancrage officiel distinct du plan de 2024. Elle renforce la confirmation de l'identité et de la présence du boulevard à Poto-Poto. Elle ne donne toutefois pas de coordonnées géographiques de l'axe ni de ligne centrale routière; aucun segment de voirie n'est promu sur cette seule base.
+
+## Références officielles voisines à conserver sans fusion
+
+Le plan du JO n°7-2024 p.173 étiquette également la Rue Chailly et l'Avenue de la Démocratie. Ces libellés sont conservés comme repères cartographiques officiels du secteur. Ils ne sont pas automatiquement fusionnés avec une entrée de l'inventaire des 104 rues : aucune correspondance de nom suffisamment explicite n'a été établie dans cette étape.
+
+Le JO n°31-2025, pages 988-990, contient un autre plan cadastral de Poto-Poto pour le secteur « Camps CFCO » (section P1, bloc 74, parcelle 2), avec coordonnées déclarées en UTM zone 33S. Ce document constitue une future possibilité de contrôle géographique du secteur CFCO, mais les coordonnées transcrites dans l'extraction textuelle présentent une incohérence apparente entre les sommets (notamment la valeur Y du point B par rapport à la superficie annoncée). Elles ne sont donc pas importées ni converties à ce stade; il faut lire le tableau directement sur l'image officielle avant toute utilisation métrique.
+
+## Décision actualisée pour PPT-029
+
+- Identité : confirmée, sur deux plans cadastraux officiels (JO 2019 et JO 2024).
+- Ancrage territorial : confirmé à Poto-Poto par les deux pièces.
+- Géométrie de l'axe : toujours non validée.
+- Segments OSM existants : restent candidats; aucune promotion automatique.
+- Prochaine action géométrique : comparer les segments candidats au plan cadastral à l'échelle 1/500 et à l'extrait 1/2500, en gardant les limites de parcelles distinctes de l'axe routier. Ne pas géoréférencer un plan à partir de coordonnées de parcelles dont le référentiel n'est pas explicite.
