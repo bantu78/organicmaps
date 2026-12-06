@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "OSM relation 16357198 — unverified boundary review",
+  "name": "Poto-Poto — emprise OSM de recherche, limite légale à reconstruire",
   "features": [
     {
       "type": "Feature",
@@ -8,14 +8,16 @@
       "properties": {
         "name": "Poto-Poto (arrondissement 3) — contour OSM à vérifier",
         "osm_relation_id": 16357198,
-        "boundary_status": "unverified_area_mismatch",
+        "boundary_status": "search_mask_only_not_legal_boundary",
         "official_area_km2": 9.32,
         "osm_relation_geodesic_area_km2": 12.442,
         "area_difference_percent": 33.5,
         "official_law": "Loi n°11-2011 du 17 mai 2011, article 2, Journal officiel n°21 du 26 mai 2011",
         "osm_source": "https://www.openstreetmap.org/relation/16357198",
         "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
-        "warning": "Le polygone OSM a une surface géodésique calculée d'environ 12,442 km², supérieure de 33,5 % aux 9,32 km² fixés par la loi. Ne pas utiliser comme limite administrative officielle."
+        "warning": "Superficie légale de Poto-Poto : 9,32 km², validée par la loi n°11-2011, article 2. Le polygone OSM de 12,442 km² est conservé exclusivement comme emprise provisoire de recherche; il ne constitue pas la limite administrative. Reconstruire le contour en suivant les 18 composantes légales. Toute différence de surface se corrige sur la géométrie, jamais sur la superficie légale.",
+        "official_area_status": "validated_by_law",
+        "official_area_source": "Loi n°11-2011 du 17 mai 2011, article 2; Journal officiel n°21 du 26 mai 2011"
       },
       "geometry": {
         "type": "Polygon",
