@@ -1,9 +1,9 @@
 {
   "inventory_entries": 104,
-  "entries_with_osm_candidates": 64,
-  "candidate_way_ids_total": 174,
-  "candidate_segments_linked_to_master": 170,
-  "linked_inventory_entries": 62,
-  "linked_master_streets": 62,
+  "entries_with_osm_candidates": 63,
+  "candidate_way_ids_total": 172,
+  "candidate_segments_linked_to_master": 168,
+  "linked_inventory_entries": 61,
+  "linked_master_streets": 61,
   "unresolved_identity_way_ids": 4
 }
