@@ -21,7 +21,7 @@ class BuildPotoPotoCandidatesTests(unittest.TestCase):
                 "type": "Feature",
                 "properties": {
                     "osm_relation_id": 16357198,
-                    "boundary_status": "unverified_area_mismatch",
+                    "boundary_status": "search_mask_only_not_legal_boundary",
                     "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
                     "official_area_km2": 9.32,
                     "osm_relation_geodesic_area_km2": 12.442,
@@ -70,11 +70,18 @@ class BuildPotoPotoCandidatesTests(unittest.TestCase):
         self.assertEqual(len(saved["features"]), 2)
         self.assertEqual(len(saved_rows), 2)
 
-    def test_refuses_boundary_without_explicit_unverified_status(self):
+    def test_refuses_boundary_without_explicit_search_mask_status(self):
         data = json.loads(self.boundary.read_text(encoding="utf-8"))
         data["features"][0]["properties"]["boundary_status"] = "official"
         self.boundary.write_text(json.dumps(data), encoding="utf-8")
-        with self.assertRaisesRegex(ValueError, "unverified_area_mismatch"):
+        with self.assertRaisesRegex(ValueError, "provisional OSM search mask"):
+            build_candidates(self.roads, self.boundary)
+
+    def test_refuses_to_change_official_area(self):
+        data = json.loads(self.boundary.read_text(encoding="utf-8"))
+        data["features"][0]["properties"]["official_area_km2"] = 12.442
+        self.boundary.write_text(json.dumps(data), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "official Poto-Poto area must remain 9.32"):
             build_candidates(self.roads, self.boundary)
 
 
