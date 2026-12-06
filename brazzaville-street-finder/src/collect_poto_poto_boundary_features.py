@@ -61,7 +61,7 @@ def build_query(bbox: tuple[float, float, float, float]) -> str:
     south, west, north, east = bbox
     box = f"({south:.6f},{west:.6f},{north:.6f},{east:.6f})"
     selectors = ";\n".join(f"{selector}{box}" for selector in SELECTORS)
-    return f"[out:json][timeout:180];\n(\n{selectors};\n);\nout geom;"
+    return f"[out:json][timeout:180];\n(\n{selectors}\n);\nout geom;"
 
 
 def parse_elements(payload: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:

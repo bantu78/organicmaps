@@ -22,6 +22,7 @@ class BoundaryFeatureCollectorTests(unittest.TestCase):
         self.assertIn('way["railway"](-4.270000,15.250000,-4.230000,15.290000)', query)
         self.assertIn('way["waterway"]', query)
         self.assertIn('node["ford"]', query)
+        self.assertNotIn(";;", query)
 
     def test_parse_nodes_ways_and_deduplicate(self):
         payload = {"elements": [
