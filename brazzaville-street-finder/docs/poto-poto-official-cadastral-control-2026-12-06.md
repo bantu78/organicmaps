@@ -78,3 +78,18 @@ Un document officiel distinct, le décret n° 2014-189 du 30 avril 2014 publié 
 Conséquence : ne pas appliquer EPSG:32733 (WGS 84 / UTM 33S), EPSG:28232 (Pointe-Noire / UTM 32S), ni un autre CRS aux coordonnées des plans de Poto-Poto sans métadonnée cadastrale propre au levé ou points de contrôle indépendants. La proximité numérique des coordonnées du plan 2024 avec des coordonnées UTM 33S de Brazzaville peut aider à formuler une hypothèse de travail, mais ne prouve pas le datum ni la transformation. La géoréférence reste suspendue jusqu'à obtention du système exact ou à un calage documenté sur des points de contrôle indépendants avec erreur résiduelle publiée.
 
 Source officielle : https://www.finances.gouv.cg/fr/download/file/fid/3292 (décret n° 2014-189, annexe 1, paramètres aux pages 3-4 du PDF). Le champ « Local Datum: Pointe Noire » et le contexte Foukanda II sont conservés ensemble; ne pas généraliser ce référentiel à l'ensemble du territoire.
+
+## Référence officielle complémentaire — coordonnées UTM à Brazzaville (2010)
+
+Le Journal officiel, édition spéciale n°2-2010, annexe 1, section « Aéroport de Brazzaville », précise explicitement que les coordonnées des points du périmètre de concession de l'aéroport de Brazzaville Maya-Maya sont exprimées en système UTM. Il publie trois tableaux de coordonnées pour les zones A, B et C (pages imprimées 35-36; PDF officiel : https://www.sgg.cg/JO/2010/congo-jo-2010-02-sp.pdf#page=36).
+
+Cette pièce apporte une information nouvelle mais limitée : **l'utilisation de coordonnées UTM est officiellement attestée pour un levé situé à Brazzaville**. Elle ne donne toutefois ni numéro de zone UTM, ni hémisphère, ni datum. De plus, elle porte sur le périmètre aéroportuaire et non sur le levé cadastral des parcelles de Poto-Poto en 2024. Elle ne suffit donc pas à identifier le CRS des coordonnées A-F du plan de Poto-Poto et ne permet aucune conversion fiable vers WGS84.
+
+Décision :
+- enregistrer cette source comme contexte géodésique officiel de Brazzaville, sans l'associer à une rue ni à une géométrie de Poto-Poto ;
+- conserver le CRS des plans de Poto-Poto comme **non résolu** ;
+- ne pas déduire EPSG:32733, EPSG:28232, la zone 33S ou un datum à partir de la seule proximité numérique des coordonnées ;
+- poursuivre la recherche de métadonnées du levé cadastral lui-même ou obtenir des points de contrôle indépendants et documentés avant tout géoréférencement.
+
+Preuve ajoutée au registre : `E-CAD-JO-2010-02-SP-BZV-AIRPORT` dans `data/registry/street_evidence.csv`, avec le statut `source_verified_context_only`. Cette preuve ne modifie aucun statut de géométrie routière.
+
