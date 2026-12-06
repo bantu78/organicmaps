@@ -111,9 +111,14 @@ jobs:
             --boundary data/map/poto_poto_osm_boundary_review.geojson \
             --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.geojson" \
             --csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.csv"
+          python -m src.link_poto_poto_inventory \
+            --inventory data/registry/poto_poto_map_inventory.csv \
+            --candidates "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.geojson" \
+            --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_linked_review.geojson" \
+            --crosswalk "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_crosswalk_review.csv"
           python -m src.export_organicmaps_kml --review-candidates \
-            --input "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.geojson" \
-            --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-osm-candidates-review.kml"
+            --input "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_linked_review.geojson" \
+            --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-osm-inventory-review.kml"
       - name: Upload collection and audit reports
         if: always()
         uses: actions/upload-artifact@v4

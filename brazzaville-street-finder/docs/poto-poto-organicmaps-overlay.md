@@ -111,3 +111,12 @@ Le fichier `data/registry/poto_poto_legal_boundary_components.csv` décompose l'
 Le collecteur initial ne télécharge que les objets `highway`. Une absence dans ce seul extrait ne signifie donc pas qu'un élément n'existe pas dans OSM : il faut aussi collecter les chemins de fer, cours d'eau, ruisseaux, ponts, passages à niveau et limites cadastrales. Les identifiants proposés dans le CSV restent des candidats spatiaux, pas des segments de frontière déjà approuvés.
 
 La reconstruction de la frontière suivra l'ordre légal et les points de connexion décrits dans la loi. Elle ne sera acceptée qu'après contrôle de la continuité géométrique, des intersections et de la superficie résultante par rapport aux 9,32 km² légaux. Le polygone de la relation OSM 16357198 ne sert qu'à repérer les éléments à examiner.
+
+
+## Rapprochement des 64 identités OSM avec les segments candidats
+
+Le script `src/link_poto_poto_inventory.py` rapproche les segments candidats issus de la collecte OSM avec les 64 identités `osm_named_segments` de l'inventaire de 104 entrées. Il normalise les accents et la ponctuation et utilise trois variantes de nom explicitement documentées (formes du nom du cardinal Biayenda et forme courte « Avenue Sergent Malamine »). Les autres groupes (rues documentées absentes d'OSM, références de limites et mentions historiques) ne sont pas fusionnés dans ces identités.
+
+La sortie liée porte l'identifiant temporaire d'inventaire `PPT-xxx` et le nom canonique StreetFinder. Les géométries restent `review_required`, car le rapprochement d'un nom ne valide ni l'appartenance administrative du tronçon ni sa continuité. Le CSV de correspondance conserve les segments OSM associés à chacune des 64 identités, les variantes observées et les statuts manquants.
+
+Dans l'export KML de revue, plusieurs tronçons OSM d'une même identité sont regroupés en une seule entrée avec une géométrie multiple. L'utilisateur retrouve ainsi un seul intitulé canonique par rue, précédé de « À VÉRIFIER », plutôt qu'une entrée séparée pour chaque segment OSM.
