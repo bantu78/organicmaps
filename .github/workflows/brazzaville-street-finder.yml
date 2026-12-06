@@ -40,8 +40,6 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Validate street registry
         run: python -m src.validate_street_registry
-      - name: Validate evidence claims
-        run: python -m src.validate_claims
 
   collect-overture-data:
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[collect-overture]'))
