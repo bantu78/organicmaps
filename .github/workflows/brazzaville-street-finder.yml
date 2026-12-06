@@ -103,6 +103,17 @@ jobs:
           python -m src.build_review_inventory
           --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/roads/brazzaville_roads.geojson"
           --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/unnamed_roads_research_queue.csv"
+      - name: Build provisional Poto-Poto OSM road candidates
+        if: steps.collect.outcome == 'success'
+        run: |
+          python -m src.build_poto_poto_osm_candidates \
+            --roads "data/collection_runs/ci-${GITHUB_RUN_ID}/roads/brazzaville_roads.geojson" \
+            --boundary data/map/poto_poto_osm_boundary_review.geojson \
+            --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.geojson" \
+            --csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.csv"
+          python -m src.export_organicmaps_kml --review-candidates \
+            --input "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.geojson" \
+            --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-osm-candidates-review.kml"
       - name: Upload collection and audit reports
         if: always()
         uses: actions/upload-artifact@v4

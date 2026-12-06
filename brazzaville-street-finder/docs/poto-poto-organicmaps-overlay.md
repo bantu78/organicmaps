@@ -60,3 +60,45 @@ Le script refuse de produire un KML vide et n'exporte que les géométries valid
 python -m unittest tests.test_export_organicmaps_kml -v
 python -m unittest discover -s tests -v
 \`\`\`
+
+
+## Revue géographique provisoire du contour Poto-Poto
+
+La loi n° 11-2011 du 17 mai 2011, article 2, fixe la superficie de l'arrondissement n° 3 Poto-Poto à **9,32 km²** et décrit ses limites par des voies, des cours d'eau, le chemin de fer et le fleuve Congo. La relation OpenStreetMap 16357198, libellée Poto-Poto, a une géométrie dont le calcul géodésique donne environ **12,442 km²**, soit environ **33,5 % de plus** que la superficie légale. Les pages cartographiques OSM consultées affichent également une estimation d'environ 12,595 km²; dans les deux cas, le décalage est significatif.
+
+Par conséquent, la relation OSM est conservée comme **zone de repérage provisoire**, et non comme frontière administrative officielle. Le fichier `data/map/poto_poto_osm_boundary_review.geojson` porte explicitement le statut `unverified_area_mismatch`. Le script de génération refuse tout autre statut pour éviter qu'un contour non vérifié soit utilisé comme frontière légale.
+
+## Générer des segments OSM candidats à partir de la collecte communale
+
+Après une collecte OSM communale réussie, le script peut isoler les voies nommées qui croisent le polygone provisoire et découper leurs géométries à cette zone :
+
+```bash
+python -m src.build_poto_poto_osm_candidates \
+  --roads data/collection_runs/<run>/roads/brazzaville_roads.geojson
+```
+
+Les fichiers produits sont une couche de revue distincte :
+
+- `data/map/poto_poto_osm_way_candidates_review.geojson`;
+- `data/map/poto_poto_osm_way_candidates_review.csv`.
+
+Chaque objet conserve son identifiant de segment OSM, son nom source et l'attribution ODbL. Les géométries sont marquées `candidate_clipped_to_unverified_relation` et `review_required`; aucune n'est automatiquement reliée à une identité `street_id` ou promue au statut « validé ». Le pont et les ronds-points connus sont exclus de la liste des rues.
+
+Pour exporter cette couche de revue dans un KML importable dans Organic Maps :
+
+```bash
+python -m src.export_organicmaps_kml --review-candidates
+```
+
+Les noms importés sont préfixés par « À VÉRIFIER » et leurs descriptions indiquent l'identifiant OSM et le problème de frontière. Pour l'export définitif, la commande sans `--review-candidates` reste réservée aux géométries explicitement `validated` et `ready`.
+
+## Résultat d'un premier passage historique (collecte OSM du 3 décembre 2026)
+
+Le premier croisement du réseau routier communal extrait le 3 décembre 2026 avec le contour OSM de revue a donné **174 segments nommés candidats, couvrant 67 noms distincts**, après exclusion des cinq objets non routiers identifiés. Il s'agit de tronçons OSM et non de 174 rues uniques. Comme la limite utilisée présente un écart de superficie avec la loi, ces résultats constituent un inventaire cartographique de travail, pas une attribution juridique finale à Poto-Poto.
+
+## Prochain travail géographique
+
+1. Reconstituer la limite légale à partir de la succession des rues, rivières, du chemin de fer et du fleuve décrite à l'article 2 de la loi n° 11-2011.
+2. Comparer les 174 segments candidats avec cette limite légale reconstruite, puis confirmer individuellement les segments et leurs noms.
+3. Rapprocher ces voies des 104 entrées de l'inventaire de travail, résoudre les alias et les homonymes, puis relier uniquement les tronçons géométriquement vérifiés aux identités stables de `streets.csv`.
+4. Ajouter les tronçons acceptés à `street_segments.csv` et aux géométries prêtes à afficher. Les adresses officielles restent des ancrages, pas des lignes de rue.
