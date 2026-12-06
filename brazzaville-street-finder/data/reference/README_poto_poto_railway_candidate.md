@@ -29,3 +29,29 @@ The same ArcGIS service exposes road-network layers 37–40 and a Surface en eau
 - OSM bridge way: https://www.openstreetmap.org/way/422526963
 
 **Decision:** do not draw component 4 from the current layer-36 polyline. The next collection must locate the actual railway track geometry near the legal bridge endpoint and trace it to the Rue Lénine crossing.
+
+## Better-matched OSM railway segment found (2026-12-06)
+
+A local Overpass query for `railway=rail` identified the main CFCO track as OSM way **277878972**, tagged `operator=CFCO`, `usage=main`, `gauge=1067`. This is a much better match for the legal component than the generalized Forest Atlas layer-36 polyline.
+
+The track way shares a mapped level-crossing node with OSM way **23500640** at node **4551536266** (15.2708240, -4.2619835). Way 23500640 is currently tagged `name=Rue d'Impfondo`, `old_name=Rue Lénine`. The shared node establishes a topological road/rail crossing candidate for the law's Rue Lénine reference; it does not alone decide the current official street name.
+
+The same CFCO track intersects both mapped Pont du Centenaire bridge ways:
+- way **422526963** at approximately [15.2647073, -4.2614225];
+- way **422527000** at approximately [15.2644677, -4.2614956].
+
+The candidate rail segment from the first bridge intersection to node 4551536266 is approximately **695 m** along the track. The second bridge-way intersection is about 28 m farther along the same track, so the exact bridge-side legal endpoint remains a review item rather than an arbitrary choice.
+
+The candidate segment and both bridge intersections are stored in:
+`data/reference/poto_poto_railway_legal_segment_candidate.geojson`.
+
+**Interpretation:** this is the first useful topological reconstruction of legal component 4: bridge → CFCO mainline → Rue Lénine crossing candidate. It is still a candidate geometry, not the complete legal boundary and not a substitute for the law. Continue component 5 along the Rue d'Impfondo / former Rue Lénine candidate toward the Madoukou bridge.
+
+Sources:
+- OSM railway way: https://www.openstreetmap.org/way/277878972
+- OSM road way (Rue d'Impfondo, old name Rue Lénine): https://www.openstreetmap.org/way/23500640
+- Pont du Centenaire ways: https://www.openstreetmap.org/way/422526963 and https://www.openstreetmap.org/way/422527000
+- Railway crossing node: https://www.openstreetmap.org/node/4551536266
+- Overpass endpoint used: https://ovp.dresel.systems/api-af/interpreter
+
+Attribution: © OpenStreetMap contributors, ODbL 1.0.
