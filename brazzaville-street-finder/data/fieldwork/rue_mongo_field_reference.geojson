@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "name": "Rue Mongo field verification reference — not a road trace",
+  "metadata": {
+    "street_id": "ST-BZV-0881",
+    "purpose": "Navigation reference for later on-site GPS verification",
+    "official_anchor": "1 rue Mongo, opposite the Marian grotto of Sainte-Anne, avenue Orsy, Poto-Poto",
+    "coordinate_warning": "The point below is the approximate Basilique Sainte-Anne POI reference (15.28453 E, -4.26846 N), NOT the Marian grotto, NOT the Rue Mongo entrance, and NOT a road coordinate. Locate the actual grotto/entrance on site before recording the start point.",
+    "coordinate_source": "Aroundus public place listing for Basilique Sainte-Anne-du-Congo; secondary source; approximate POI coordinate only.",
+    "route_geometry_status": "not_collected",
+    "expected_field_capture": "Record a GPS LineString along the centerline of Rue Mongo from the verified entrance to its terminal junction, plus intersection checkpoints and accuracy metadata.",
+    "do_not_publish_as_validated": true
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ST-BZV-0881-LANDMARK-REF",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.28453,
+          -4.26846
+        ]
+      },
+      "properties": {
+        "name": "Basilique Sainte-Anne-du-Congo — navigation reference only",
+        "street_id": "ST-BZV-0881",
+        "role": "landmark_reference_only",
+        "is_road": false,
+        "is_entry_point": false,
+        "geometry_status": "reference_only",
+        "source": "https://fr.aroundus.com/p/4402211-basilique-sainte-anne-du-congo-de-brazzaville"
+      }
+    }
+  ]
+}
