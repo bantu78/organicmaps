@@ -378,3 +378,12 @@ python -m src.build_streetfinder_layer \
 
 Le générateur n'importe jamais les géométries de revue et ne promeut aucun candidat automatiquement. Les segments incomplets sont exclus et comptabilisés. Un résultat vide est valide et signifie qu'aucun tracé ne satisfait encore toutes les conditions de publication.
 
+### Importer les tronçons candidats des 104 rues
+
+Après la construction de `poto_poto_104_map_review.csv`, le workflow produit désormais trois fichiers de travail :
+- `street_segments_candidate_import.csv` : une ligne par identifiant de way OSM rattaché à un `street_id` du registre maître ;
+- `street_segments_identity_unresolved.csv` : les ways dont l'entrée d'inventaire n'a pas encore de `street_id` maître ;
+- `street_segments_candidate_import_summary.json` : les totaux de l'import.
+
+Ces fichiers restent des files de revue. L'importeur ne remplit pas automatiquement le registre de publication `street_segments.csv`, ne valide aucun tracé et ne transforme pas l'intersection avec la relation OSM 16357198 en preuve d'appartenance à Poto-Poto. Les 4 tronçons sans identité maître sont isolés au lieu de recevoir un identifiant inventé.
+
