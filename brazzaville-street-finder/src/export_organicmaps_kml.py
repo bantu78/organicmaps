@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
-"""Export validated StreetFinder street centerlines to KML for Organic Maps import."""
-
+"""Export validated StreetFinder streets or provisional review candidates to Organic Maps KML."""
 from __future__ import annotations
-
 import argparse
 import json
 import math
@@ -44,8 +42,7 @@ def _validated_geometries(feature: dict[str, Any]) -> list[list[list[float]]]:
     geometry = feature.get("geometry")
     if not isinstance(geometry, dict):
         raise ValueError(f"{feature_id}: missing geometry")
-    geometry_type = geometry.get("type")
-    coordinates = geometry.get("coordinates")
+    geometry_type, coordinates = geometry.get("type"), geometry.get("coordinates")
     if geometry_type == "LineString":
         return [_validate_line(coordinates, feature_id)]
     if geometry_type == "MultiLineString":
@@ -71,48 +68,67 @@ def _add_line(parent: ET.Element, points: list[list[float]]) -> None:
     _add_text(line, "coordinates", _coords_text(points))
 
 
-def export_geojson_to_kml(input_path: Path, output_path: Path) -> int:
+def export_geojson_to_kml(input_path: Path, output_path: Path, review_candidates: bool = False) -> int:
     data = json.loads(input_path.read_text(encoding="utf-8"))
     if data.get("type") != "FeatureCollection" or not isinstance(data.get("features"), list):
         raise ValueError("Input must be a GeoJSON FeatureCollection")
-
-    ready: list[tuple[dict[str, Any], list[list[list[float]]]]] = []
+    selected: list[tuple[dict[str, Any], list[list[list[float]]]]] = []
     for feature in data["features"]:
         if not isinstance(feature, dict) or feature.get("type") != "Feature":
             raise ValueError("Every GeoJSON entry must be a Feature")
         props = feature.get("properties") or {}
-        if props.get("map_status") != "ready" or props.get("geometry_status") != "validated":
-            continue
-        if not props.get("street_id") or not props.get("name"):
-            raise ValueError("Map-ready feature requires street_id and name")
-        if not props.get("source_attribution"):
-            raise ValueError(f"{props.get('street_id')}: source_attribution is required")
-        ready.append((feature, _validated_geometries(feature)))
-
-    if not ready:
-        raise ValueError(
-            "No map-ready street geometries found. Add only validated centerlines "
-            "to the GeoJSON; no empty KML was written."
-        )
+        if review_candidates:
+            if props.get("map_status") != "review_required" or props.get("geometry_status") != "candidate_clipped_to_unverified_relation":
+                continue
+            if not props.get("candidate_id") or not props.get("osm_way_id") or not props.get("name"):
+                raise ValueError("Review candidate requires candidate_id, osm_way_id and name")
+            if not props.get("warning") or not props.get("source_attribution"):
+                raise ValueError("Review candidate requires warning and source_attribution")
+        else:
+            if props.get("map_status") != "ready" or props.get("geometry_status") != "validated":
+                continue
+            if not props.get("street_id") or not props.get("name"):
+                raise ValueError("Map-ready feature requires street_id and name")
+            if not props.get("source_attribution"):
+                raise ValueError(f"{props.get('street_id')}: source_attribution is required")
+        selected.append((feature, _validated_geometries(feature)))
+    if not selected:
+        raise ValueError("No eligible street geometries found. The exporter never writes an empty KML.")
 
     kml = ET.Element(qname("kml"))
     document = ET.SubElement(kml, qname("Document"))
-    _add_text(document, "name", "StreetFinder — Poto-Poto")
+    if review_candidates:
+        _add_text(document, "name", "StreetFinder — candidats OSM Poto-Poto (REVUE PROVISOIRE)")
+        style_color, style_width = "ff0080ff", "4"
+    else:
+        _add_text(document, "name", "StreetFinder — Poto-Poto")
+        style_color, style_width = "ff00a5ff", "5"
     style = ET.SubElement(document, qname("Style"), {"id": "street-line"})
     line_style = ET.SubElement(style, qname("LineStyle"))
-    _add_text(line_style, "color", "ff00a5ff")
-    _add_text(line_style, "width", "5")
+    _add_text(line_style, "color", style_color)
+    _add_text(line_style, "width", style_width)
 
-    for feature, parts in ready:
+    for feature, parts in selected:
         props = feature["properties"]
         placemark = ET.SubElement(document, qname("Placemark"))
-        _add_text(placemark, "name", str(props["name"]))
-        description = (
-            f"StreetFinder ID: {props['street_id']}\n"
-            f"Arrondissement: Poto-Poto\n"
-            f"Localité: {props.get('locality', 'Non précisée')}\n"
-            f"Source: {props['source_attribution']}"
-        )
+        if review_candidates:
+            label = f"À VÉRIFIER — {props['name']} (OSM {props['osm_way_id']})"
+            description = (
+                f"Identifiant candidat: {props['candidate_id']}\n"
+                f"Way OSM: {props['osm_way_id']}\n"
+                "Statut: REVUE REQUISE — ne pas considérer comme rue confirmée à Poto-Poto.\n"
+                f"Avertissement: {props['warning']}\n"
+                f"Attribution: {props['source_attribution']}"
+            )
+        else:
+            label = str(props["name"])
+            description = (
+                f"StreetFinder ID: {props['street_id']}\n"
+                f"Arrondissement: Poto-Poto\n"
+                f"Localité: {props.get('locality', 'Non précisée')}\n"
+                f"Source: {props['source_attribution']}"
+            )
+        _add_text(placemark, "name", label)
         _add_text(placemark, "description", description)
         _add_text(placemark, "styleUrl", "#street-line")
         if len(parts) == 1:
@@ -121,33 +137,30 @@ def export_geojson_to_kml(input_path: Path, output_path: Path) -> int:
             multi = ET.SubElement(placemark, qname("MultiGeometry"))
             for part in parts:
                 _add_line(multi, part)
-
     output_path.parent.mkdir(parents=True, exist_ok=True)
     ET.ElementTree(kml).write(output_path, encoding="utf-8", xml_declaration=True)
-    return len(ready)
+    return len(selected)
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--input",
-        type=Path,
-        default=Path("data/map/poto_poto_streets.geojson"),
-        help="GeoJSON containing validated Poto-Poto street centerlines",
-    )
-    parser.add_argument(
-        "--output",
-        type=Path,
-        default=Path("data/exports/poto-poto-streetfinder.kml"),
-        help="KML file to import into Organic Maps",
-    )
+    parser.add_argument("--review-candidates", action="store_true")
+    parser.add_argument("--input", type=Path)
+    parser.add_argument("--output", type=Path)
     args = parser.parse_args()
+    if args.review_candidates:
+        input_path = args.input or Path("data/map/poto_poto_osm_way_candidates_review.geojson")
+        output_path = args.output or Path("data/exports/poto-poto-osm-candidates-review.kml")
+    else:
+        input_path = args.input or Path("data/map/poto_poto_streets.geojson")
+        output_path = args.output or Path("data/exports/poto-poto-streetfinder.kml")
     try:
-        count = export_geojson_to_kml(args.input, args.output)
+        count = export_geojson_to_kml(input_path, output_path, args.review_candidates)
     except (OSError, json.JSONDecodeError, ValueError) as error:
         print(f"Export failed: {error}", file=sys.stderr)
         return 2
-    print(f"Exported {count} validated street geometries to {args.output}")
+    label = "review candidates" if args.review_candidates else "validated streets"
+    print(f"Exported {count} {label} to {output_path}")
     return 0
 
 
