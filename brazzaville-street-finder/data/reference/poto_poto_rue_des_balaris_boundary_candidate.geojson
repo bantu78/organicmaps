@@ -1,0 +1,130 @@
+{
+  "type": "FeatureCollection",
+  "name": "Poto-Poto — Rue des Balaris boundary segment candidate",
+  "metadata": {
+    "legal_component_id": 7,
+    "legal_description": "Rue des Balaris",
+    "official_source": "Loi n°11-2011 du 17 mai 2011, article 2, Journal officiel n°21 du 26 mai 2011",
+    "official_area_km2": 9.32,
+    "official_area_status": "validated_by_law",
+    "osm_way_id": 331592700,
+    "osm_name": "Rue des Balaris",
+    "start_culvert_crossing_node_id": 3431715803,
+    "end_junction_node_id": 435983986,
+    "approximate_length_m": 395,
+    "connected_roads_at_end": [
+      23500530,
+      23500533,
+      37368717,
+      331592701
+    ],
+    "boundary_status": "candidate_geometry_not_legally_validated",
+    "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
+    "warning": "Candidate follows named Rue des Balaris from the Rue Madoukou crossing bridge node to the next multi-road junction. The subsequent unnamed street to Gare PV roundabout is a separate legal component and still requires tracing."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "POTO-POTO-C07-RUE-DES-BALARIS",
+      "properties": {
+        "feature_role": "legal_boundary_road_segment_candidate",
+        "component_id": 7,
+        "osm_way_id": 331592700,
+        "name": "Rue des Balaris",
+        "from_node_id": 3431715803,
+        "to_node_id": 435983986,
+        "approximate_length_m": 395,
+        "geometry_status": "named_osm_way",
+        "map_status": "review_required",
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2899355,
+            -4.2594856
+          ],
+          [
+            15.2899271,
+            -4.259556
+          ],
+          [
+            15.2898869,
+            -4.2597995
+          ],
+          [
+            15.2898472,
+            -4.2600444
+          ],
+          [
+            15.2897533,
+            -4.2607814
+          ],
+          [
+            15.2897342,
+            -4.2609907
+          ],
+          [
+            15.2896723,
+            -4.2613816
+          ],
+          [
+            15.2896336,
+            -4.2618633
+          ],
+          [
+            15.2896268,
+            -4.2619903
+          ],
+          [
+            15.2896021,
+            -4.2621047
+          ],
+          [
+            15.289557,
+            -4.2622844
+          ],
+          [
+            15.2894899,
+            -4.2624542
+          ],
+          [
+            15.2894135,
+            -4.2626374
+          ],
+          [
+            15.2893116,
+            -4.2628207
+          ],
+          [
+            15.2892405,
+            -4.262933
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RUE-DES-BALARIS-END-JUNCTION-435983986",
+      "properties": {
+        "feature_role": "transition_to_unnamed_road_candidate",
+        "node_id": 435983986,
+        "connected_ways": [
+          23500530,
+          23500533,
+          37368717,
+          331592701
+        ],
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2892405,
+          -4.262933
+        ]
+      }
+    }
+  ]
+}
