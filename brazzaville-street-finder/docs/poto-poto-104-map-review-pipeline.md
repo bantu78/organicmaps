@@ -10,7 +10,7 @@ Après la collecte OSM communale et la génération des candidats :
 python -m src.build_poto_poto_osm_candidates --roads data/collection_runs/<run>/roads/brazzaville_roads.geojson
 python -m src.link_poto_poto_inventory
 python -m src.build_poto_poto_104_map_review
-python -m src.export_organicmaps_kml --review-candidates
+python -m src.export_organicmaps_kml --review-candidates \\\n  --input data/map/poto_poto_104_map_review.geojson \\\n  --output data/exports/poto-poto-104-review.kml
 ```
 
 Le script `build_poto_poto_104_map_review.py` produit :
