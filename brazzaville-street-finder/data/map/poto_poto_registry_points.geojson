@@ -1,0 +1,2611 @@
+{
+  "type": "FeatureCollection",
+  "name": "StreetFinder — Poto-Poto — points du registre viaire géoréférencé",
+  "metadata": {
+    "schema_version": "1.0",
+    "locality": "Poto-Poto, arrondissement 3, Brazzaville",
+    "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+    "coordinate_reference_system": "WGS84 (EPSG:4326)",
+    "geometry_type": "Point",
+    "feature_count": 108,
+    "registry_rows": 107,
+    "supplementary_entries": 1,
+    "purpose": "Afficher les noms des voies et les coordonnées de repère du registre sous forme de marqueurs ponctuels. Aucune géométrie linéaire n'est créée.",
+    "coordinate_warning": "Le document source précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille urbaine. Cette couche conserve les coordonnées telles que publiées. Ne pas interpréter les points comme des tracés ou axes complets de rue.",
+    "duplicate_registry_numbers": "Les numéros 014, 058 et 066 comportent chacun deux points distincts dans le registre; chaque point possède un record_id propre."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "PPT-001-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.279,
+          -4.269
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-001-01",
+        "registry_number": 1,
+        "name": "Avenue Albert 1er",
+        "display_label": "Avenue Albert 1er",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "001",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-002-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.282,
+          -4.258
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-002-01",
+        "registry_number": 2,
+        "name": "Avenue Albert Bassandza",
+        "display_label": "Avenue Albert Bassandza",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "002",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-003-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.281,
+          -4.264
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-003-01",
+        "registry_number": 3,
+        "name": "Avenue Alfassa",
+        "display_label": "Avenue Alfassa",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "003",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-004-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.283478,
+          -4.273791
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-004-01",
+        "registry_number": 4,
+        "name": "Avenue Alphonse Fondère",
+        "display_label": "Avenue Alphonse Fondère",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "004",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-005-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2838,
+          -4.276
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-005-01",
+        "registry_number": 5,
+        "name": "Avenue Amilcar Cabral",
+        "display_label": "Avenue Amilcar Cabral",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "005",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-006-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2845,
+          -4.2565
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-006-01",
+        "registry_number": 6,
+        "name": "Avenue Auxence Ickonga",
+        "display_label": "Avenue Auxence Ickonga",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "006",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-007-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.283,
+          -4.255
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-007-01",
+        "registry_number": 7,
+        "name": "Avenue Blanche Mountou Gomès",
+        "display_label": "Avenue Blanche Mountou Gomès",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "007",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-008-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.277,
+          -4.271
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-008-01",
+        "registry_number": 8,
+        "name": "Avenue de France",
+        "display_label": "Avenue de France",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "008",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-009-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.284,
+          -4.262
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-009-01",
+        "registry_number": 9,
+        "name": "Avenue de l'Amitié",
+        "display_label": "Avenue de l'Amitié",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "009",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-010-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.276,
+          -4.268
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-010-01",
+        "registry_number": 10,
+        "name": "Avenue de l'Indépendance",
+        "display_label": "Avenue de l'Indépendance",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "010",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-011-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2855,
+          -4.2605
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-011-01",
+        "registry_number": 11,
+        "name": "Avenue de la 2ème Division Blindée",
+        "display_label": "Avenue de la 2ème Division Blindée",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "011",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-012-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.278,
+          -4.266
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-012-01",
+        "registry_number": 12,
+        "name": "Avenue de la Libération de Paris",
+        "display_label": "Avenue de la Libération de Paris",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "012",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-013-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2795,
+          -4.257
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-013-01",
+        "registry_number": 13,
+        "name": "Avenue de la Morgue",
+        "display_label": "Avenue de la Morgue",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "013",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-014-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.28358,
+          -4.2659
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-014-01",
+        "registry_number": 14,
+        "name": "Avenue de la Paix",
+        "display_label": "Avenue de la Paix",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "014",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-014-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2762,
+          -4.2592
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-014-02",
+        "registry_number": 14,
+        "name": "Avenue de la Paix",
+        "display_label": "Avenue de la Paix",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "014",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-015-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2815,
+          -4.2545
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-015-01",
+        "registry_number": 15,
+        "name": "Avenue des Anciens Enfants de Troupe",
+        "display_label": "Avenue des Anciens Enfants de Troupe",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "015",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-016-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2865,
+          -4.2615
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-016-01",
+        "registry_number": 16,
+        "name": "Avenue des Bornous",
+        "display_label": "Avenue des Bornous",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "016",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-017-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.285,
+          -4.2535
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-017-01",
+        "registry_number": 17,
+        "name": "Avenue du Camp",
+        "display_label": "Avenue du Camp",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "017",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-018-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2795,
+          -4.263
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-018-01",
+        "registry_number": 18,
+        "name": "Avenue du Cardinal Émile Biayenda",
+        "display_label": "Avenue du Cardinal Émile Biayenda",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "018",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-019-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2755,
+          -4.265
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-019-01",
+        "registry_number": 19,
+        "name": "Avenue du Chaillu",
+        "display_label": "Avenue du Chaillu",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "019",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-020-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.286,
+          -4.2725
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-020-01",
+        "registry_number": 20,
+        "name": "Avenue du Port",
+        "display_label": "Avenue du Port",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "020",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-021-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2825,
+          -4.2705
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-021-01",
+        "registry_number": 21,
+        "name": "Avenue du Sergent Malamine",
+        "display_label": "Avenue du Sergent Malamine",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "021",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-022-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2845,
+          -4.2746
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-022-01",
+        "registry_number": 22,
+        "name": "Avenue Félix Éboué",
+        "display_label": "Avenue Félix Éboué",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "022",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-023-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.287,
+          -4.259
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-023-01",
+        "registry_number": 23,
+        "name": "Avenue Loutassi",
+        "display_label": "Avenue Loutassi",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "023",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-024-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2743,
+          -4.2715
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-024-01",
+        "registry_number": 24,
+        "name": "Avenue Monseigneur Augouard",
+        "display_label": "Avenue Monseigneur Augouard",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "024",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-025-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2805,
+          -4.267
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-025-01",
+        "registry_number": 25,
+        "name": "Avenue Nelson Mandela",
+        "display_label": "Avenue Nelson Mandela",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "025",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-026-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2745,
+          -4.2685
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-026-01",
+        "registry_number": 26,
+        "name": "Avenue Orsi",
+        "display_label": "Avenue Orsi",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "026",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-027-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.281,
+          -4.2695
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-027-01",
+        "registry_number": 27,
+        "name": "Avenue Paul Doumer",
+        "display_label": "Avenue Paul Doumer",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "027",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-028-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.286,
+          -4.251
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-028-01",
+        "registry_number": 28,
+        "name": "Boulevard Alfred Raoul",
+        "display_label": "Boulevard Alfred Raoul",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "028",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-029-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.289,
+          -4.248
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-029-01",
+        "registry_number": 29,
+        "name": "Boulevard Denis Sassou-Nguesso",
+        "display_label": "Boulevard Denis Sassou-Nguesso",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "029",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-030-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2875,
+          -4.2555
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-030-01",
+        "registry_number": 30,
+        "name": "Boulevard du Maréchal Lyautey",
+        "display_label": "Boulevard du Maréchal Lyautey",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "030",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-031-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.288,
+          -4.2665
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-031-01",
+        "registry_number": 31,
+        "name": "Route de la Corniche",
+        "display_label": "Route de la Corniche",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "031",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-032-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.284,
+          -4.244
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-032-01",
+        "registry_number": 32,
+        "name": "Route du Cimetière",
+        "display_label": "Route du Cimetière",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "032",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-033-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.272,
+          -4.2775
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-033-01",
+        "registry_number": 33,
+        "name": "Rue Bacongo",
+        "display_label": "Rue Bacongo",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "033",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-034-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.282,
+          -4.26
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-034-01",
+        "registry_number": 34,
+        "name": "Rue Bakotas",
+        "display_label": "Rue Bakotas",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "034",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-035-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.283,
+          -4.2625
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-035-01",
+        "registry_number": 35,
+        "name": "Rue Bangala",
+        "display_label": "Rue Bangala",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "035",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-036-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2815,
+          -4.2612
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-036-01",
+        "registry_number": 36,
+        "name": "Rue Batéké",
+        "display_label": "Rue Batéké",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "036",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-037-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2805,
+          -4.2585
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-037-01",
+        "registry_number": 37,
+        "name": "Rue Bayas",
+        "display_label": "Rue Bayas",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "037",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-038-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.276,
+          -4.274
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-038-01",
+        "registry_number": 38,
+        "name": "Rue Béhangle",
+        "display_label": "Rue Béhangle",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "038",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-039-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2775,
+          -4.2675
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-039-01",
+        "registry_number": 39,
+        "name": "Rue Colbert",
+        "display_label": "Rue Colbert",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "039",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-040-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2825,
+          -4.253
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-040-01",
+        "registry_number": 40,
+        "name": "Rue d'Impfondo",
+        "display_label": "Rue d'Impfondo",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "040",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-041-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2822,
+          -4.2635
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-041-01",
+        "registry_number": 41,
+        "name": "Rue de la Mfoa",
+        "display_label": "Rue de la Mfoa",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "041",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-042-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2798,
+          -4.2598
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-042-01",
+        "registry_number": 42,
+        "name": "Rue de la Musique Tambourinée",
+        "display_label": "Rue de la Musique Tambourinée",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "042",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-043-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2788,
+          -4.2648
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-043-01",
+        "registry_number": 43,
+        "name": "Rue de Maya-Maya",
+        "display_label": "Rue de Maya-Maya",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "043",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-044-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2768,
+          -4.2655
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-044-01",
+        "registry_number": 44,
+        "name": "Rue de Reims",
+        "display_label": "Rue de Reims",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "044",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-045-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2812,
+          -4.2575
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-045-01",
+        "registry_number": 45,
+        "name": "Rue des Balaris",
+        "display_label": "Rue des Balaris",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "045",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-046-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2785,
+          -4.2618
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-046-01",
+        "registry_number": 46,
+        "name": "Rue des Sénégalais",
+        "display_label": "Rue des Sénégalais",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "046",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-047-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2802,
+          -4.2642
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-047-01",
+        "registry_number": 47,
+        "name": "Rue du 18 Mars 1977",
+        "display_label": "Rue du 18 Mars 1977",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "047",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-048-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2792,
+          -4.2682
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-048-01",
+        "registry_number": 48,
+        "name": "Rue du Colonel Brisset",
+        "display_label": "Rue du Colonel Brisset",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "048",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-049-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2838,
+          -4.2525
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-049-01",
+        "registry_number": 49,
+        "name": "Rue Enyelle",
+        "display_label": "Rue Enyelle",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "049",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-050-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2752,
+          -4.2668
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-050-01",
+        "registry_number": 50,
+        "name": "Rue Gouverneur Général Bayardelle",
+        "display_label": "Rue Gouverneur Général Bayardelle",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "050",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-051-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2835,
+          -4.2582
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-051-01",
+        "registry_number": 51,
+        "name": "Rue Kouyous",
+        "display_label": "Rue Kouyous",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "051",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-052-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2833,
+          -4.2667
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-052-01",
+        "registry_number": 52,
+        "name": "Rue Likouala",
+        "display_label": "Rue Likouala",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "052",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-053-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2808,
+          -4.2568
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-053-01",
+        "registry_number": 53,
+        "name": "Rue Louingui",
+        "display_label": "Rue Louingui",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "053",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-054-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2784,
+          -4.2672
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-054-01",
+        "registry_number": 54,
+        "name": "Rue Louis Trichot",
+        "display_label": "Rue Louis Trichot",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "054",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-055-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2802,
+          -4.2608
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-055-01",
+        "registry_number": 55,
+        "name": "Rue Makoko",
+        "display_label": "Rue Makoko",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "055",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-056-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.283119,
+          -4.261012
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-056-01",
+        "registry_number": 56,
+        "name": "Rue Makoua",
+        "display_label": "Rue Makoua",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "056",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-057-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2828,
+          -4.2595
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-057-01",
+        "registry_number": 57,
+        "name": "Rue Massoukou Brazzaville",
+        "display_label": "Rue Massoukou Brazzaville",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "057",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-058-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2671,
+          -4.274
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-058-01",
+        "registry_number": 58,
+        "name": "Rue Mbakas",
+        "display_label": "Rue Mbakas",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "058",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-058-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2827,
+          -4.2645
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-058-02",
+        "registry_number": 58,
+        "name": "Rue Mbakas (bis)",
+        "display_label": "Rue Mbakas (bis)",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "058",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-059-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2818,
+          -4.2622
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-059-01",
+        "registry_number": 59,
+        "name": "Rue Mbetis",
+        "display_label": "Rue Mbetis",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "059",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-060-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2832,
+          -4.2638
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-060-01",
+        "registry_number": 60,
+        "name": "Rue Mbochi",
+        "display_label": "Rue Mbochi",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "060",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-061-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2842,
+          -4.2628
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-061-01",
+        "registry_number": 61,
+        "name": "Rue Mbokos",
+        "display_label": "Rue Mbokos",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "061",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-062-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2814,
+          -4.2652
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-062-01",
+        "registry_number": 62,
+        "name": "Rue Père Bressieux",
+        "display_label": "Rue Père Bressieux",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "062",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-063-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2822,
+          -4.2578
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-063-01",
+        "registry_number": 63,
+        "name": "Rue Yakomas",
+        "display_label": "Rue Yakomas",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "063",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-064-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2818,
+          -4.2562
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-064-01",
+        "registry_number": 64,
+        "name": "Rue Zandé",
+        "display_label": "Rue Zandé",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "064",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-065-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2804,
+          -4.2558
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-065-01",
+        "registry_number": 65,
+        "name": "Rue Yaoundé",
+        "display_label": "Rue Yaoundé",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "065",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-066-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2934,
+          -4.2465
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-066-01",
+        "registry_number": 66,
+        "name": "Rue Bandas",
+        "display_label": "Rue Bandas",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "066",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-066-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2836,
+          -4.2659
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-066-02",
+        "registry_number": 66,
+        "name": "Rue Bandas (bis)",
+        "display_label": "Rue Bandas (bis)",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "066",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-067-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2834,
+          -4.2656
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-067-01",
+        "registry_number": 67,
+        "name": "Rue Kassai",
+        "display_label": "Rue Kassai",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "067",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-068-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2792,
+          -4.2614
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-068-01",
+        "registry_number": 68,
+        "name": "Rue Dahomey",
+        "display_label": "Rue Dahomey",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "068",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-069-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2826,
+          -4.2632
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-069-01",
+        "registry_number": 69,
+        "name": "Rue Haoussa",
+        "display_label": "Rue Haoussa",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "069",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-070-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.281,
+          -4.2602
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-070-01",
+        "registry_number": 70,
+        "name": "Rue Banziris",
+        "display_label": "Rue Banziris",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "070",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-071-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2802,
+          -4.2542
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-071-01",
+        "registry_number": 71,
+        "name": "Rue Bangangoulou",
+        "display_label": "Rue Bangangoulou",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "071",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-072-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.279,
+          -4.2588
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-072-01",
+        "registry_number": 72,
+        "name": "Rue Bakoukouya",
+        "display_label": "Rue Bakoukouya",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "072",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-073-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2798,
+          -4.2662
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-073-01",
+        "registry_number": 73,
+        "name": "Rue Docteur Cureau",
+        "display_label": "Rue Docteur Cureau",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "073",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-074-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2808,
+          -4.2626
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-074-01",
+        "registry_number": 74,
+        "name": "Rue Mayama",
+        "display_label": "Rue Mayama",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "074",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-075-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2786,
+          -4.2572
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-075-01",
+        "registry_number": 75,
+        "name": "Rue de Kinkala",
+        "display_label": "Rue de Kinkala",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "075",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-076-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2824,
+          -4.2616
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-076-01",
+        "registry_number": 76,
+        "name": "Rue de la Mosquée",
+        "display_label": "Rue de la Mosquée",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "076",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-077-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2782,
+          -4.2606
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-077-01",
+        "registry_number": 77,
+        "name": "Rue Loangos",
+        "display_label": "Rue Loangos",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "077",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-078-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2792,
+          -4.2552
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-078-01",
+        "registry_number": 78,
+        "name": "Rue Minduoli",
+        "display_label": "Rue Minduoli",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "078",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-079-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2778,
+          -4.2636
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-079-01",
+        "registry_number": 79,
+        "name": "Rue Paul Kamba",
+        "display_label": "Rue Paul Kamba",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "079",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-080-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2816,
+          -4.2646
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-080-01",
+        "registry_number": 80,
+        "name": "Rue du 5-Février",
+        "display_label": "Rue du 5-Février",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "080",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-081-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2816,
+          -4.2592
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-081-01",
+        "registry_number": 81,
+        "name": "Rue des Martyrs",
+        "display_label": "Rue des Martyrs",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "081",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-082-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2953,
+          -4.229
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-082-01",
+        "registry_number": 82,
+        "name": "Avenue Marien Ngouabi",
+        "display_label": "Avenue Marien Ngouabi",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "082",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-083-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2768,
+          -4.2678
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-083-01",
+        "registry_number": 83,
+        "name": "Rue Charles Foucault",
+        "display_label": "Rue Charles Foucault",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "083",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-084-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.28,
+          -4.262
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-084-01",
+        "registry_number": 84,
+        "name": "Rue Campel",
+        "display_label": "Rue Campel",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "084",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-085-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2814,
+          -4.2538
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-085-01",
+        "registry_number": 85,
+        "name": "Rue Franceville",
+        "display_label": "Rue Franceville",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "085",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-086-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2842,
+          -4.2584
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-086-01",
+        "registry_number": 86,
+        "name": "Rue Nkouka Batéké",
+        "display_label": "Rue Nkouka Batéké",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "086",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-087-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2836,
+          -4.2576
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-087-01",
+        "registry_number": 87,
+        "name": "Rue Tsaba",
+        "display_label": "Rue Tsaba",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "087",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-088-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2828,
+          -4.2564
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-088-01",
+        "registry_number": 88,
+        "name": "Rue Bankoua",
+        "display_label": "Rue Bankoua",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "088",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-089-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2844,
+          -4.2548
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-089-01",
+        "registry_number": 89,
+        "name": "Rue Gamboma",
+        "display_label": "Rue Gamboma",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "089",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-090-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2856,
+          -4.2532
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-090-01",
+        "registry_number": 90,
+        "name": "Rue Boundji",
+        "display_label": "Rue Boundji",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "090",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-091-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2794,
+          -4.2644
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-091-01",
+        "registry_number": 91,
+        "name": "Rue Lastour",
+        "display_label": "Rue Lastour",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "091",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-092-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2848,
+          -4.2596
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-092-01",
+        "registry_number": 92,
+        "name": "Rue Moukoukoulou",
+        "display_label": "Rue Moukoukoulou",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "092",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-093-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2852,
+          -4.2604
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-093-01",
+        "registry_number": 93,
+        "name": "Rue Paul Karoba",
+        "display_label": "Rue Paul Karoba",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "093",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-094-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.279,
+          -4.2664
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-094-01",
+        "registry_number": 94,
+        "name": "Rue Lénine",
+        "display_label": "Rue Lénine",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "094",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-095-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2852,
+          -4.2688
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-095-01",
+        "registry_number": 95,
+        "name": "Rue de la Pointe Hollandaise",
+        "display_label": "Rue de la Pointe Hollandaise",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "095",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-096-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2805,
+          -4.252
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-096-01",
+        "registry_number": 96,
+        "name": "Avenue d'Ornano",
+        "display_label": "Avenue d'Ornano",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "096",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-097-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.284,
+          -4.257
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-097-01",
+        "registry_number": 97,
+        "name": "Rue Lékana",
+        "display_label": "Rue Lékana",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "097",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-098-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2814,
+          -4.258
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-098-01",
+        "registry_number": 98,
+        "name": "Rue Moundzombo",
+        "display_label": "Rue Moundzombo",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "098",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-099-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2826,
+          -4.261
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-099-01",
+        "registry_number": 99,
+        "name": "Rue du Dispensaire",
+        "display_label": "Rue du Dispensaire",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "099",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-100-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2836,
+          -4.2554
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-100-01",
+        "registry_number": 100,
+        "name": "Rue Ossélé",
+        "display_label": "Rue Ossélé",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "100",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-101-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2778,
+          -4.256
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-101-01",
+        "registry_number": 101,
+        "name": "Rue M'Vouti",
+        "display_label": "Rue M'Vouti",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "101",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-102-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2772,
+          -4.2574
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-102-01",
+        "registry_number": 102,
+        "name": "Rue Djoué",
+        "display_label": "Rue Djoué",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "102",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-103-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2832,
+          -4.2698
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-103-01",
+        "registry_number": 103,
+        "name": "Rue du CFCO",
+        "display_label": "Rue du CFCO",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "103",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-104-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2812,
+          -4.263
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-104-01",
+        "registry_number": 104,
+        "name": "Rue Bomitaba",
+        "display_label": "Rue Bomitaba",
+        "locality": "Poto-Poto",
+        "feature_role": "street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_cadastral_register",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "104",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PPT-105-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.278618,
+          -4.255925
+        ]
+      },
+      "properties": {
+        "record_id": "PPT-105-01",
+        "registry_number": 105,
+        "name": "Avenue Miadeka",
+        "display_label": "Avenue Miadeka",
+        "locality": "Poto-Poto",
+        "feature_role": "supplementary_street_reference_point",
+        "coordinate_reference_system": "WGS84 (EPSG:4326)",
+        "coordinate_status": "as_published_in_supplementary_section",
+        "source_document": "Registre Cadastral Poto-Poto Brazzaville.pdf",
+        "source_registry_number": "105",
+        "coordinate_precision_note": "Le registre précise que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille. La couche conserve les coordonnées publiées; le statut individuel doit être lu dans le PDF source."
+      }
+    }
+  ]
+}
