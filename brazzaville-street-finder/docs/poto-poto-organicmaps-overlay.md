@@ -129,3 +129,23 @@ La référence juridique primaire de la limite est le [Journal officiel de la R�
 La compatibilité de l'export KML groupé a été contrôlée dans le code du moteur Organic Maps : `libs/kml/serdes.hpp` déclare `MultiGeometry` comme géométrie multiple de traces, et `libs/kml/serdes.cpp` reconnaît les `LineString` enfants d'un `MultiGeometry` dans un même `Placemark`. Le parseur accumule les lignes dans la géométrie de la trace. Le regroupement de plusieurs tronçons sous un seul nom canonique est donc pris en charge par le parseur KML du moteur.
 
 Cette vérification du code ne remplace pas un test d'import sur un appareil Android. Le statut de ce travail reste : KML compatible au niveau du parseur source, import sur téléphone à tester, APK non reconstruit dans cette étape. Le KML de revue reste un overlay de traces/favoris et non une intégration des voies dans le graphe routable.
+
+
+## Références cadastrales riveraines de 2024 (à ne pas confondre avec Hydro Congo)
+
+Le Journal officiel n°10 du 7 mars 2024, décret n°2024-81/82, publie un plan cadastral de la section Q, domaine fluvial, centre-ville, arrondissement n°3 Poto-Poto, d'une superficie d'environ 98 091,16 m². Source officielle : https://www.sgg.cg/JO/2024/congo-jo-2024-10.pdf#page=4.
+
+Le Journal officiel n°51 du 19 décembre 2024 contient également un plan cadastral section R, bloc 20, parcelle 09, « Centre-Ville (entrée du Port) », arrondissement n°3 Poto-Poto, avec une superficie de 14 308,38 m². Source officielle : https://www.sgg.cg/JO/2024/congo-jo-2024-51.pdf#page=27.
+
+Ces références sont des objets cadastraux séparés. Le seul extrait publié ne permet pas de les identifier comme le dépôt Hydro Congo ni de les utiliser comme limite Est de ce dépôt. Ne pas convertir les coordonnées UTM sans confirmation du fuseau et de l'emprise exacte du plan.
+
+## Références hydrographiques et ferroviaires pour la reconstruction
+
+- Une carte scientifique du réseau hydrographique de Brazzaville représente notamment le ravin du Tchad, le fleuve Congo et plusieurs ravins : https://www.geoecotrop.be/uploads/publications/pub_101_03.pdf#page=5. Carte de contexte, pas géométrie cadastrale.
+- Le répertoire OSM WaterwayMap répertorie le ravin du Tchad dans le réseau hydrographique de Brazzaville : https://waterwaymap.org/river/region/CG-Brazzaville/. La présence dans ce répertoire est une piste de découverte ; la géométrie doit être récupérée et contrôlée.
+- Geofabrik publie un extrait OSM complet du Congo-Brazzaville au format PBF, comprenant les couches au-delà des routes, notamment voies ferrées et hydrographie via traitement géospatial : https://download.geofabrik.de/africa/congo-brazzaville/index.html. Les données restent OSM/ODbL, non une source officielle de limite administrative.
+- L'Overpass Afrique fournit une API de requête ciblée sur les objets OSM : https://ovp.dresel.systems/api-af/interpreter.
+
+Ces références servent à collecter des objets physiques distincts : hydrographie, ravins, rails, ouvrages de franchissement et réseau routier. Les jonctions légales (pont, ponceau, confluences, croisements) doivent être modélisées comme des nœuds de raccordement. Elles ne doivent pas être approximées par un simple contour polygonal.
+
+**Statut :** ces données servent à la découverte dans une emprise issue du polygone OSM provisoire non vérifié. Elles ne constituent pas encore la frontière légale de Poto-Poto.
