@@ -71,3 +71,14 @@ Two additional records help locate the legally described road-watercourse connec
 - A 2023 legal notice gives 43 Rue Lénine at the crossing with Madoukou de la Mfoa, in arrondissement 4 Moungali.
 
 These support the existence and corridor of the Rue Lénine–Madoukou connection, but neither provides surveyed centerline coordinates. The 2023 address is explicitly in Moungali, so it is a useful cross-arrondissement anchor, not a reason to extend the Poto-Poto polygon beyond the law. The source records and limitations are tracked in `data/evidence/poto_poto_rue_lenine_madoukou_evidence.csv`.
+
+### Official historical crosswalk: Rue Impfondo → Rue Lénine
+
+A decisive historical source is the **Délibération n°17-69 du 30 novembre 1969**, published in the Journal officiel of 15 April 1970, no. 8, Article 4(c)-(d). It defines Poto-Poto's northern boundary from the bridge on Madoukoutsékélé at the Rue Impfondo crossing, along Rue Impfondo to its crossing with the CFCO, then along the railway. It also states that Rue Impfondo formed Moungali's southern boundary.
+
+The 2011 Law 11-2011, Article 2, describes the same sequence in reverse: from Pont du Centenaire along CFCO to Rue Lénine, then along Rue Lénine to the bridge over Madoukou. This strongly supports the historical identity of the corridor as Rue Impfondo / Rue Lénine. OSM way 23500640 (Rue d'Impfondo, `old_name=Rue Lénine`) shares node 4551536266 with the CFCO mainline way 277878972 at the mapped railway crossing.
+
+This resolves the naming question to a strong historical route match; it does **not** complete the road geometry. The OSM road line remains fragmented and the continuation to the Madoukou bridge must still be reconstructed. Do not mark component 5 geometry as validated until the road-to-bridge trace is complete.
+
+Official source: https://www.sgg.cg/JO/1970/congo-jo-1970-08.pdf#page=19
+Current legal control: https://www.sgg.cg/JO/2011/congo-jo-2011-21.pdf#page=5
