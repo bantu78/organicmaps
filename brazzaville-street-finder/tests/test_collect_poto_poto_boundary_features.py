@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.collect_poto_poto_boundary_features import bbox_from_geojson, build_query, parse_elements
+from src.collect_poto_poto_boundary_features import bbox_from_geojson, build_query, parse_elements, write_outputs
 
 
 class BoundaryFeatureCollectorTests(unittest.TestCase):
