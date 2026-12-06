@@ -38,6 +38,10 @@ jobs:
         run: python -m compileall -q src tests
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
+      - name: Validate street registry
+        run: python -m src.validate_street_registry
+      - name: Validate evidence claims
+        run: python -m src.validate_claims
 
   collect-overture-data:
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[collect-overture]'))
@@ -76,6 +80,7 @@ jobs:
   collect-overpass-data:
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[collect-roads]'))
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     defaults:
       run:
         working-directory: brazzaville-street-finder
@@ -103,7 +108,7 @@ jobs:
           python -m src.build_review_inventory
           --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/roads/brazzaville_roads.geojson"
           --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/unnamed_roads_research_queue.csv"
-      - name: Build provisional Poto-Poto OSM road candidates
+      - name: Build and link Poto-Poto OSM candidates
         if: steps.collect.outcome == 'success'
         run: |
           python -m src.build_poto_poto_osm_candidates \
@@ -116,9 +121,20 @@ jobs:
             --candidates "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_osm_way_candidates_review.geojson" \
             --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_linked_review.geojson" \
             --crosswalk "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_crosswalk_review.csv"
+      - name: Build the unified 104-entry map review layer
+        if: steps.collect.outcome == 'success'
+        run: |
+          python -m src.build_poto_poto_104_map_review \
+            --inventory data/registry/poto_poto_inventory_street_id_crosswalk.csv \
+            --candidates "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_linked_review.geojson" \
+            --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" \
+            --csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.csv"
+      - name: Export the unified review layer for Organic Maps
+        if: steps.collect.outcome == 'success'
+        run: |
           python -m src.export_organicmaps_kml --review-candidates \
-            --input "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_linked_review.geojson" \
-            --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-osm-inventory-review.kml"
+            --input "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" \
+            --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-104-review.kml"
       - name: Collect railway, waterways and crossing features for boundary research
         if: steps.collect.outcome == 'success'
         run: |
