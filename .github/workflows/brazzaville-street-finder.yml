@@ -127,6 +127,16 @@ jobs:
             --candidates "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_linked_review.geojson" \
             --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" \
             --csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.csv"
+      - name: Screen original uncut Poto-Poto candidate way geometries
+        if: steps.collect.outcome == 'success'
+        run: |
+          python -m src.screen_poto_poto_original_ways \
+            --roads "data/collection_runs/ci-${GITHUB_RUN_ID}/roads/brazzaville_roads.geojson" \
+            --review "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" \
+            --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_original_way_geometry_review.geojson" \
+            --topology-csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_geometry_topology_review.csv" \
+            --summary-json "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_original_way_geometry_summary.json" \
+            --kml "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-original-way-geometry-review.kml"
       - name: Build candidate segment registry import queue
         if: steps.collect.outcome == 'success'
         run: |
