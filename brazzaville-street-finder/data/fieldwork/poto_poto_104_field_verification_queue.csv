@@ -77,7 +77,7 @@ entry_id,street_id,official_or_inventory_name,arrondissement,existing_geometry_s
 "PPT-076","","Rue de la Mosquée","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
 "PPT-077","","Rue Loangos","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
 "PPT-078","","Rue Minduoli","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
-"PPT-079","","Rue Paul Kamba","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
+"PPT-079","","Rue Paul Kamba","Poto-Poto / A3","missing","locality_and_endpoints_described_by_local_testimony","","","","","","","","Témoignage local utilisateur (2026-12-06): la rue se situe avant la rue Mongo; elle se termine au croisement de l’avenue Paul Doumer, près de l’institut désigné IGC, du mur de la gare et de la rue du 5-Février. Repères d’entreprises à vérifier: MG Store, 4 bis rue Paul Kamba; Le 357, 11 bis rue Paul Kamba au croisement avenue Orsy. Ne pas assimiler automatiquement IGC à ISGI/une autre fiche d’institut.","provisional_local_testimony_pending_independent_check"
 "PPT-080","","Rue du 5-Février","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
 "PPT-081","","Rue des Martyrs","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
 "PPT-082","","Avenue Marien Ngouabi","Poto-Poto / A3","missing","not_collected","","","","","","","","","pending_field_review"
