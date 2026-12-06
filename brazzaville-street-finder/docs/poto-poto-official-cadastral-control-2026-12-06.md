@@ -93,3 +93,46 @@ Décision :
 
 Preuve ajoutée au registre : `E-CAD-JO-2010-02-SP-BZV-AIRPORT` dans `data/registry/street_evidence.csv`, avec le statut `source_verified_context_only`. Cette preuve ne modifie aucun statut de géométrie routière.
 
+
+
+## Nouvelles pièces officielles repérées — 8 décembre 2026
+
+### JO n°23-2023, page imprimée 827 — section S, bloc 8
+
+Arrêté n°6577 du 27 mai 2023, acquisition foncière et extension d'une usine d'eau minérale, lieu-dit centre-ville, arrondissement 3 Poto-Poto. Le texte donne une emprise de 7 090,96 m² et huit sommets UTM (A-H). L'extrait cadastral annexé nomme notamment **Rue du Coup de lune** et **Rue Léon Jacobo**, ainsi que deux voies indiquées « Avenue non dénommée ».
+
+Coordonnées publiées (X,Y en mètres) :
+- A (532329,467 ; 9528526,319)
+- B (532443,053 ; 9528503,605)
+- C (532369,937 ; 9528462,629)
+- D (532364,094 ; 9528464,187)
+- E (532329,467 ; 9528526,319)
+- F (532331,042 ; 9528533,269)
+- G (532338,961 ; 9528537,276)
+- H (532338,353 ; 9528538,445)
+
+Le document dit UTM mais ne précise pas la zone, l'hémisphère ni le datum dans le tableau. E est identique à A dans la transcription officielle; conserver cette répétition sans correction supposée. Ces sommets délimitent une propriété, pas les axes des rues. **Utilisation immédiate autorisée :** preuve officielle de noms de voies et de repères de voisinage; coordonnées conservées en table de contrôle cadastrale brute, sans transformation ni import comme géométrie routière.
+
+Source : https://www.sgg.cg/JO/2023/congo-jo-2023-23.pdf#page=12
+
+### JO n°10-2024, page imprimée 252 — section Q, bloc 16
+
+Décret n°2024-81 du 23 février 2024, parcelle 1 ter située au centre-ville, arrondissement 3 Poto-Poto. L'article 2 publie treize sommets UTM pour une emprise de 98 091,16 m². Le système reste incomplet (zone, hémisphère et datum non indiqués). Le plan de situation est schématique et concerne une grande propriété; les coordonnées ne décrivent pas des axes de rues.
+
+Source : https://www.sgg.cg/JO/2024/congo-jo-2024-10.pdf#page=4
+
+### JO n°31-2025, pages imprimées 988-990 — Camps CFCO, section P1, bloc 74
+
+Le décret n°2025-311 indique explicitement « UTM Zone 33S » pour le site Camps CFCO à Poto-Poto, mais les valeurs publiées dans le tableau sont incompatibles avec la superficie annoncée de 1 000,60 m² et le plan compact. Le décret n°2025-310 de déclassement présente en outre une transcription différente/incohérente du tableau. Cette mention de zone 33S est donc un **indice documentaire localisé à cette opération**, pas une autorisation de convertir les autres plans cadastraux. Les coordonnées restent en quarantaine et aucune correction n'est supposée.
+
+Sources :
+- https://sgg.cg/JO/2025/congo-jo-2025-31.pdf#page=4
+- https://www.sgg.cg/JO/2025/congo-jo-2025-31.pdf#page=6
+
+## Conséquence opérationnelle pour StreetFinder
+
+1. Les documents officiels fournissent désormais plusieurs contrôles cadastraux bruts à Poto-Poto, ainsi que deux libellés supplémentaires visibles sur plan : Rue du Coup de lune et Rue Léon Jacobo.
+2. Aucune de ces coordonnées de sommets parcellaires ne doit être transformée en points de commerces, points de rue ou lignes d'axe.
+3. La seule mention explicite « UTM Zone 33S » retrouvée concerne le dossier Camps CFCO 2025, dont les coordonnées sont incohérentes avec le plan et la superficie. Elle ne permet pas de résoudre le CRS des plans 2023/2024.
+4. Pour produire des coordonnées WGS84 utilisables sur la carte, il faut obtenir auprès de la Direction départementale des Affaires foncières, du Cadastre et de la Topographie de Brazzaville la fiche de levé ou les métadonnées de référence des plans concernés, ou des points de contrôle indépendants issus d'un levé officiel documenté.
+5. Les sommets cadastraux peuvent dès maintenant être conservés dans un registre de contrôle séparé en coordonnées brutes (X,Y, unité, document, page, parcelle, CRS déclaré/incomplet, état de confiance). Ils ne sont pas exportés en GeoJSON WGS84 tant que le CRS n'est pas résolu.
