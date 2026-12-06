@@ -1,1 +1,1 @@
-segment_id,street_id,sequence,osm_way_id,geometry_status,review_status,notes
+segment_id,street_id,sequence,osm_way_id,geometry_status,review_status,geometry_source,geometry_evidence_id,geometry_reviewed_by,geometry_reviewed_on,notes
