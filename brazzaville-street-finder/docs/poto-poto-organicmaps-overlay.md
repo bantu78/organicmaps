@@ -140,3 +140,15 @@ Cette parcelle est une référence cadastrale officielle du secteur riverain du 
 Le Journal officiel n°51 du 19 décembre 2024 contient également un plan cadastral section R, bloc 20, parcelle 09, « Centre-Ville (entrée du Port) », arrondissement n°3 Poto-Poto, avec une superficie de 14 308,38 m². Cette référence confirme l'existence de documents cadastraux géoréférencés supplémentaires dans le secteur du port, mais aucune relation au dépôt Hydro Congo n'est établie par le seul extrait : https://www.sgg.cg/JO/2024/congo-jo-2024-51.pdf#page=27.
 
 **Décision de données :** conserver ces références comme objets cadastraux séparés. Ne pas les fusionner avec la limite administrative de Poto-Poto, ni avec le dépôt Hydro Congo, sans correspondance parcellaire explicite.
+
+
+## Références hydrographiques et ferroviaires pour la reconstruction
+
+La loi de 2011 reste la source qui fixe le tracé administratif. Pour retrouver les objets physiques mentionnés par cette loi, les références secondaires suivantes servent uniquement à la découverte et à la comparaison :
+
+- Une carte scientifique du réseau hydrographique de Brazzaville représente notamment le ravin du Tchad, la rivière Madoukou et le fleuve Congo : https://www.geoecotrop.be/uploads/publications/pub_101_03.pdf. Elle peut aider à reconnaître les cours d'eau, mais sa carte générale ne fournit pas à elle seule une géométrie cadastrale ou une limite d'arrondissement.
+- Une carte historique des réseaux hydrologiques et ravins de Brazzaville (document IRD sur la situation 1970–1972) mentionne le ravin du Tchad : https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/b_fdi_04-05/05677.pdf. Elle constitue un repère historique, pas un tracé actuel.
+- Le répertoire WaterwayMap basé sur OSM répertorie Madoukou parmi les cours d'eau de Brazzaville et référence le ravin du Tchad comme affluent dans le réseau local : https://waterwaymap.org/river/region/CG-Brazzaville/. Les géométries doivent être récupérées et contrôlées dans OSM avant toute intégration.
+- Un jeu de données ferroviaires dérivé d'OSM, publié en novembre 2026, annonce 265 lignes ferroviaires et 79 gares/haltes pour le Congo : https://gisgeeks.com/datasets/congo-osm-railways. Il constitue une piste pour extraire la ligne Congo-Océan, sous réserve de contrôler la géométrie locale et la licence ODbL.
+
+Ces références ne remplacent pas le texte légal et ne valident pas le périmètre. Elles servent à identifier les couches à collecter : hydrographie, ravins, rails, ouvrages de franchissement et réseau routier. Les jonctions légales (pont, ponceau, confluences, croisements) doivent être modélisées comme des nœuds de raccordement, et non approximées par un simple contour polygonal.
