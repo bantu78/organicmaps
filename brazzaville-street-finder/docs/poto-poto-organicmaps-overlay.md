@@ -102,3 +102,12 @@ Le premier croisement du réseau routier communal extrait le 3 décembre 2026 av
 2. Comparer les 174 segments candidats avec cette limite légale reconstruite, puis confirmer individuellement les segments et leurs noms.
 3. Rapprocher ces voies des 104 entrées de l'inventaire de travail, résoudre les alias et les homonymes, puis relier uniquement les tronçons géométriquement vérifiés aux identités stables de `streets.csv`.
 4. Ajouter les tronçons acceptés à `street_segments.csv` et aux géométries prêtes à afficher. Les adresses officielles restent des ancrages, pas des lignes de rue.
+
+
+## Reconstitution de la frontière légale — inventaire de composants
+
+Le fichier `data/registry/poto_poto_legal_boundary_components.csv` décompose l'article 2 de la loi n° 11-2011 en **18 éléments ordonnés**, du rond-point de la Patte-d'Oie au retour à ce même rond-point. Il enregistre pour chaque élément son type (route, pont, chemin de fer, cours d'eau, rond-point ou limite foncière), les identifiants OSM éventuellement repérés dans la collecte routière du 3 décembre 2026 et les géométries supplémentaires à obtenir.
+
+Le collecteur initial ne télécharge que les objets `highway`. Une absence dans ce seul extrait ne signifie donc pas qu'un élément n'existe pas dans OSM : il faut aussi collecter les chemins de fer, cours d'eau, ruisseaux, ponts, passages à niveau et limites cadastrales. Les identifiants proposés dans le CSV restent des candidats spatiaux, pas des segments de frontière déjà approuvés.
+
+La reconstruction de la frontière suivra l'ordre légal et les points de connexion décrits dans la loi. Elle ne sera acceptée qu'après contrôle de la continuité géométrique, des intersections et de la superficie résultante par rapport aux 9,32 km² légaux. Le polygone de la relation OSM 16357198 ne sert qu'à repérer les éléments à examiner.
