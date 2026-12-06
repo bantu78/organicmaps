@@ -55,3 +55,11 @@ Sources:
 - Overpass endpoint used: https://ovp.dresel.systems/api-af/interpreter
 
 Attribution: © OpenStreetMap contributors, ODbL 1.0.
+
+### Rue Lénine identity caveat added 2026-12-06
+
+The railway crossing at node 4551536266 is topologically shared by CFCO way 277878972 and way 23500640. However, way 23500640 is named **Rue d'Impfondo** and only carries **old_name=Rue Lénine**. OpenAlfa maintains separate street pages for Rue Lénine and Rue d'Impfondo, and lists Rue d'Impfondo as adjacent to Rue Lénine. This means the old-name tag is an unresolved identity conflict, not proof that way 23500640 is the legal Rue Lénine named in the 2011 law.
+
+Local business/address references do independently place Rue Lénine near Pont Madoukou M'foa (including 40 Rue Lénine, Poto-Poto), but they do not identify the precise road centerline or bridge crossing. The evidence is catalogued in `data/evidence/poto_poto_rue_lenine_madoukou_evidence.csv`.
+
+**Decision:** retain the 723 m railway geometry as a candidate from the Pont du Centenaire bridge complex to a mapped road crossing, but do not label that endpoint as the legally confirmed Rue Lénine crossing until the road identity is resolved.
