@@ -40,7 +40,7 @@ The same CFCO track intersects both mapped Pont du Centenaire bridge ways:
 - way **422526963** at approximately [15.2647073, -4.2614225];
 - way **422527000** at approximately [15.2644677, -4.2614956].
 
-The candidate rail segment from the first bridge intersection to node 4551536266 is approximately **695 m** along the track. The second bridge-way intersection is about 28 m farther along the same track, so the exact bridge-side legal endpoint remains a review item rather than an arbitrary choice.
+The candidate rail segment from node 4551536266 to the farther bridge-span intersection is approximately **723 m** along the track. The first span intersects the track at about 695 m and the second at about 723 m; both are retained as the Pont du Centenaire bridge-complex envelope. The exact legal bridge-side endpoint remains a review item rather than an arbitrary choice.
 
 The candidate segment and both bridge intersections are stored in:
 `data/reference/poto_poto_railway_legal_segment_candidate.geojson`.
