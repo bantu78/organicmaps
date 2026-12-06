@@ -30,3 +30,10 @@ Ne pas bloquer le projet lorsqu'un document officiel confirme le nom et l'adress
 - Si aucune source supplémentaire ne résout le tracé, basculer vers la méthode visuelle/terrain.
 - Ne jamais inventer un axe, prolonger une rue à travers un bloc ou fusionner des segments uniquement pour obtenir une ligne continue.
 - Les géométries provisoires restent séparées de l'export de production.
+
+## Préparation de la vérification terrain
+- Une file de contrôle a été créée pour les 104 entrées de l'inventaire Poto-Poto : `data/fieldwork/poto_poto_104_field_verification_queue.csv`. Une ligne supplémentaire prioritaire couvre Rue Mongo (`ST-BZV-0881`).
+- Le fichier `data/fieldwork/rue_mongo_field_reference.geojson` contient uniquement un point de repère de navigation approximatif pour la Basilique Sainte-Anne (15.28453 E, -4.26846 N), issu d'une source secondaire. Ce point n'est ni la grotte mariale, ni l'entrée de Rue Mongo, ni un axe routier. Il ne doit jamais être importé comme géométrie de rue.
+- Lors du passage sur place, enregistrer une trace GPS en ligne le long de l'axe praticable, de l'entrée réellement identifiée jusqu'à la jonction terminale; ajouter un waypoint à chaque intersection, changement de direction ou doute de nom. Noter précision GPS, date/heure, sens de parcours, nom observé sur panneau/adresse, et références photo/vidéo.
+- Pour chaque rue, conserver la trace brute GPX/GeoJSON et une ligne médiane nettoyée distincte. Ne pas lisser au point de déplacer les intersections; conserver les points de contrôle. Après terrain, comparer la trace avec l'imagerie et le réseau candidat, puis passer de `not_collected` à `field_trace_captured`; validation uniquement après revue.
+- Atlas de référence : Roland Devauges, *Atlas de Poto-Poto*, ORSTOM, 1959, cartes 43 « Rues importantes » et 44 « Rues et Quartiers de Poto-Poto (dépliant) ». Notice de l'ouvrage : https://crevilles.org/index.php/items/show/21944 ; PDF IRD : https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_6/b_fdi_37-38/02025.pdf#page=59. La planche 44 doit être comparée à la voirie actuelle, sans supposer que le réseau de 1959 est inchangé.
