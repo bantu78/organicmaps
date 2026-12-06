@@ -1,0 +1,156 @@
+{
+  "type": "FeatureCollection",
+  "name": "Poto-Poto railway reference candidate from Congo Forest Atlas",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "source_name": "Atlas interactif du Congo / Forest Atlas",
+    "source_layer": "Réseau ferré (MapServer layer 36)",
+    "source_url": "https://gis.forest-atlas.org/server/rest/services/cog/Paysage_CARPE_fr/MapServer/36",
+    "query_url": "https://gis.forest-atlas.org/server/rest/services/cog/Paysage_CARPE_fr/MapServer/36/query",
+    "retrieved_at_utc": "2026-12-06",
+    "query_bbox_wgs84": [
+      15.25,
+      -4.3,
+      15.32,
+      -4.23
+    ],
+    "query_method": "ArcGIS REST query; geometryType=esriGeometryEnvelope; spatialRel=esriSpatialRelIntersects; returnGeometry=true; outSR=4326",
+    "producer": "Ministère de l'Economie Forestière du Développement Durable et de l'Environnement (MEFDDE), WRI, CNIAF",
+    "original_dataset_note": "Atlas Interactif du Congo Version 1.0; positional accuracy depends on the spatial resolution of satellite imagery used.",
+    "attribution": "Forest Atlas / MEFDDE, WRI, CNIAF",
+    "usage_status": "reference_candidate_only",
+    "warning": "This is one generalized railway polyline intersecting a broad Poto-Poto discovery bbox. It is NOT the surveyed railway boundary segment between Pont du Centenaire and Rue Lénine. Do not use it as a legal boundary without endpoint and alignment validation against the 2011 law and higher-resolution data."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "arcgis_railway_objectid_4",
+      "properties": {
+        "objectid": 4,
+        "type_": 3210100,
+        "desc_type": "Voie",
+        "long_km": 34,
+        "shape_Length_m": 33734.72300273473,
+        "globalid": "{8660A250-AA5D-41E3-8486-45F3F581A013}",
+        "created_user": "WCS",
+        "created_date_epoch_ms": 1446479627000,
+        "last_edited_user": "JMANGOUENDE",
+        "last_edited_date_epoch_ms": 1467728850000
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.277315134851143,
+            -4.2641043659013365
+          ],
+          [
+            15.267469401707832,
+            -4.266457080713559
+          ],
+          [
+            15.25649070344671,
+            -4.271576404223856
+          ],
+          [
+            15.235150332743697,
+            -4.268465518914392
+          ],
+          [
+            15.224168773348387,
+            -4.272894859247299
+          ],
+          [
+            15.220951076272657,
+            -4.271530627823055
+          ],
+          [
+            15.206177707401835,
+            -4.253427504725839
+          ],
+          [
+            15.197905536073721,
+            -4.250248432234065
+          ],
+          [
+            15.19007205611628,
+            -4.243155478586419
+          ],
+          [
+            15.179980274416678,
+            -4.242516518315471
+          ],
+          [
+            15.17558288186203,
+            -4.234945296712256
+          ],
+          [
+            15.173516269821661,
+            -4.234265804382722
+          ],
+          [
+            15.170481678146901,
+            -4.235371112604671
+          ],
+          [
+            15.167108532102807,
+            -4.236599445109942
+          ],
+          [
+            15.16342925637955,
+            -4.234547137668713
+          ],
+          [
+            15.150824542775482,
+            -4.235531806947641
+          ],
+          [
+            15.147600170318857,
+            -4.232786654669106
+          ],
+          [
+            15.127894398361356,
+            -4.235187529843674
+          ],
+          [
+            15.114818568696412,
+            -4.233872890272073
+          ],
+          [
+            15.094378468011568,
+            -4.227302074201359
+          ],
+          [
+            15.066872593000987,
+            -4.228819847267176
+          ],
+          [
+            15.048978802023292,
+            -4.226838112126239
+          ],
+          [
+            15.047606464628355,
+            -4.226480006951755
+          ],
+          [
+            15.033366200064581,
+            -4.222773074561835
+          ],
+          [
+            15.011530872911392,
+            -4.212295054930389
+          ],
+          [
+            14.999999997313111,
+            -4.210513115036793
+          ]
+        ]
+      }
+    }
+  ]
+}
