@@ -47,7 +47,13 @@ jobs:
       - name: Initialize submodules
         run: git submodule update --depth 1 --init --recursive --jobs=$(($(nproc) * 20))
 
-      - name: Compile F-Droid debug APK
+      - name: Configure ccache
+        uses: hendrikmuhs/ccache-action@v1.2.24
+        with:
+          key: StreetFinder-WebDebug
+          save: false
+
+      - name: Compile 64-bit Web debug APK
         working-directory: android
         env:
           CMAKE_C_COMPILER_LAUNCHER: ccache
@@ -55,12 +61,12 @@ jobs:
         run: |
           cmake --version
           ninja --version
-          ./gradlew -Parm32 assembleFdroidDebug
+          ./gradlew -Parm64 assembleWebDebug
 
       - name: Publish installable APK artifact
         uses: actions/upload-artifact@v7
         with:
-          name: StreetFinder-Poto-Poto-OrganicMaps-APK
-          path: android/app/build/outputs/apk/fdroid/debug/OrganicMaps-*.apk
+          name: StreetFinder-Poto-Poto-OrganicMaps-ARM64-APK
+          path: android/app/build/outputs/apk/**/debug/OrganicMaps-*.apk
           if-no-files-found: error
           retention-days: 30
