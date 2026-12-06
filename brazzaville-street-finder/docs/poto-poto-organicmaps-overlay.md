@@ -160,3 +160,6 @@ Cette référence localise un nœud hydrographique candidat à examiner dans le 
 La carte hydrographique publiée par D. Loembe (communication présentée en avril 1986, document accessible dans Geo-Eco-Trop) représente le Ravin du Tchad et le réseau d'écoulement de Brazzaville. Source : https://www.geoecotrop.be/uploads/publications/pub_101_03.pdf#page=5.
 
 **Décision :** enregistrer le nœud 3297570839 comme point de contrôle hydrographique à vérifier, jamais comme sommet définitif de la frontière administrative.
+
+
+Le document du ministère de l’Économie et des Finances *Investir dans les 12 départements du Congo* apporte une précision utile : la carte des activités de Brazzaville porte le nom **Madoukou**, tandis que le texte descriptif cite le **ruisseau Madoukoutsekélé**. Le même document situe la vallée de la Mfoa sur le bas plateau de Poto-Poto et Moungali. Cela renforce l’existence officielle du nom Madoukou dans l’hydrographie de Brazzaville, mais ne prouve pas à lui seul que Madoukoutsekélé et la Madoukou de la loi désignent exactement le même tronçon. Source : https://www.finances.gouv.cg/fr/download/file/fid/8178#page=19 (carte et pages 32–33).
