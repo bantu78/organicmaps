@@ -229,9 +229,6 @@ public class MwmActivity extends BaseMwmFragmentActivity
 
     Framework.nativeRestoreDownloadQueue();
 
-    // Import the bundled Poto-Poto street reference points into Organic Maps once.
-    PotoPotoRegistryImporter.importIfNeeded(this);
-
     if (RoutingController.get().isPlanning())
       restoreRoutingUI(MapButtonsController.LayoutMode.planning);
     else if (RoutingController.get().isNavigating())
