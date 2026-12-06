@@ -98,3 +98,12 @@ The legal sequence is now represented by a continuous OSM way chain from the CFC
 The assembled road chain contains 34 coordinates and is approximately **1,733 m** long from the CFCO crossing to the far side of the bridge. It is stored in `data/reference/poto_poto_rue_lenine_madoukou_boundary_candidate.geojson`.
 
 This is now a strong connected geometry candidate for legal component 5, supported by the 1970 official Rue Impfondo boundary sequence and the 2011 Rue Lénine description. It is not yet marked legally validated: the exact river/bridge intersection and the legal line placement still require visual review against available imagery or an official plan.
+
+### Component 6: Madoukou to Rue des Balaris crossing candidate
+
+The mapped Madoukou river continues from the Rue d'Impfondo bridge-side node 11206707709 along OSM way **361735130** to node **253180464**. This waterway is tagged `name=Madoukou`, `waterway=river`, `boundary=administrative`, `admin_level=6`. Its mapped length is approximately **1,035 m**.
+
+At the Rue des Balaris end, OSM way **331592700** is named Rue des Balaris. It shares node **3431715803** with bridge=yes way **336089333**. The Madoukou way endpoint node 253180464 is approximately **16.87 m** from that bridge segment. Thus the river and the mapped road bridge are spatially close, but they do not share a node; the exact ponceau position is still a candidate, not a confirmed intersection.
+
+The watercourse and crossing candidate are stored in `data/reference/poto_poto_madoukou_balaris_boundary_candidate.geojson`. Component 7 continues along Rue des Balaris from the bridge/crossing area toward the Gare PV roundabout. The evidence and limitations are tracked in `data/evidence/poto_poto_rue_lenine_madoukou_evidence.csv`.
+
