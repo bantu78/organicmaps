@@ -127,6 +127,14 @@ jobs:
             --candidates "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_inventory_osm_linked_review.geojson" \
             --geojson "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" \
             --csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.csv"
+      - name: Build candidate segment registry import queue
+        if: steps.collect.outcome == 'success'
+        run: |
+          python -m src.build_segment_registry_candidates \
+            --review-csv "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.csv" \
+            --segments-output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import.csv" \
+            --unresolved-output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_identity_unresolved.csv" \
+            --summary-output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import_summary.json"
       - name: Export the unified review layer for Organic Maps
         if: steps.collect.outcome == 'success'
         run: |
