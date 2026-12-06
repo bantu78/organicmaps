@@ -25,14 +25,20 @@
     ],
     "rue_des_balaris_crossing_node_id": 3431715803,
     "rue_des_balaris_crossing_coordinate": [
-      15.2898163,
-      -4.2592514
+      15.2899355,
+      -4.2594856
     ],
     "rue_des_balaris_way_id": 331592700,
     "crossing_bridge_way_id": 336089333,
     "approximate_river_length_m": 1035,
     "boundary_status": "candidate_geometry_not_legally_validated",
-    "warning": "Madoukou way 361735130 connects the Rue d'Impfondo bridge-side node 11206707709 to node 3431715803 on Rue des Balaris. The latter node is shared with Rue des Balaris way 331592700 and a bridge=yes road segment way 336089333. This is a strong candidate for the legal watercourse component and its Rue des Balaris ponceau; verify exact culvert/bridge identity and boundary line placement."
+    "warning": "Madoukou way 361735130 runs from the Rue Lénine bridge-side node 11206707709 to river endpoint node 253180464. This endpoint lies approximately 16.87 m from bridge way 336089333 on Rue des Balaris. The bridge way shares node 3431715803 with Rue des Balaris way 331592700, but the waterway does not share that node. This is a strong spatial crossing candidate, not a confirmed topological intersection; verify imagery/official plans and the exact ponceau position.",
+    "madoukou_waterway_endpoint_node_id": 253180464,
+    "madoukou_waterway_endpoint_coordinates": [
+      15.2898163,
+      -4.2592514
+    ],
+    "crossing_bridge_waterway_nearest_distance_m": 16.87
   },
   "features": [
     {
@@ -50,7 +56,7 @@
         "geometry_status": "connected_waterway_to_road_crossing",
         "map_status": "review_required",
         "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
-        "warning": "Candidate follows mapped Madoukou river from the Rue Lénine/Rue d'Impfondo bridge area to the shared Rue des Balaris crossing node."
+        "warning": "Candidate Madoukou river line ends approximately 16.87 m from the bridge=yes segment on Rue des Balaris. The gap may reflect incomplete mapping; do not treat it as a shared node or validated crossing."
       },
       "geometry": {
         "type": "LineString",
@@ -103,12 +109,14 @@
       "id": "RUE-DES-BALARIS-CROSSING-3431715803",
       "properties": {
         "feature_role": "watercourse_road_crossing_candidate",
-        "node_id": 3431715803,
+        "node_id": 253180464,
         "waterway_way_id": 361735130,
         "road_way_id": 331592700,
         "road_name": "Rue des Balaris",
         "bridge_way_id": 336089333,
-        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
+        "road_crossing_node_id": 3431715803,
+        "bridge_waterway_nearest_distance_m": 16.87
       },
       "geometry": {
         "type": "Point",
