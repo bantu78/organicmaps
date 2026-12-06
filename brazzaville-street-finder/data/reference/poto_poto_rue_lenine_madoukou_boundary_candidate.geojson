@@ -1,0 +1,485 @@
+{
+  "type": "FeatureCollection",
+  "name": "Poto-Poto — Rue Lénine / Rue Impfondo to Madoukou bridge candidate",
+  "metadata": {
+    "legal_component_id": 5,
+    "legal_description_2011": "Rue Lénine jusqu’au pont sur la rivière Madoukou",
+    "historical_description_1970": "Rue Impfondo depuis le pont sur Madoukoutsékélé jusqu’au croisement avec le CFCO",
+    "official_sources": [
+      "https://www.sgg.cg/JO/2011/congo-jo-2011-21.pdf#page=5",
+      "https://www.sgg.cg/JO/1970/congo-jo-1970-08.pdf#page=19"
+    ],
+    "official_area_km2": 9.32,
+    "official_area_status": "validated_by_law",
+    "osm_source": "OpenStreetMap API; data timestamp 2026-12-05T21:22:02Z",
+    "osm_attribution": "© OpenStreetMap contributors, ODbL 1.0",
+    "road_way_chain": [
+      23500640,
+      336089344,
+      336089339,
+      336089343
+    ],
+    "road_chain_names": [
+      "Rue d'Impfondo (old_name Rue Lénine)",
+      "Rue d'Impfondo",
+      "Rue d'Impfondo",
+      "Rue d'Impfondo bridge"
+    ],
+    "railway_crossing_node_id": 4551536266,
+    "railway_crossing_coordinates": [
+      15.270824,
+      -4.2619835
+    ],
+    "madoukou_bridge_way_id": 336089343,
+    "madoukou_bridge_coordinates": [
+      [
+        15.2831827,
+        -4.2526356
+      ],
+      [
+        15.283274,
+        -4.2525683
+      ]
+    ],
+    "madoukou_waterway_way_id": 1209618434,
+    "madoukou_waterway_name": "Madoukou",
+    "madoukou_waterway_endpoint_node_id": 11206707709,
+    "madoukou_waterway_endpoint_coordinates": [
+      15.2832515,
+      -4.2526478
+    ],
+    "bridge_to_waterway_nearest_distance_m": 5.15,
+    "far_side_road_way_id": 336089341,
+    "far_side_road_name": "Rue Lenine",
+    "far_side_shared_node_id": 3431715795,
+    "approximate_road_chain_length_m": 1733,
+    "boundary_status": "candidate_geometry_not_legally_validated",
+    "geometry_status": "connected_osm_way_chain",
+    "warning": "This connected OSM road chain is a strong candidate for legal component 5: it starts at the CFCO/Rue d'Impfondo crossing and reaches a mapped bridge on Rue d'Impfondo lying about 5.15 m from the mapped Madoukou river. The 1970 official delimitation calls the route Rue Impfondo; the 2011 law calls it Rue Lénine. Keep as candidate pending visual review of the exact bridge/watercourse crossing and legal line placement."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "POTO-POTO-C05-RUE-LENINE-IMPFONDO",
+      "properties": {
+        "feature_role": "legal_boundary_road_segment_candidate",
+        "component_id": 5,
+        "official_name_2011": "Rue Lénine",
+        "historical_official_name_1970": "Rue Impfondo",
+        "osm_name": "Rue d'Impfondo",
+        "osm_old_name": "Rue Lénine",
+        "osm_way_ids": [
+          23500640,
+          336089344,
+          336089339,
+          336089343
+        ],
+        "from_node_id": 4551536266,
+        "to_bridge_way_id": 336089343,
+        "approximate_length_m": 1733,
+        "geometry_status": "connected_osm_way_chain",
+        "map_status": "review_required",
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
+        "warning": "Candidate geometry assembled from four connected OSM ways. The 1970 and 2011 legal descriptions support the same route sequence, but final bridge-to-river alignment remains subject to review."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.270824,
+            -4.2619835
+          ],
+          [
+            15.270891,
+            -4.261933
+          ],
+          [
+            15.2710758,
+            -4.2617853
+          ],
+          [
+            15.2712519,
+            -4.2616371
+          ],
+          [
+            15.2715057,
+            -4.2614351
+          ],
+          [
+            15.2717197,
+            -4.2612597
+          ],
+          [
+            15.2720891,
+            -4.2609911
+          ],
+          [
+            15.2727422,
+            -4.260499
+          ],
+          [
+            15.2733317,
+            -4.2600787
+          ],
+          [
+            15.2739117,
+            -4.2596243
+          ],
+          [
+            15.2745047,
+            -4.2591714
+          ],
+          [
+            15.2749792,
+            -4.2588118
+          ],
+          [
+            15.2750036,
+            -4.2587923
+          ],
+          [
+            15.2750546,
+            -4.2587506
+          ],
+          [
+            15.2750704,
+            -4.2587389
+          ],
+          [
+            15.2759297,
+            -4.2580988
+          ],
+          [
+            15.2763391,
+            -4.257784
+          ],
+          [
+            15.2766095,
+            -4.2575799
+          ],
+          [
+            15.2769399,
+            -4.257324
+          ],
+          [
+            15.2772352,
+            -4.2571009
+          ],
+          [
+            15.2776962,
+            -4.2567596
+          ],
+          [
+            15.2780966,
+            -4.2564555
+          ],
+          [
+            15.278721,
+            -4.2559975
+          ],
+          [
+            15.2791661,
+            -4.2556602
+          ],
+          [
+            15.2795255,
+            -4.2553985
+          ],
+          [
+            15.2804489,
+            -4.2547001
+          ],
+          [
+            15.280813,
+            -4.2544191
+          ],
+          [
+            15.2811626,
+            -4.2541716
+          ],
+          [
+            15.2817416,
+            -4.2537209
+          ],
+          [
+            15.282138,
+            -4.2534241
+          ],
+          [
+            15.282454,
+            -4.2531724
+          ],
+          [
+            15.2831532,
+            -4.2526568
+          ],
+          [
+            15.2831827,
+            -4.2526356
+          ],
+          [
+            15.283274,
+            -4.2525683
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MADOUKOU-RIVER-1209618434",
+      "properties": {
+        "feature_role": "legal_boundary_watercourse_reference",
+        "osm_way_id": 1209618434,
+        "name": "Madoukou",
+        "waterway": "river",
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2769506,
+            -4.2488023
+          ],
+          [
+            15.2769637,
+            -4.2488092
+          ],
+          [
+            15.276977,
+            -4.2488083
+          ],
+          [
+            15.2771753,
+            -4.2487123
+          ],
+          [
+            15.2772625,
+            -4.2488794
+          ],
+          [
+            15.2774113,
+            -4.2490746
+          ],
+          [
+            15.2775629,
+            -4.2491988
+          ],
+          [
+            15.2778556,
+            -4.2493443
+          ],
+          [
+            15.2782379,
+            -4.2494596
+          ],
+          [
+            15.2783473,
+            -4.2495692
+          ],
+          [
+            15.2786369,
+            -4.2499281
+          ],
+          [
+            15.2790094,
+            -4.250386
+          ],
+          [
+            15.2792095,
+            -4.2504788
+          ],
+          [
+            15.279395,
+            -4.2505003
+          ],
+          [
+            15.2802556,
+            -4.2504979
+          ],
+          [
+            15.2811,
+            -4.2505169
+          ],
+          [
+            15.2814462,
+            -4.2505275
+          ],
+          [
+            15.2815854,
+            -4.250576
+          ],
+          [
+            15.2816856,
+            -4.2506487
+          ],
+          [
+            15.2820865,
+            -4.2511776
+          ],
+          [
+            15.2830009,
+            -4.252331
+          ],
+          [
+            15.2832515,
+            -4.2526478
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MADOUKOU-BRIDGE-336089343",
+      "properties": {
+        "feature_role": "road_bridge_candidate_over_madoukou",
+        "osm_way_id": 336089343,
+        "name": "Rue d'Impfondo",
+        "bridge": "yes",
+        "highway": "unclassified",
+        "layer": "1",
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2831827,
+            -4.2526356
+          ],
+          [
+            15.283274,
+            -4.2525683
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CFCO-RUE-IMPFONDO-CROSSING-4551536266",
+      "properties": {
+        "feature_role": "railway_road_crossing",
+        "node_id": 4551536266,
+        "railway_way_id": 277878972,
+        "road_way_id": 23500640,
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.270824,
+          -4.2619835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MADOUKOU-WATER-END-11206707709",
+      "properties": {
+        "feature_role": "waterway_endpoint_near_bridge",
+        "node_id": 11206707709,
+        "waterway_way_id": 1209618434,
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2832515,
+          -4.2526478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RUE-LENINE-FAR-SIDE-336089341",
+      "properties": {
+        "feature_role": "road_continuation_on_far_side_of_bridge",
+        "osm_way_id": 336089341,
+        "name": "Rue Lenine",
+        "shared_node_id": 3431715795,
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.283274,
+            -4.2525683
+          ],
+          [
+            15.2832962,
+            -4.2525496
+          ],
+          [
+            15.2838219,
+            -4.2521432
+          ],
+          [
+            15.2839055,
+            -4.2521064
+          ],
+          [
+            15.2839984,
+            -4.2521092
+          ],
+          [
+            15.2840437,
+            -4.2521145
+          ],
+          [
+            15.2840769,
+            -4.2521105
+          ],
+          [
+            15.2841402,
+            -4.252077
+          ],
+          [
+            15.284727,
+            -4.2514881
+          ],
+          [
+            15.2849811,
+            -4.2512468
+          ],
+          [
+            15.285307,
+            -4.2509325
+          ],
+          [
+            15.2860731,
+            -4.2501969
+          ],
+          [
+            15.2861036,
+            -4.2501702
+          ],
+          [
+            15.2865844,
+            -4.2496746
+          ],
+          [
+            15.2871135,
+            -4.2491604
+          ],
+          [
+            15.2875158,
+            -4.2487799
+          ],
+          [
+            15.288,
+            -4.2483339
+          ],
+          [
+            15.2884921,
+            -4.2478725
+          ],
+          [
+            15.2891126,
+            -4.2472989
+          ]
+        ]
+      }
+    }
+  ]
+}
