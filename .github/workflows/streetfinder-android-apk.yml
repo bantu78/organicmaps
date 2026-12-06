@@ -1,0 +1,55 @@
+name: StreetFinder Android APK
+
+on:
+  push:
+    branches:
+      - agent/brazzaville-street-finder
+    paths:
+      - "android/**"
+      - ".github/workflows/streetfinder-android-apk.yml"
+      - "brazzaville-street-finder/data/map/poto_poto_registry_points.geojson"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-streetfinder-apk:
+    name: Build Organic Maps with Poto-Poto StreetFinder points
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install native build tools
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ninja-build
+
+      - name: Checkout sources
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 200
+
+      - name: Set up Gradle
+        uses: ./.github/actions/setup-gradle
+        with:
+          cache-read-only: true
+
+      - name: Initialize submodules
+        run: git submodule update --depth 1 --init --recursive --jobs=$(($(nproc) * 20))
+
+      - name: Compile F-Droid debug APK
+        working-directory: android
+        env:
+          CMAKE_C_COMPILER_LAUNCHER: ccache
+          CMAKE_CXX_COMPILER_LAUNCHER: ccache
+        run: |
+          cmake --version
+          ninja --version
+          ./gradlew -Parm32 assembleFdroidDebug
+
+      - name: Publish installable APK artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: StreetFinder-Poto-Poto-OrganicMaps-APK
+          path: android/app/build/outputs/apk/fdroid/debug/OrganicMaps-*.apk
+          if-no-files-found: error
+          retention-days: 30
