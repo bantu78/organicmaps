@@ -1,0 +1,140 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "legal_component_id": 8,
+    "legal_description": "Rue non dénommée jusqu’au rond-point de la Gare PV",
+    "official_source": "Loi n°11-2011 du 17 mai 2011, article 2, Journal officiel n°21 du 26 mai 2011",
+    "osm_snapshot_date": "2026-12-06",
+    "boundary_status": "partial_approach_only_missing_connection_not_legally_validated",
+    "approach_way_id": 23500533,
+    "approach_start_node_id": 435983986,
+    "approach_end_node_id": 3309605670,
+    "approximate_approach_length_m": 325,
+    "branch_way_id": 324237858,
+    "nearest_roundabout_way_id": 422488340,
+    "nearest_roundabout_node_id": 4222399959,
+    "nearest_roundabout_node_coordinates": [
+      15.2931375,
+      -4.2613347
+    ],
+    "approximate_gap_to_roundabout_m": 193.3,
+    "interpretation": "Way 23500533 is an unnamed residential approach from the Rue des Balaris junction toward Gare PV. It ends approximately 193.3 m from the nearest mapped roundabout node. Way 324237858 branches from the terminal node but heads northwest, not toward the roundabout. Do not bridge the gap with a straight line or treat this partial line as the complete legal boundary.",
+    "sources": [
+      "https://www.openstreetmap.org/way/23500533",
+      "https://www.openstreetmap.org/way/324237858",
+      "https://www.openstreetmap.org/way/422488340",
+      "https://www.sgg.cg/JO/2011/congo-jo-2011-21.pdf#page=5"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_role": "unnamed_road_approach_candidate",
+        "osm_way_id": 23500533,
+        "highway": "residential",
+        "name": null,
+        "from_node": 435983986,
+        "to_node": 3309605670,
+        "approximate_length_m": 325,
+        "boundary_status": "partial_candidate_only"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2892405,
+            -4.262933
+          ],
+          [
+            15.289872,
+            -4.262407
+          ],
+          [
+            15.2905258,
+            -4.2618079
+          ],
+          [
+            15.2910616,
+            -4.2613232
+          ],
+          [
+            15.291409,
+            -4.2610219
+          ],
+          [
+            15.2914283,
+            -4.260992
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_role": "non_continuing_residential_branch",
+        "osm_way_id": 324237858,
+        "highway": "residential",
+        "name": null,
+        "from_node": 3309605670,
+        "to_node": 5851483750,
+        "approximate_length_m": null,
+        "boundary_status": "not_part_of_traced_legal_connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2914283,
+            -4.260992
+          ],
+          [
+            15.2914276,
+            -4.2609619
+          ],
+          [
+            15.2914167,
+            -4.2609288
+          ],
+          [
+            15.2913353,
+            -4.2608179
+          ],
+          [
+            15.2912855,
+            -4.260754
+          ],
+          [
+            15.2912225,
+            -4.2606637
+          ],
+          [
+            15.2912032,
+            -4.2606437
+          ],
+          [
+            15.2911871,
+            -4.2606367
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_role": "nearest_roundabout_node_reference",
+        "osm_node_id": 4222399959,
+        "osm_way_id": 422488340,
+        "name": "Rond-point de la Gare PV",
+        "distance_from_approach_end_m": 193.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2931375,
+          -4.2613347
+        ]
+      }
+    }
+  ]
+}
