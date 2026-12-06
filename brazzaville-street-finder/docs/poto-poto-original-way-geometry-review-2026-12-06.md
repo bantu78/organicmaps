@@ -1,7 +1,7 @@
 # Poto-Poto — contrôle des géométries OSM originales et continuité
 
 **Date du contrôle :** 6 décembre 2026  
-**Collecte source :** GitHub Actions run `47662064590` (exécution #368), commit de workflow `2c05c8d842917b1e611a1ecb06d2b2c9f7713a27`  
+**Collecte source :** GitHub Actions run `47662252272` (exécution #369), commit de workflow `28b5fe7d50aab8aa124251e50d52f37148948566`; commit de données `00ab1cd9dc56e1c8c5db9a1c7df613c5a347c969`  
 **Zone de collecte :** commune de Brazzaville, relation OSM `16370691`  
 **Attribution :** © OpenStreetMap contributors, ODbL 1.0
 
@@ -63,6 +63,20 @@ La commande `src.screen_poto_poto_original_ways` produit :
 Le registre contient actuellement 170 lignes `candidate/pending`, avec 4 voies gardées dans la file d'identités non résolues. Aucune ligne n'a d'approbation géométrique ou de publication.
 
 Le KML est un support de revue. Dans Organic Maps, un KML importé est géré comme des favoris/traces ; il ne constitue pas une couche native permanente de noms de rues sur la carte. Il ne remplace donc pas l'intégration applicative native nécessaire pour un affichage de noms à différents niveaux de zoom.
+
+## Emplacements permanents dans le dépôt
+
+Les exports de la collecte #369 sont maintenant enregistrés dans la branche `agent/brazzaville-street-finder` :
+
+- `data/registry/street_segments.csv` : 170 tronçons en `candidate/pending` ;
+- `data/review/poto_poto_street_segments_identity_unresolved.csv` : 4 ways sans identifiant maître confirmé ;
+- `data/review/poto_poto_original_way_geometry_review.geojson` : 174 géométries d'origine, sans découpage ;
+- `data/review/poto_poto_geometry_topology_review.csv` : analyse de continuité pour les 64 entrées ayant des candidats ;
+- `data/review/poto_poto_original_way_geometry_summary.json` : résumé des contrôles ;
+- `data/review/poto_poto_104_map_review.csv` et `.geojson` : rapprochement des 104 noms de l'inventaire ;
+- `data/exports/poto-poto-original-way-geometry-review.kml` : couche de contrôle visuel.
+
+La couche de publication `data/map/poto_poto_streetfinder_validated.geojson` reste volontairement vide (`feature_count=0`). Aucun candidat n'a rempli les conditions de validation humaine et documentaire.
 
 ## Règles de publication maintenues
 
