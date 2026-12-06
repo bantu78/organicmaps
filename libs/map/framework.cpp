@@ -2066,11 +2066,11 @@ void Framework::CreateDrapeEngine(ref_ptr<dp::GraphicsContextFactory> contextFac
   auto const transitSchemeEnabled = LoadTransitSchemeEnabled();
   m_transitManager.EnableTransitSchemeMode(transitSchemeEnabled);
 
-  // Show debug info if it's enabled in the config.
+  // StreetFinder builds must never expose renderer diagnostics in the user map UI.
+  // Clear a previously persisted ?debug-info-always preference as well.
   bool showDebugInfo = false;
-  UNUSED_VALUE(settings::Get(kShowDebugInfo, showDebugInfo));
-  if (showDebugInfo)
-    m_drapeEngine->ShowDebugInfo(showDebugInfo);
+  settings::Set(kShowDebugInfo, false);
+  m_drapeEngine->ShowDebugInfo(showDebugInfo);
 
   benchmark::RunGraphicsBenchmark(this);
 }
