@@ -39,6 +39,19 @@ def validate_registry(registry_dir: Path = REGISTRY) -> list[str]:
 
     known_streets = {value for value in street_ids if value}
     known_evidence = {value for value in evidence_ids if value}
+    # Locality rows may cite either a curated claim in street_evidence.csv or
+    # a source record directly in evidence/source_catalog.csv. Keep both
+    # reference types valid, while still rejecting unknown IDs.
+    source_catalog = registry_dir.parent / "evidence" / "source_catalog.csv"
+    if source_catalog.exists():
+        try:
+            source_rows = read_csv(source_catalog, {"source_id"})
+        except (OSError, ValueError) as exc:
+            errors.append(str(exc))
+            source_rows = []
+        known_evidence.update(
+            row["source_id"].strip() for row in source_rows if row["source_id"].strip()
+        )
     for row in segments:
         sid = row["street_id"].strip()
         if sid not in known_streets:
