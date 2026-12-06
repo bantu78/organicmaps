@@ -1,0 +1,223 @@
+{
+  "type": "FeatureCollection",
+  "name": "Poto-Poto — Madoukou to Rue des Balaris boundary candidate",
+  "metadata": {
+    "legal_component_id": 6,
+    "legal_description": "Du pont, descendre le cours de Madoukou jusqu’au ponceau de la rue des Balaris",
+    "official_source": "Loi n°11-2011 du 17 mai 2011, article 2, Journal officiel n°21 du 26 mai 2011",
+    "official_area_km2": 9.32,
+    "official_area_status": "validated_by_law",
+    "osm_source": "OpenStreetMap API; data timestamp 2026-12-05T21:22:02Z",
+    "osm_attribution": "© OpenStreetMap contributors, ODbL 1.0",
+    "madoukou_waterway_way_id": 361735130,
+    "madoukou_waterway_name": "Madoukou",
+    "waterway_tags": {
+      "admin\\_level": "6",
+      "boat": "no",
+      "boundary": "administrative",
+      "name": "Madoukou",
+      "waterway": "river"
+    },
+    "start_bridge_node_id": 11206707709,
+    "start_bridge_coordinate": [
+      15.2832515,
+      -4.2526478
+    ],
+    "rue_des_balaris_crossing_node_id": 3431715803,
+    "rue_des_balaris_crossing_coordinate": [
+      15.2898163,
+      -4.2592514
+    ],
+    "rue_des_balaris_way_id": 331592700,
+    "crossing_bridge_way_id": 336089333,
+    "approximate_river_length_m": 1035,
+    "boundary_status": "candidate_geometry_not_legally_validated",
+    "warning": "Madoukou way 361735130 connects the Rue d'Impfondo bridge-side node 11206707709 to node 3431715803 on Rue des Balaris. The latter node is shared with Rue des Balaris way 331592700 and a bridge=yes road segment way 336089333. This is a strong candidate for the legal watercourse component and its Rue des Balaris ponceau; verify exact culvert/bridge identity and boundary line placement."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "POTO-POTO-C06-MADOUKOU-TO-BALARIS",
+      "properties": {
+        "feature_role": "legal_boundary_watercourse_candidate",
+        "component_id": 6,
+        "osm_way_id": 361735130,
+        "name": "Madoukou",
+        "waterway": "river",
+        "boundary": "administrative",
+        "admin_level": "6",
+        "approximate_length_m": 1035,
+        "geometry_status": "connected_waterway_to_road_crossing",
+        "map_status": "review_required",
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0",
+        "warning": "Candidate follows mapped Madoukou river from the Rue Lénine/Rue d'Impfondo bridge area to the shared Rue des Balaris crossing node."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2832515,
+            -4.2526478
+          ],
+          [
+            15.2836792,
+            -4.2531893
+          ],
+          [
+            15.2841333,
+            -4.2537735
+          ],
+          [
+            15.2844683,
+            -4.254126
+          ],
+          [
+            15.2851119,
+            -4.2547209
+          ],
+          [
+            15.2859003,
+            -4.255483
+          ],
+          [
+            15.2864454,
+            -4.2560078
+          ],
+          [
+            15.2872256,
+            -4.2567543
+          ],
+          [
+            15.2887786,
+            -4.2582666
+          ],
+          [
+            15.2898163,
+            -4.2592514
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RUE-DES-BALARIS-CROSSING-3431715803",
+      "properties": {
+        "feature_role": "watercourse_road_crossing_candidate",
+        "node_id": 3431715803,
+        "waterway_way_id": 361735130,
+        "road_way_id": 331592700,
+        "road_name": "Rue des Balaris",
+        "bridge_way_id": 336089333,
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2898163,
+          -4.2592514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RUE-DES-BALARIS-BRIDGE-336089333",
+      "properties": {
+        "feature_role": "road_bridge_at_madoukou_crossing",
+        "osm_way_id": 336089333,
+        "bridge": "yes",
+        "highway": "secondary",
+        "name": "",
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2899355,
+            -4.2594856
+          ],
+          [
+            15.2899708,
+            -4.2592464
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RUE-DES-BALARIS-331592700",
+      "properties": {
+        "feature_role": "road_reference_at_watercourse_crossing",
+        "osm_way_id": 331592700,
+        "name": "Rue des Balaris",
+        "highway": "secondary",
+        "source_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2892405,
+            -4.262933
+          ],
+          [
+            15.2893116,
+            -4.2628207
+          ],
+          [
+            15.2894135,
+            -4.2626374
+          ],
+          [
+            15.2894899,
+            -4.2624542
+          ],
+          [
+            15.289557,
+            -4.2622844
+          ],
+          [
+            15.2896021,
+            -4.2621047
+          ],
+          [
+            15.2896268,
+            -4.2619903
+          ],
+          [
+            15.2896336,
+            -4.2618633
+          ],
+          [
+            15.2896723,
+            -4.2613816
+          ],
+          [
+            15.2897342,
+            -4.2609907
+          ],
+          [
+            15.2897533,
+            -4.2607814
+          ],
+          [
+            15.2898472,
+            -4.2600444
+          ],
+          [
+            15.2898869,
+            -4.2597995
+          ],
+          [
+            15.2899271,
+            -4.259556
+          ],
+          [
+            15.2899355,
+            -4.2594856
+          ]
+        ]
+      }
+    }
+  ]
+}
