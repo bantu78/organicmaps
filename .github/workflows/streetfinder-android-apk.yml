@@ -8,6 +8,9 @@ on:
       - "android/**"
       - ".github/workflows/streetfinder-android-apk.yml"
       - "brazzaville-street-finder/data/map/poto_poto_registry_points.geojson"
+      - "libs/map/framework.cpp"
+      - "libs/map/framework.hpp"
+      - "libs/drape_frontend/**"
   workflow_dispatch:
 
 permissions:
