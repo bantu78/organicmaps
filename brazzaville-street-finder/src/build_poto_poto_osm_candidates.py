@@ -51,8 +51,13 @@ def _load_boundary(path: Path) -> tuple[Any, dict[str, Any]]:
     geometry = shape(feature.get("geometry"))
     if geometry.is_empty or not geometry.is_valid:
         raise ValueError("The provisional boundary geometry is empty or invalid.")
-    if properties.get("boundary_status") != "unverified_area_mismatch":
-        raise ValueError("Refusing to use a boundary not explicitly marked unverified_area_mismatch.")
+    if properties.get("boundary_status") not in {
+        "search_mask_only_not_legal_boundary",
+        "unverified_area_mismatch",
+    }:
+        raise ValueError("Refusing to use a polygon not explicitly marked as a provisional OSM search mask.")
+    if properties.get("official_area_km2") != 9.32:
+        raise ValueError("The official Poto-Poto area must remain 9.32 km2.")
     if properties.get("source_attribution") != OSM_ATTRIBUTION:
         raise ValueError("Boundary attribution is missing or does not match OpenStreetMap.")
     return geometry, properties
@@ -98,16 +103,16 @@ def build_candidates(roads_path: Path, boundary_path: Path) -> tuple[dict[str, A
             "old_name": properties.get("old_name", ""),
             "loc_name": properties.get("loc_name", ""),
             "highway": properties.get("highway", ""),
-            "geometry_status": "candidate_clipped_to_unverified_relation",
+            "geometry_status": "candidate_clipped_to_osm_search_mask",
             "map_status": "review_required",
             "boundary_relation_id": boundary_props.get("osm_relation_id"),
             "boundary_status": boundary_props.get("boundary_status"),
             "source_dataset": "OpenStreetMap via Overpass; Brazzaville commune road extract",
             "source_attribution": OSM_ATTRIBUTION,
             "warning": (
-                "Review candidate only. Clipped to OSM relation 16357198, whose mapped "
-                "area conflicts with the 9.32 km2 stated by Law 11-2011. This intersection "
-                "does not establish official locality attribution."
+                "Review candidate only. Clipped to OSM relation 16357198 used solely as a "
+                "discovery mask; it is not the legal Poto-Poto boundary. The legal area is "
+                "9.32 km2 under Law 11-2011. This intersection does not establish official locality attribution."
             ),
         }
         candidates.append({
