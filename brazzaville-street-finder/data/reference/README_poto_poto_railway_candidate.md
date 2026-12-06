@@ -115,4 +115,15 @@ OSM way **331592700** is named Rue des Balaris. It connects the Madoukou/Rue des
 ### Component 8: Gare PV roundabout confirmed; connector still open
 
 OSM way **422488340** is explicitly named **Rond-point de la Gare PV**. It confirms the legal destination of component 8. Rue des Balaris ends at junction node 435983986; candidate connecting ways include residential ways 23500530 and 23500533, residential way 331592701, and Avenue de France way 37368717. None has yet been traced continuously to the Gare PV roundabout, so the unnamed connector remains unresolved and no name is assigned.
+### Component 8: partial approach traced; final connection still missing (2026-12-06)
 
+A direct inspection of OSM API way geometries refines the connector search:
+
+- Way **23500533** is an unnamed `highway=residential` line from Rue des Balaris junction node **435983986** to node **3309605670**. It has six coordinates and measures approximately **325 m**.
+- Its terminal node at [15.2914283, -4.2609920] is approximately **193 m** from the nearest node of the Gare PV roundabout way **422488340**.
+- Node 3309605670 also belongs to residential way **324237858**. That way turns back west/northwest; it does not provide the missing eastward continuation to the roundabout.
+- Several queried nodes of roundabout way 422488340 returned only the roundabout itself, with no connected access-road way in the inspected OSM topology.
+
+This narrows the issue: the mapped candidate approach is 23500533, but the remaining approximately 193 m is not represented as a continuous connected road in the inspected OSM data. It may be an unmapped street, an incompletely mapped access segment, or a geometry gap; the current evidence does not distinguish these. Do not draw a straight-line bridge, do not promote a nearby road name, and do not mark component 8 complete. The legal wording remains **Rue non dénommée**. Next validation should inspect Google Maps/satellite imagery and local or official plans around the gap, then trace any visible continuation to an actual roundabout node.
+
+Additional evidence rows LEN-016 to LEN-018 record the partial approach, the terminal residential junction, and the roundabout connectivity check.
