@@ -387,3 +387,13 @@ Après la construction de `poto_poto_104_map_review.csv`, le workflow produit d�
 
 Ces fichiers restent des files de revue. L'importeur ne remplit pas automatiquement le registre de publication `street_segments.csv`, ne valide aucun tracé et ne transforme pas l'intersection avec la relation OSM 16357198 en preuve d'appartenance à Poto-Poto. Les 4 tronçons sans identité maître sont isolés au lieu de recevoir un identifiant inventé.
 
+## Points du registre cadastral Poto-Poto — couche de carte
+
+Le fichier `data/map/poto_poto_registry_points.geojson` expose les coordonnées du document `Registre Cadastral Poto-Poto Brazzaville.pdf` sous forme de **marqueurs ponctuels nommés** :
+
+- 107 lignes du tableau numéroté (les points multiples des numéros 014, 058 et 066 sont conservés séparément) ;
+- 1 entrée complémentaire : Avenue Miadeka ;
+- coordonnées WGS84 dans l'ordre GeoJSON `[longitude, latitude]` ;
+- chaque point porte un identifiant stable `record_id`, le numéro du registre, le nom et la provenance.
+
+Cette couche ponctuelle est indépendante de `poto_poto_streets.geojson`, qui reste réservée aux géométries linéaires validées. Elle n'effectue aucun tracé de rue. Le PDF source indique que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille ; consulter le document source pour cette distinction avant tout usage cadastral.
