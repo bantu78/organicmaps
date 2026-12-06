@@ -27,7 +27,7 @@ class PotoPotoBoundaryCandidateDataTests(unittest.TestCase):
         self.assertEqual(props["railway_way_id"], 277878972)
         self.assertEqual(props["legal_crossing_node_id"], 4551536266)
         self.assertEqual(props["approximate_length_m"], 723)
-        self.assertEqual(len(props["pont_du_centenaire_bridge_intersections"]), 2)
+        self.assertEqual(len(props["pont_bridge_intersections"]), 2)
         line = next(f for f in data["features"] if f["properties"]["feature_role"] == "railway_segment_candidate")
         self.assertEqual(line["geometry"]["type"], "LineString")
         self.assertEqual(line["geometry"]["coordinates"][0], [15.270824, -4.2619835])
