@@ -133,8 +133,9 @@ jobs:
           python -m src.export_organicmaps_kml --review-candidates \
             --input "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" \
             --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-104-review.kml"
-      - name: Collect railway, waterways and crossing features for boundary research
+      - name: Collect railway, waterways and crossing features for boundary research (supplementary)
         if: steps.collect.outcome == 'success'
+        continue-on-error: true
         run: |
           python -m src.collect_poto_poto_boundary_features \
             --boundary-review data/map/poto_poto_osm_boundary_review.geojson \
