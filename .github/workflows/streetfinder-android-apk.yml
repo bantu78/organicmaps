@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   build-streetfinder-apk:
-    name: Build Organic Maps with Poto-Poto StreetFinder points
+    name: Build Organic Maps StreetFinder
     runs-on: ubuntu-latest
     steps:
       - name: Install native build tools
