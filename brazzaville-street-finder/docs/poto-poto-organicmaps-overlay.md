@@ -82,7 +82,7 @@ Les fichiers produits sont une couche de revue distincte :
 - `data/map/poto_poto_osm_way_candidates_review.geojson`;
 - `data/map/poto_poto_osm_way_candidates_review.csv`.
 
-Chaque objet conserve son identifiant de segment OSM, son nom source et l'attribution ODbL. Les géométries sont marquées `candidate_clipped_to_unverified_relation` et `review_required`; aucune n'est automatiquement reliée à une identité `street_id` ou promue au statut « validé ». Le pont et les ronds-points connus sont exclus de la liste des rues.
+Chaque objet conserve son identifiant de segment OSM, son nom source et l'attribution ODbL. Les géométries sont marquées `candidate_clipped_to_osm_search_mask` et `review_required`; aucune n'est automatiquement reliée à une identité `street_id` ou promue au statut « validé ». Le pont et les ronds-points connus sont exclus de la liste des rues.
 
 Pour exporter cette couche de revue dans un KML importable dans Organic Maps :
 
