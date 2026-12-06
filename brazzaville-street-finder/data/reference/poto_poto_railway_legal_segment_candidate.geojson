@@ -44,7 +44,7 @@
         ]
       }
     ],
-    "approximate_length_m": 695,
+    "approximate_length_m": 723,
     "boundary_status": "candidate_geometry_not_legally_validated",
     "warning": "The railway segment follows CFCO mainline way 277878972 from the Pont du Centenaire bridge complex to shared level-crossing node 4551536266 on Rue d'Impfondo way 23500640 (old_name=Rue Lénine). The 1970 official boundary describes Rue Impfondo from the Madoukoutsékélé bridge to the CFCO crossing; the 2011 law describes Rue Lénine from Pont du Centenaire along CFCO to the same road crossing. This is a strong historical route and topology match. The line remains a candidate until the exact bridge-side legal boundary line placement is reviewed.",
     "approximate_length_m_to_first_bridge_span": 695,
