@@ -157,3 +157,4 @@ jobs:
             brazzaville-street-finder/data/collection_runs/ci-${{ github.run_id }}/
           if-no-files-found: error
           retention-days: 14
+# [collect-roads] Re-run the Overpass pipeline to materialize the candidate segment import queue.
