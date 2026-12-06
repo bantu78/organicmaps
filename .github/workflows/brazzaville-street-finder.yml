@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   python-checks:
@@ -135,19 +135,30 @@ jobs:
             --segments-output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import.csv" \
             --unresolved-output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_identity_unresolved.csv" \
             --summary-output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import_summary.json"
+      - name: Persist pending candidate segments to the working registry
+        if: steps.collect.outcome == 'success'
+        run: |
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import.csv" data/registry/street_segments.csv
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_identity_unresolved.csv" data/review/poto_poto_street_segments_identity_unresolved.csv
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import_summary.json" data/review/poto_poto_street_segments_candidate_import_summary.json
+          python -m src.validate_street_registry
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/registry/street_segments.csv data/review/poto_poto_street_segments_identity_unresolved.csv data/review/poto_poto_street_segments_candidate_import_summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data(streetfinder): seed pending Poto-Poto segments [skip ci]"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "Candidate registry is unchanged; no commit required."
+          fi
       - name: Export the unified review layer for Organic Maps
         if: steps.collect.outcome == 'success'
         run: |
           python -m src.export_organicmaps_kml --review-candidates \
             --input "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" \
             --output "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-104-review.kml"
-      - name: Collect railway, waterways and crossing features for boundary research (supplementary)
-        if: steps.collect.outcome == 'success'
-        continue-on-error: true
-        run: |
-          python -m src.collect_poto_poto_boundary_features \
-            --boundary-review data/map/poto_poto_osm_boundary_review.geojson \
-            --output-dir "data/collection_runs/ci-${GITHUB_RUN_ID}/results/boundary_features"
+      # Supplementary railway/waterway Overpass query is deliberately omitted:
+      # repeated HTTP 400 responses must not block road-candidate export.
       - name: Upload collection and audit reports
         if: always()
         uses: actions/upload-artifact@v4
