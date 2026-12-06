@@ -151,10 +151,17 @@ jobs:
           cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import.csv" data/registry/street_segments.csv
           cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_identity_unresolved.csv" data/review/poto_poto_street_segments_identity_unresolved.csv
           cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/street_segments_candidate_import_summary.json" data/review/poto_poto_street_segments_candidate_import_summary.json
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_original_way_geometry_review.geojson" data/review/poto_poto_original_way_geometry_review.geojson
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_geometry_topology_review.csv" data/review/poto_poto_geometry_topology_review.csv
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_original_way_geometry_summary.json" data/review/poto_poto_original_way_geometry_summary.json
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.csv" data/review/poto_poto_104_map_review.csv
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto_poto_104_map_review.geojson" data/review/poto_poto_104_map_review.geojson
+          mkdir -p data/exports
+          cp "data/collection_runs/ci-${GITHUB_RUN_ID}/results/poto-poto-original-way-geometry-review.kml" data/exports/poto-poto-original-way-geometry-review.kml
           python -m src.validate_street_registry
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/registry/street_segments.csv data/review/poto_poto_street_segments_identity_unresolved.csv data/review/poto_poto_street_segments_candidate_import_summary.json
+          git add data/registry/street_segments.csv data/review/poto_poto_street_segments_identity_unresolved.csv data/review/poto_poto_street_segments_candidate_import_summary.json data/review/poto_poto_original_way_geometry_review.geojson data/review/poto_poto_geometry_topology_review.csv data/review/poto_poto_original_way_geometry_summary.json data/review/poto_poto_104_map_review.csv data/review/poto_poto_104_map_review.geojson data/exports/poto-poto-original-way-geometry-review.kml
           if ! git diff --cached --quiet; then
             git commit -m "data(streetfinder): seed pending Poto-Poto segments [skip ci]"
             git fetch origin "${GITHUB_REF_NAME}"
