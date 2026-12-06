@@ -52,3 +52,44 @@ Avant de modifier l'application, identifier le point d'extension du rendu vector
 5. Aucun changement au jeu OSM source.
 
 La superficie légale de Poto-Poto demeure 9,32 km² conformément à la loi 11-2011. Le masque OSM est uniquement un outil de découverte.
+
+
+## Addendum technique — contrôle #369 (6 décembre 2026)
+
+### Données de revue désormais conservées dans le dépôt
+
+La collecte GitHub Actions #369 (run `47662252272`) a réussi :
+- 104 entrées d'inventaire ;
+- 64 entrées avec candidats dans l'extrait de découverte et 40 sans candidat dans cet extrait ;
+- 174 ways OSM candidats, dont les 174 géométries d'origine ont été retrouvées et contrôlées ;
+- 170 tronçons candidats associés à 62 identifiants maîtres ;
+- 4 ways non résolus : trois pour PPT-018 et un pour PPT-049 ;
+- 40 entrées à une composante connectée à 2 m, 24 entrées multi-composantes et 8 ways de moins de 10 m ;
+- 0 géométrie autorisée pour la publication.
+
+Les fichiers permanents sont :
+- `data/review/poto_poto_original_way_geometry_review.geojson`
+- `data/review/poto_poto_geometry_topology_review.csv`
+- `data/review/poto_poto_original_way_geometry_summary.json`
+- `data/review/poto_poto_104_map_review.csv` et `.geojson`
+- `data/review/poto_poto_street_segments_identity_unresolved.csv`
+- `data/exports/poto-poto-original-way-geometry-review.kml`
+- `data/registry/street_segments.csv` (toutes les 170 lignes restent candidate/pending)
+
+La couche de production `data/map/poto_poto_streetfinder_validated.geojson` conserve `feature_count=0`. Ce résultat est intentionnel et le validateur CI est vert.
+
+### Inspection du point d'extension Android
+
+L'inspection du code Android confirme que :
+- `android/sdk/src/main/java/app/organicmaps/sdk/MapView.java` est une `SurfaceView` dont la surface est fournie au moteur natif ; le dessin du `Canvas` Android est réservé à l'aperçu de mise en page ;
+- `android/sdk/src/main/java/app/organicmaps/sdk/Framework.java` expose des commutateurs natifs pour des couches prédéfinies (isolines, outdoors, hiking, cycling, etc.) ainsi que des fonctions de fonds cartographiques, mais aucune API publique générique pour enregistrer un GeoJSON externe de routes et afficher ses lignes/étiquettes ;
+- `android/app/src/main/java/app/organicmaps/maplayer/LayersUtils.java` construit une liste de modes prédéfinis ; il ne s'agit pas d'un moteur de couches vecteur personnalisées ;
+- `BookmarkManager` et son code JNI/C++ sont destinés à importer et gérer des signets/traces. Ils ne forment pas une couche routière avec placement de noms le long des axes.
+
+La Phase C exige donc un changement explicite dans le moteur natif de rendu, et pas un simple adaptateur Java/Kotlin ou une importation KML. La conception devra lire une source StreetFinder indépendante, ne sélectionner que les entités validées, projeter les LineString/MultiLineString, gérer les étiquettes par niveau de zoom et collisions, puis supporter activation/désactivation, mise à jour hors ligne et tests de performance.
+
+### Décision de blocage de publication
+
+Aucun rendu natif des 174 candidats n'est ajouté à ce stade : leur statut reste `review_required`. Les 24 entrées multi-composantes et les 8 ways courts doivent faire l'objet d'une revue, mais un raccordement géométrique à 2 mètres ne constitue jamais une validation de nom ou de localité. Les 40 entrées sans candidat dans le masque de découverte exigent une recherche complémentaire et ne doivent pas être supprimées de l'inventaire.
+
+**Prochaine porte de passage :** revue d'identité/localité et de géométrie par rue, enrichissement du registre d'évidence, validation des tronçons acceptés, puis seulement implémentation native et tests Android. Aucun fichier OSM/MWM n'est modifié par cette procédure.
