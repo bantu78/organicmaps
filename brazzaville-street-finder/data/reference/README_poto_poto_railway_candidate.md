@@ -82,3 +82,19 @@ This resolves the naming question to a strong historical route match; it does **
 
 Official source: https://www.sgg.cg/JO/1970/congo-jo-1970-08.pdf#page=19
 Current legal control: https://www.sgg.cg/JO/2011/congo-jo-2011-21.pdf#page=5
+
+### Component 5 connected road chain and Madoukou bridge candidate
+
+The legal sequence is now represented by a continuous OSM way chain from the CFCO crossing to a mapped bridge at Madoukou:
+`23500640 → 336089344 → 336089339 → 336089343`.
+
+- Way 23500640: Rue d'Impfondo, `old_name=Rue Lénine`, includes CFCO crossing node 4551536266.
+- Way 336089344: short bridge segment on Rue d'Impfondo connecting the first road segment to way 336089339.
+- Way 336089339: continuous Rue d'Impfondo road geometry.
+- Way 336089343: bridge=yes segment on Rue d'Impfondo at the Madoukou crossing.
+- Way 1209618434: named Madoukou river; its endpoint is approximately 5.15 m from bridge way 336089343.
+- Way 336089341 (Rue Lenine) begins at the far-side node 3431715795 of bridge way 336089343.
+
+The assembled road chain contains 34 coordinates and is approximately **1,733 m** long from the CFCO crossing to the far side of the bridge. It is stored in `data/reference/poto_poto_rue_lenine_madoukou_boundary_candidate.geojson`.
+
+This is now a strong connected geometry candidate for legal component 5, supported by the 1970 official Rue Impfondo boundary sequence and the 2011 Rue Lénine description. It is not yet marked legally validated: the exact river/bridge intersection and the legal line placement still require visual review against available imagery or an official plan.
