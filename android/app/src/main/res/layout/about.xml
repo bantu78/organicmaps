@@ -119,7 +119,7 @@
         android:id="@+id/donate"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/margin_base" />
+        android:layout_marginTop="@dimen/margin_base" / android:visibility="gone">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -158,105 +158,105 @@
       style="@style/MwmWidget.TextView.Item"
       android:text="@string/faq"
       android:textAlignment="viewStart"
-      app:drawableStartCompat="@drawable/ic_question_mark" />
+      app:drawableStartCompat="@drawable/ic_question_mark" / android:visibility="gone">
 
     <TextView
         android:id="@+id/report"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/report_a_bug"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_report_a_bug" />
+        app:drawableStartCompat="@drawable/ic_report_a_bug" / android:visibility="gone">
 
     <TextView
         android:id="@+id/support_us"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/how_to_support_us"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_donate" />
+        app:drawableStartCompat="@drawable/ic_donate" / android:visibility="gone">
 
     <TextView
         android:id="@+id/news"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/news"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_news" />
+        app:drawableStartCompat="@drawable/ic_news" / android:visibility="gone">
 
     <TextView
         android:id="@+id/rate"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/rate_the_app"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_rate" />
+        app:drawableStartCompat="@drawable/ic_rate" / android:visibility="gone">
 
     <TextView
         android:id="@+id/telegram"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/telegram"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_telegram" />
+        app:drawableStartCompat="@drawable/ic_telegram" / android:visibility="gone">
 
     <TextView
         android:id="@+id/github"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/github"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_github" />
+        app:drawableStartCompat="@drawable/ic_github" / android:visibility="gone">
 
     <TextView
         android:id="@+id/web"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/website"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_website" />
+        app:drawableStartCompat="@drawable/ic_website" / android:visibility="gone">
 
     <TextView
         android:id="@+id/email"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/email"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_email" />
+        app:drawableStartCompat="@drawable/ic_email" / android:visibility="gone">
 
     <TextView
         android:id="@+id/matrix"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/matrix"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_matrix" />
+        app:drawableStartCompat="@drawable/ic_matrix" / android:visibility="gone">
 
     <TextView
         android:id="@+id/mastodon"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/mastodon"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_mastodon" />
+        app:drawableStartCompat="@drawable/ic_mastodon" / android:visibility="gone">
 
     <TextView
         android:id="@+id/facebook"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/facebook"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_facebook" />
+        app:drawableStartCompat="@drawable/ic_facebook" / android:visibility="gone">
 
     <TextView
         android:id="@+id/twitter"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/twitter"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_twitterx" />
+        app:drawableStartCompat="@drawable/ic_twitterx" / android:visibility="gone">
 
     <TextView
         android:id="@+id/instagram"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/instagram"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_instagram" />
+        app:drawableStartCompat="@drawable/ic_instagram" / android:visibility="gone">
 
     <TextView
         android:id="@+id/openstreetmap"
         style="@style/MwmWidget.TextView.Item"
         android:text="@string/openstreetmap"
         android:textAlignment="viewStart"
-        app:drawableStartCompat="@drawable/ic_openstreetmap" />
+        app:drawableStartCompat="@drawable/ic_openstreetmap" / android:visibility="gone">
 
     <View
         android:layout_width="match_parent"
