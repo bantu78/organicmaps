@@ -397,3 +397,16 @@ Le fichier `data/map/poto_poto_registry_points.geojson` expose les coordonnées 
 - chaque point porte un identifiant stable `record_id`, le numéro du registre, le nom et la provenance.
 
 Cette couche ponctuelle est indépendante de `poto_poto_streets.geojson`, qui reste réservée aux géométries linéaires validées. Elle n'effectue aucun tracé de rue. Le PDF source indique que les coordonnées en gras sont des repères géoréférencés vérifiés et que les autres sont des estimations par maille ; consulter le document source pour cette distinction avant tout usage cadastral.
+
+## Registre cadastral corrigé — revue géométrique du 7 décembre 2026
+
+Le classeur utilisateur `registre_poto_poto_coordonnees_corrigees.xlsx` a été analysé. La feuille « Registre des voies » contient 112 enregistrements exploitables (104 numéros principaux, avec entrées bis/compléments), dont 112 coordonnées finales. Les lignes de méthode/légende en bas de feuille ne sont pas des rues.
+
+La revue ne traite jamais une coordonnée comme un tracé. Les champs `OSM : voie (way id)` sont des candidats à confronter à la géométrie complète et au nom du way. Résultat de la revue :
+- 5 correspondances cohérentes Poto-Poto ont été relues avec l'API OSM `/api/0.6/way/{id}/full` ; le nom OSM correspond exactement au registre et le point final est sur le way : Avenue Nelson Mandela (322380591), Rue Louingui (50491972), Rue Enyelle (325876794), Rue Gouverneur Général Bayardelle (23342581), Rue de Maya-Maya (737187627).
+- 36 lignes avec way OSM restent conflictuelles ou non vérifiées (écart important, autre arrondissement, ou nom OSM différent).
+- 71 lignes n'ont pas d'identifiant OSM candidat dans le classeur.
+
+Les cinq ways confirmés comme géométries OSM candidates sont consignés dans `data/registry/street_segments.csv` avec la preuve `E-OSM-2026-12-07`. Cette validation porte uniquement sur ces segments existants, pas sur l'étendue complète des rues. Elle ne crée aucune nouvelle ligne routière. Les 107 autres enregistrements restent à rapprocher des ways existants avant toute affectation de nom.
+
+**Règle de rendu StreetFinder :** utiliser les coordonnées finales comme ancres de recherche, retrouver le way routier existant, puis dessiner le nom comme texte de chemin aligné sur sa géométrie. Ne jamais afficher l'ancre sous forme de pin/cercle, ni déplacer un nom sur un way éloigné pour forcer une correspondance.
