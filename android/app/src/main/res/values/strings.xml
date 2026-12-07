@@ -35,9 +35,9 @@
     <string name="country_status_download_failed">Download has failed</string>
     <!-- Button text for the button under the country_status_download_failed message -->
     <string name="try_again">Try Again</string>
-    <string name="about_menu_title">About Organic Maps</string>
+    <string name="about_menu_title">About NZELA</string>
     <!-- Text in About screen -->
-    <string name="about_headline">Free for everyone, made with love</string>
+    <string name="about_headline">NZELA — The map of your streets</string>
     <!-- Text in About screen -->
     <string name="about_proposition_1">• No ads, no tracking, no data collection</string>
     <!-- Text in About screen -->
@@ -45,8 +45,12 @@
     <!-- Text in About screen -->
     <string name="about_proposition_3">• Fast, minimalist, developed by the community</string>
     <!-- Text in About screen -->
-    <string name="about_developed_by_enthusiasts">Open-source application created by enthusiasts and volunteers.</string>
+    <string name="about_developed_by_enthusiasts">An application designed and developed in Brazzaville, Republic of the Congo.</string>
     <!-- The button that opens system location settings -->
+    <string name="about_creator_title">Created by</string>
+    <string name="about_creator_bio">Bantou Franck Tendel is a web and mobile application developer and graphic designer based in Brazzaville, Republic of the Congo.</string>
+    <string name="about_creator_phone">Phone: +242 06 897 31 25</string>
+    <string name="about_creator_email">Email: tendelbantou@gmail.com</string>
     <string name="location_settings">Location Settings</string>
     <string name="close">Close</string>
     <string name="unsupported_phone">The app requires hardware accelerated OpenGL. Unfortunately, your device is not supported.</string>
