@@ -31,7 +31,8 @@ final class StreetFinderRoadLabelsImporter
     boolean hasCurrentCategory = false;
     for (BookmarkCategory category : BookmarkManager.INSTANCE.getCategories())
     {
-      if (category.getName().startsWith(CATEGORY_PREFIX))
+      if (category.getName().startsWith(CATEGORY_PREFIX) ||
+          "StreetFinder — Poto-Poto".equals(category.getName()))
       {
         boolean constCurrentVersion = CATEGORY_NAME.equals(category.getName());
         category.setVisibility(constCurrentVersion);
