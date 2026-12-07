@@ -3513,7 +3513,9 @@
         "source": "OpenStreetMap API full way; Nominatim reverse at corrected workbook anchor",
         "locality_note": "Poto-Poto",
         "license": "ODbL",
-        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification."
+        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification.",
+        "anchor_lat": -4.2656,
+        "anchor_lon": 15.2834
       },
       "geometry": {
         "type": "LineString",
@@ -3908,7 +3910,9 @@
         "source": "OpenStreetMap API full way; Nominatim reverse at corrected workbook anchor",
         "locality_note": "Poto-Poto",
         "license": "ODbL",
-        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification."
+        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification.",
+        "anchor_lat": -4.2606,
+        "anchor_lon": 15.2782
       },
       "geometry": {
         "type": "LineString",
@@ -4044,7 +4048,9 @@
         "source": "OpenStreetMap API full way; Nominatim reverse at corrected workbook anchor",
         "locality_note": "Poto-Poto suburb; Moungali city-district boundary",
         "license": "ODbL",
-        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification."
+        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification.",
+        "anchor_lat": -4.256,
+        "anchor_lon": 15.2778
       },
       "geometry": {
         "type": "LineString",
