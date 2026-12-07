@@ -180,7 +180,7 @@ public final class StreetNameOverrides
   {
     int count = 0;
     for (Map.Entry<String, ?> entry : preferences(context).getAll().entrySet())
-      if (entry.getValue() instanceof String && !((String) entry.getValue()).trim().isEmpty())
+      if (!entry.getKey().endsWith("|geometry") && entry.getValue() instanceof String && !((String) entry.getValue()).trim().isEmpty())
         count++;
     return count;
   }
