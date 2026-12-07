@@ -34,6 +34,11 @@ public class PlacePageButtonFactory
         titleId = R.string.delete;
         yield R.drawable.ic_bookmarks_on;
       }
+      case STREET_NAME_EDIT ->
+      {
+        titleId = R.string.streetfinder_name_road;
+        yield R.drawable.ic_edit;
+      }
       case TRACK_RECORDING_SAVE ->
       {
         titleId = R.string.save;
