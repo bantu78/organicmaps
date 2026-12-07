@@ -30,6 +30,7 @@ import androidx.interpolator.view.animation.FastOutSlowInInterpolator;
 import androidx.lifecycle.Observer;
 import androidx.lifecycle.ViewModelProvider;
 import app.organicmaps.MwmActivity;
+import app.organicmaps.StreetFinderCustomLabels;
 import app.organicmaps.R;
 import app.organicmaps.api.Const;
 import app.organicmaps.bookmarks.ChooseBookmarkCategoryFragment;
@@ -562,9 +563,13 @@ public class PlacePageController
           if (name.isEmpty())
             return;
           StreetNameOverrides.put(requireContext(), road, name);
+          StreetFinderCustomLabels.refresh(requireActivity());
         });
     if (currentName != null)
-      builder.setNeutralButton(R.string.delete, (dialog, which) -> StreetNameOverrides.remove(requireContext(), road));
+      builder.setNeutralButton(R.string.delete, (dialog, which) -> {
+        StreetNameOverrides.remove(requireContext(), road);
+        StreetFinderCustomLabels.refresh(requireActivity());
+      });
     mAlertDialog = builder.show();
   }
 
