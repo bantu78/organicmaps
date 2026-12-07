@@ -983,6 +983,15 @@ drape_ptr<UserLineRenderParams> DrapeEngine::GenerateLineRenderInfo(UserLineMark
   renderInfo->m_depthLayer = mark->GetDepthLayer();
   renderInfo->m_visible = mark->IsVisible();
   renderInfo->m_hasDirection = mark->HasDirection();
+  renderInfo->m_markId = mark->GetId();
+  std::string const name = mark->GetName();
+  constexpr std::string_view kStreetFinderPrefix = "SF:";
+  if (name.starts_with(kStreetFinderPrefix))
+  {
+    renderInfo->m_isStreetFinderLabel = true;
+    renderInfo->m_name = name.substr(kStreetFinderPrefix.size());
+    renderInfo->m_hasDirection = false;
+  }
 
   mark->ForEachGeometry([&renderInfo](std::vector<m2::PointD> && points) { renderInfo->AddSpline(points); });
 
