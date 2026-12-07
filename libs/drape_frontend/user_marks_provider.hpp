@@ -128,6 +128,8 @@ public:
   virtual float GetDepth(size_t layerIndex) const = 0;
   virtual bool IsVisible() const = 0;
   virtual bool HasDirection() const = 0;
+  // Optional display name for path-aligned user-line labels.
+  virtual std::string GetName() const { return {}; }
 
   using GeometryFnT = std::function<void(std::vector<m2::PointD> &&)>;
   virtual void ForEachGeometry(GeometryFnT && fn) const = 0;
