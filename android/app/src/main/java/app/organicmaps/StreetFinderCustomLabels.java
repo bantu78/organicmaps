@@ -11,7 +11,7 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 
 /** Rebuilds the invisible KML path layer used to render user-assigned street names. */
-final class StreetFinderCustomLabels
+public final class StreetFinderCustomLabels
 {
   private static final String TAG = "StreetFinderCustomLabels";
   private static final String CATEGORY_NAME = "StreetFinder — Noms personnalisés";
@@ -19,7 +19,7 @@ final class StreetFinderCustomLabels
 
   private StreetFinderCustomLabels() {}
 
-  static void refresh(Activity activity)
+  public static void refresh(Activity activity)
   {
     File target = new File(activity.getFilesDir(), FILE_NAME);
     try (FileOutputStream output = new FileOutputStream(target))
