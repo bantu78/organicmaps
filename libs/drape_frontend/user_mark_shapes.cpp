@@ -5,6 +5,7 @@
 #include "drape_frontend/line_shape.hpp"
 #include "drape_frontend/map_shape.hpp"
 #include "drape_frontend/path_symbol_shape.hpp"
+#include "drape_frontend/path_text_shape.hpp"
 #include "drape_frontend/poi_symbol_shape.hpp"
 #include "drape_frontend/shape_view_params.hpp"
 #include "drape_frontend/text_layout.hpp"
@@ -829,7 +830,8 @@ void CacheUserLines(ref_ptr<dp::GraphicsContext> context, TileKey const & tileKe
     double const radius = (kTrackEndpointRadius + kTrackEndpointOutlineWidth) * vs * pixelToGlobalScale;
     source.ForEachUniqueTrack(tileKey.m_zoomLevel, renderParams, [&](UserLineRenderParams const & renderInfo)
     {
-      if (!renderInfo.m_hasDirection || renderInfo.m_layers.empty() || renderInfo.m_splines.empty())
+      if (renderInfo.m_isStreetFinderLabel || !renderInfo.m_hasDirection || renderInfo.m_layers.empty() ||
+          renderInfo.m_splines.empty())
         return;
 
       auto const & topLayer = GetTopLayer(renderInfo);
@@ -855,8 +857,41 @@ void CacheUserLines(ref_ptr<dp::GraphicsContext> context, TileKey const & tileKe
 
   source.ForEachUniqueTrack(tileKey.m_zoomLevel, renderParams, [&](UserLineRenderParams const & renderInfo)
   {
-    if (renderInfo.m_layers.empty() || renderInfo.m_splines.empty())
+    if (renderInfo.m_splines.empty() || (!renderInfo.m_isStreetFinderLabel && renderInfo.m_layers.empty()))
       return;
+
+    if (renderInfo.m_isStreetFinderLabel)
+    {
+      // StreetFinder labels reuse the existing path-text renderer. The imported KML tracks only
+      // provide road geometry; their colored track strokes and endpoint markers are deliberately
+      // suppressed so the underlying Organic Maps road remains the only visible line.
+      uint32_t textIndex = kStartUserMarkOverlayIndex;
+      for (auto const & sourceSpline : renderInfo.m_splines)
+      {
+        auto const clippedSplines = m2::ClipSplineByRect(tileRect, sourceSpline);
+        for (auto const & clippedSpline : clippedSplines)
+        {
+          PathTextViewParams params;
+          params.m_tileCenter = tileRect.Center();
+          params.m_depthLayer = DepthLayer::OverlayLayer;
+          params.m_depthTestEnabled = false;
+          params.m_depth = 0.0f;
+          params.m_minVisibleScale = 13;
+          params.m_markId = renderInfo.m_markId;
+          params.m_mainText = renderInfo.m_name;
+          params.m_textFont.m_size = static_cast<float>(12.0 * vs);
+          params.m_textFont.m_color = dp::Color::Black();
+          params.m_textFont.m_outlineColor = dp::Color::White();
+          params.m_baseGtoPScale = 1.0 / pixelToGlobalScale;
+          params.m_allowRepositioning = true;
+
+          auto shape = make_unique_dp<PathTextShape>(clippedSpline, params, tileKey, textIndex++);
+          if (shape->CalculateLayout(textures))
+            shape->Draw(context, make_ref(&batcher), textures);
+        }
+      }
+      return;
+    }
 
     auto const & topLayer = GetTopLayer(renderInfo);
     // All stroke layers share the spline; selection borders surround the widest layer, below every stroke.
