@@ -29,7 +29,7 @@ public:
 
   kml::TrackData const & GetData() const { return m_data; }
 
-  std::string GetName() const;
+  std::string GetName() const override;
   void SetName(std::string const & name);
   std::string GetDescription() const;
   void SetDescription(std::string const & description);
