@@ -67,6 +67,20 @@ jobject CreateMapObject(JNIEnv * env, place_page::Info const & info, int mapObje
   );
   // clang-format on
 
+  if (info.IsFeature())
+  {
+    // Feature indexes are meaningful only within the exact map name and map version.
+    // Java persists all three values and can reject overrides after a map update.
+    static jfieldID const mwmNameId =
+        env->GetFieldID(g_mapObjectClazz, "mFeatureMwmName", "Ljava/lang/String;");
+    static jfieldID const mwmVersionId = env->GetFieldID(g_mapObjectClazz, "mFeatureMwmVersion", "J");
+    static jfieldID const featureIndexId = env->GetFieldID(g_mapObjectClazz, "mFeatureIndex", "I");
+    jni::TScopedLocalRef const mwmName(env, jni::ToJavaString(env, info.GetID().GetMwmName()));
+    env->SetObjectField(mapObject, mwmNameId, mwmName.get());
+    env->SetLongField(mapObject, mwmVersionId, static_cast<jlong>(info.GetID().GetMwmVersion()));
+    env->SetIntField(mapObject, featureIndexId, static_cast<jint>(info.GetID().m_index));
+  }
+
   if (parseMeta)
     InjectMetadata(env, g_mapObjectClazz, mapObject, info);
   return mapObject;
