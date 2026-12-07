@@ -74,6 +74,9 @@ struct UserLineRenderParams
   std::vector<m2::SharedSpline> m_splines;
   bool m_visible = true;
   bool m_hasDirection = true;
+  kml::TrackId m_markId = kml::kInvalidTrackId;
+  std::string m_name;
+  bool m_isStreetFinderLabel = false;
 };
 
 struct UserAreaRenderParams
