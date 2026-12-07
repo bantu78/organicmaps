@@ -1,6 +1,8 @@
 package app.organicmaps.widget;
 
 import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Handler;
 import android.os.Looper;
 import android.util.AttributeSet;
@@ -86,13 +88,15 @@ public class DonationView extends FrameLayout
 
   private void runDonate()
   {
-    if (mOnDonateClickListener != null)
-      mOnDonateClickListener.run();
+    final Uri supportUri = Uri.parse("https://wa.me/24268973125?text=Bonjour%2C%20je%20souhaite%20soutenir%20NZELA.");
+    final Intent intent = new Intent(Intent.ACTION_VIEW, supportUri);
+    getContext().startActivity(intent);
+    Framework.nativeDidShowDonationPage();
   }
 
   private void runDonateAnimationAndThen(@NonNull Runnable after)
   {
-    if (mAnimating || mOnDonateClickListener == null)
+    if (mAnimating)
       return;
 
     final View target = (mCardRoot != null) ? mCardRoot : this;
