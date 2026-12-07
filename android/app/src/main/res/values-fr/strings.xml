@@ -43,7 +43,7 @@
     <!-- Text in About screen -->
     <string name="about_proposition_2">• Préserve la batterie, fonctionne hors ligne</string>
     <!-- Text in About screen -->
-    <string name="about_proposition_3">• Rapide, minimaliste, développé par la communauté</string>
+    <string name="about_proposition_3">• Rapide, minimaliste, conçu pour les rues et adresses locales</string>
     <!-- Text in About screen -->
     <string name="about_developed_by_enthusiasts">Une application conçue et développée au Congo-Brazzaville.</string>
     <!-- The button that opens system location settings -->
@@ -447,7 +447,7 @@
     <!-- Text in About and OSM Login screens. First %@ is replaced by a local, human readable date. -->
     <string name="osm_presentation">Données OpenStreetMap créées par la communauté en date du %s. Pour en savoir plus sur la façon de modifier et de mettre à jour la carte, consultez le site OpenStreetMap.org.</string>
     <!-- OSM explanation on Android login screen -->
-    <string name="login_osm_presentation">OpenStreetMap.org (OSM) est un projet communautaire visant à créer une carte libre et ouverte. C\'est la principale source de données cartographiques d\'NZELA et son fonctionnement est similaire à celui de Wikipédia. Vous pouvez ajouter ou modifier des lieux et ils deviennent accessibles à des millions d\'utilisateurs dans le monde entier.\nRejoignez la communauté et aidez-nous à créer une meilleure carte pour tout le monde !</string>
+    <string name="login_osm_presentation">OpenStreetMap.org (OSM) est un projet communautaire visant à créer une carte libre et ouverte. C\'est la principale source de données cartographiques de NZELA et son fonctionnement est similaire à celui de Wikipédia. Vous pouvez ajouter ou modifier des lieux et ils deviennent accessibles à des millions d\'utilisateurs dans le monde entier.\nRejoignez la communauté et aidez-nous à créer une meilleure carte pour tout le monde !</string>
     <string name="login_to_make_edits_visible">Créez un compte OpenStreetMap ou connectez-vous pour publier vos modifications de cartes dans le monde entier.</string>
     <!-- Downloaded 10 **of** 20 <- it is that "of" -->
     <string name="downloader_of">%1$d sur %2$d</string>
@@ -549,9 +549,9 @@
     <string name="placepage_add_stop">Ajouter un arrêt</string>
     <string name="drag_to_reorder">Réorganiser</string>
     <!-- Alert to ask user relogin to OpenStreetMap with OAuth2 flow after OAuth1 authentication is deprecated. -->
-    <string name="alert_reauth_message">Connectez-vous à OpenStreetMap pour télécharger automatiquement toutes vos modifications de cartes. En savoir plus <a href="https://github.com/organicmaps/organicmaps/issues/6144">ici</a>.</string>
+    <string name="alert_reauth_message">Connectez-vous à OpenStreetMap pour télécharger automatiquement toutes vos modifications de cartes. En savoir plus <a href="https://wiki.openstreetmap.org/wiki/FR:Help">ici</a>.</string>
     <string name="dialog_error_storage_title">Problème d\'accès au stockage</string>
-    <string name="dialog_error_storage_message">Le stockage externe n\'est pas disponible. La carte SD a probablement été enlevée, endommagée ou le système est en lecture seule. Veuillez vérifier votre carte SD ou nous contacter via support\@organicmaps.app</string>
+    <string name="dialog_error_storage_message">Le stockage externe n\'est pas disponible. La carte SD a probablement été enlevée, endommagée ou le système est en lecture seule. Veuillez vérifier votre carte SD ou nous contacter via tendelbantou@gmail.com</string>
     <string name="setting_emulate_bad_storage">Émuler le mauvais stockage</string>
     <string name="error_enter_correct_name">Veuillez entrer un nom correct</string>
     <string name="bookmark_lists">Listes</string>
@@ -785,7 +785,7 @@
     <string name="instagram_url"></string>
     <!-- A link to the TTS FAQ -->
     <string name="tts_info_link"></string>
-    <!-- Include only languages supported on the website, add new translations here: https://github.com/organicmaps/website/tree/master/content -->
+    <!-- Include only languages supported on the website, add new translations here: https://www.openstreetmap.org/ -->
     <string name="translated_om_site_url"></string>
     <!-- Link to OSM wiki for Editor, Profile and About pages -->
     <string name="osm_wiki_about_url">https://wiki.openstreetmap.org/wiki/FR:About_OpenStreetMap</string>
