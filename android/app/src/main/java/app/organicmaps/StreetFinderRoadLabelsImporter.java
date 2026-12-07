@@ -15,8 +15,9 @@ final class StreetFinderRoadLabelsImporter
 {
   private static final String TAG = "StreetFinderRoadLabels";
   private static final String PREFS = "streetfinder_road_labels";
-  private static final String PREF_IMPORTED = "poto_poto_road_labels_imported";
-  private static final String CATEGORY_NAME = "StreetFinder — Libellés Poto-Poto";
+  private static final String PREF_IMPORTED = "poto_poto_road_labels_v2_imported";
+  private static final String CATEGORY_PREFIX = "StreetFinder — Libellés Poto-Poto";
+  private static final String CATEGORY_NAME = "StreetFinder — Libellés Poto-Poto v2";
   private static final String ASSET_NAME = "poto_poto_street_labels.kml";
 
   private StreetFinderRoadLabelsImporter() {}
@@ -27,14 +28,20 @@ final class StreetFinderRoadLabelsImporter
     if (prefs.getBoolean(PREF_IMPORTED, false))
       return;
 
+    boolean hasCurrentCategory = false;
     for (BookmarkCategory category : BookmarkManager.INSTANCE.getCategories())
     {
-      if (CATEGORY_NAME.equals(category.getName()))
+      if (category.getName().startsWith(CATEGORY_PREFIX))
       {
-        category.setVisibility(true);
-        prefs.edit().putBoolean(PREF_IMPORTED, true).apply();
-        return;
+        boolean constCurrentVersion = CATEGORY_NAME.equals(category.getName());
+        category.setVisibility(constCurrentVersion);
+        hasCurrentCategory |= constCurrentVersion;
       }
+    }
+    if (hasCurrentCategory)
+    {
+      prefs.edit().putBoolean(PREF_IMPORTED, true).apply();
+      return;
     }
 
     File target = new File(activity.getFilesDir(), ASSET_NAME);
