@@ -742,6 +742,9 @@ public class PlacePageController
   private void updateButtons(MapObject mapObject, boolean showBackButton, boolean showRoutingButton)
   {
     List<PlacePageButtons.ButtonType> buttons = new ArrayList<>();
+    if (mapObject.isRoadFeature())
+      buttons.add(PlacePageButtons.ButtonType.STREET_NAME_EDIT);
+
     PlacePageButtons.ButtonType roadAvoidButton = toPlacePageButton(mapObject.getRoadWarningMarkType());
     if (roadAvoidButton != null && !RoutingController.get().isFollowingTrack())
     {
@@ -756,8 +759,6 @@ public class PlacePageController
       if (showBackButton)
         buttons.add(PlacePageButtons.ButtonType.BACK);
 
-      if (mapObject.isRoadFeature())
-        buttons.add(PlacePageButtons.ButtonType.STREET_NAME_EDIT);
 
       boolean needToShowRoutingButtons =
           (RoutingController.get().isPlanning() || showRoutingButton) && !mapObject.isTrackRecording();
