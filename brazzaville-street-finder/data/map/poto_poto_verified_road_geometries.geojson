@@ -12,7 +12,8 @@
         "osm_name": "Avenue Albert 1er",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/37704069/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -53,7 +54,8 @@
         "osm_name": "Avenue Albert Bassandza",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/23382945/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -162,7 +164,8 @@
         "highway": "secondary",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/4692540/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -348,7 +351,8 @@
         "highway": "secondary",
         "anchor_distance_m": 21,
         "source": "OpenStreetMap API /api/0.6/way/37368717/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -406,7 +410,8 @@
         "highway": "secondary",
         "anchor_distance_m": 26,
         "source": "OpenStreetMap API /api/0.6/way/422488346/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -451,7 +456,8 @@
         "osm_name": "Avenue de la Libération de Paris",
         "highway": "tertiary",
         "source": "OpenStreetMap API /api/0.6/way/4692437/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -553,7 +559,8 @@
         "highway": "secondary",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/37362778/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -814,7 +821,8 @@
         "highway": "unclassified",
         "anchor_distance_m": 25,
         "source": "OpenStreetMap API /api/0.6/way/37363828/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -851,7 +859,8 @@
         "osm_name": "Avenue du Chaillu",
         "highway": "tertiary",
         "source": "OpenStreetMap API /api/0.6/way/37359859/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -966,7 +975,8 @@
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/627744169/full; Nominatim reverse match",
         "license": "ODbL",
-        "locality_note": "Nominatim city_district=Poto-Poto; suburb=Moungali, boundary discrepancy noted"
+        "locality_note": "Nominatim city_district=Poto-Poto; suburb=Moungali, boundary discrepancy noted",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1004,7 +1014,8 @@
         "highway": "unclassified",
         "anchor_distance_m": 49,
         "source": "OpenStreetMap API /api/0.6/way/4692452/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1089,7 +1100,8 @@
         "osm_name": "Avenue Nelson Mandela",
         "highway": "tertiary",
         "source": "OpenStreetMap API /api/0.6/way/322380591/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1155,7 +1167,8 @@
         "highway": "secondary",
         "anchor_distance_m": 18,
         "source": "OpenStreetMap API /api/0.6/way/4692537/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1261,7 +1274,8 @@
         "highway": "primary",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/277890150/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1315,7 +1329,8 @@
         "highway": "primary",
         "anchor_distance_m": 36,
         "source": "OpenStreetMap API /api/0.6/way/4692249/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1561,7 +1576,8 @@
         "highway": "secondary",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/4692262/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1778,7 +1794,8 @@
         "osm_name": "Rue Bacongo",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/50492030/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1867,7 +1884,8 @@
         "osm_name": "Rue Bakotas",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/129265877/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -1917,7 +1935,8 @@
         "highway": "residential",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/37358135/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2040,7 +2059,8 @@
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/37364662/full; Nominatim reverse match",
         "license": "ODbL",
-        "locality_note": "Poto-Poto"
+        "locality_note": "Poto-Poto",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2070,7 +2090,8 @@
         "highway": "residential",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/50492033/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2160,7 +2181,8 @@
         "highway": "tertiary",
         "anchor_distance_m": 5,
         "source": "OpenStreetMap API /api/0.6/way/4692536/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2241,7 +2263,8 @@
         "osm_name": "Rue Colbert",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/23342383/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2283,7 +2306,8 @@
         "highway": "tertiary",
         "anchor_distance_m": 13,
         "source": "OpenStreetMap API /api/0.6/way/322380590/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2376,7 +2400,8 @@
         "osm_name": "Rue de la Musique Tambourinée",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/37362863/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2457,7 +2482,8 @@
         "osm_name": "Rue de Maya-Maya",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/737187627/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2538,7 +2564,8 @@
         "osm_name": "Rue de Reims",
         "highway": "unclassified",
         "source": "OpenStreetMap API /api/0.6/way/23342445/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2587,7 +2614,8 @@
         "osm_name": "Rue des Balaris",
         "highway": "secondary",
         "source": "OpenStreetMap API /api/0.6/way/331592700/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2664,7 +2692,8 @@
         "osm_name": "Rue du 18 Mars 1977",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/48986325/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2717,7 +2746,8 @@
         "osm_name": "Rue du Colonel Brisset",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/23342586/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2754,7 +2784,8 @@
         "osm_name": "Rue Enyelle",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/325876794/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2779,7 +2810,8 @@
         "osm_name": "Rue Gouverneur Général Bayardelle",
         "highway": "unclassified",
         "source": "OpenStreetMap API /api/0.6/way/23342581/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2833,7 +2865,8 @@
         "highway": "residential",
         "anchor_distance_m": 2,
         "source": "OpenStreetMap API /api/0.6/way/50492025/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -2935,7 +2968,8 @@
         "highway": "residential",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/338536358/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -3032,7 +3066,8 @@
         "osm_name": "Rue Louingui",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/50491972/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -3129,7 +3164,8 @@
         "osm_name": "Rue Louis Trichot",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/37365590/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -3159,7 +3195,8 @@
         "highway": "residential",
         "anchor_distance_m": 0,
         "source": "OpenStreetMap API /api/0.6/way/50492019/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -3317,7 +3354,8 @@
         "highway": "residential",
         "anchor_distance_m": 1,
         "source": "OpenStreetMap API /api/0.6/way/50492015/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -3382,8 +3420,10 @@
         "osm_name": "Rue Mbochi",
         "highway": "secondary",
         "anchor_distance_m": 1,
-        "source": "OpenStreetMap API /api/0.6/way/336089321/full; Nominatim locality match",
-        "license": "ODbL"
+        "source": "OpenStreetMap API /api/0.6/way/336089321/full; Nominatim reverse at workbook anchor",
+        "license": "ODbL",
+        "status": "validated",
+        "locality_note": "Poto-Poto"
       },
       "geometry": {
         "type": "LineString",
@@ -3488,7 +3528,8 @@
         "osm_name": "Rue Mbokos",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/50491978/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -3553,7 +3594,8 @@
         "osm_name": "Rue Père Bressieux",
         "highway": "residential",
         "source": "OpenStreetMap API /api/0.6/way/50473825/full",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
@@ -3595,7 +3637,8 @@
         "highway": "residential",
         "anchor_distance_m": 1,
         "source": "OpenStreetMap API /api/0.6/way/50492013/full; Nominatim locality match",
-        "license": "ODbL"
+        "license": "ODbL",
+        "status": "validated"
       },
       "geometry": {
         "type": "LineString",
