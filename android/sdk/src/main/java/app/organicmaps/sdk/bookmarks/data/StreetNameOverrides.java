@@ -110,6 +110,71 @@ public final class StreetNameOverrides
       preferences(context).edit().remove(key(road)).remove(geometryKey(road)).apply();
   }
 
+  /** Builds an invisible KML path layer consumed by Organic Maps' SF: path-text renderer. */
+  @NonNull
+  public static String toKml(@NonNull Context context)
+  {
+    StringBuilder kml = new StringBuilder();
+    kml.append("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n")
+       .append("<kml xmlns=\"http://www.opengis.net/kml/2.2\"><Document>")
+       .append("<name>StreetFinder — Noms personnalisés</name>")
+       .append("<Style id=\"streetLabel\"><LineStyle><color>00000000</color><width>0</width></LineStyle></Style>");
+
+    for (Map.Entry<String, ?> entry : preferences(context).getAll().entrySet())
+    {
+      if (!(entry.getValue() instanceof String) || entry.getKey().endsWith("|geometry"))
+        continue;
+
+      String name = ((String) entry.getValue()).trim();
+      String encoded = preferences(context).getString(entry.getKey() + "|geometry", null);
+      if (name.isEmpty() || encoded == null)
+        continue;
+
+      String[] values = encoded.split(",");
+      if (values.length < 4 || values.length % 2 != 0)
+        continue;
+
+      StringBuilder coordinates = new StringBuilder();
+      boolean valid = true;
+      try
+      {
+        for (int i = 0; i < values.length; i += 2)
+        {
+          double lat = Double.parseDouble(values[i]);
+          double lon = Double.parseDouble(values[i + 1]);
+          if (!Double.isFinite(lat) || !Double.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180)
+          {
+            valid = false;
+            break;
+          }
+          if (coordinates.length() > 0)
+            coordinates.append(' ');
+          coordinates.append(lon).append(',').append(lat).append(",0");
+        }
+      }
+      catch (NumberFormatException e)
+      {
+        valid = false;
+      }
+
+      if (!valid)
+        continue;
+
+      kml.append("<Placemark><name>SF:").append(escapeXml(name))
+         .append("</name><styleUrl>#streetLabel</styleUrl><LineString><tessellate>1</tessellate><coordinates>")
+         .append(coordinates).append("</coordinates></LineString></Placemark>");
+    }
+
+    return kml.append("</Document></kml>").toString();
+  }
+
+  @NonNull
+  private static String escapeXml(@NonNull String value)
+  {
+    return value.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+                .replace("\"", "&quot;").replace("'", "&apos;");
+  }
+
   /** Number of locally named road features; useful for settings and diagnostics. */
   public static int count(@NonNull Context context)
   {
