@@ -135,7 +135,8 @@ public class MapObject implements PlacePageData
     mOsmDescription = source.readString();
     mRoadWarningMarkType = RoadWarningMarkType.values()[source.readInt()];
     mPreviewSubtitle = Objects.requireNonNull(source.readString());
-    mFeatureMwmName = Objects.requireNonNullElse(source.readString(), "");
+    String featureMwmName = source.readString();
+    mFeatureMwmName = featureMwmName == null ? "" : featureMwmName;
     mFeatureMwmVersion = source.readLong();
     mFeatureIndex = source.readInt();
     mRawTypes = source.createStringArrayList();
