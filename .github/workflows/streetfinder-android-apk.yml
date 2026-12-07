@@ -10,8 +10,13 @@ on:
       - "brazzaville-street-finder/data/map/poto_poto_registry_points.geojson"
       - "libs/map/framework.cpp"
       - "libs/map/framework.hpp"
+      - "libs/map/track.hpp"
       - "libs/drape_frontend/**"
   workflow_dispatch:
+
+concurrency:
+  group: streetfinder-android-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
