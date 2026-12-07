@@ -49,7 +49,7 @@
     <!-- The button that opens system location settings -->
     <string name="about_creator_title">À l’origine de NZELA</string>
     <string name="about_creator_bio">Bantou Franck Tendel est développeur d’applications web et mobiles, ainsi qu’infographiste, basé à Brazzaville, République du Congo.</string>
-    <string name="about_creator_phone">WhatsApp : &lt;a href="https://wa.me/24268973125"&gt;+242 06 897 31 25&lt;/a&gt;</string>
+    <string name="about_creator_phone">WhatsApp : <a href="https://wa.me/24268973125">+242 06 897 31 25</a></string>
     <string name="about_creator_email">E-mail : tendelbantou@gmail.com</string>
     <string name="location_settings">Paramètres de localisation</string>
     <string name="close">Fermer</string>
