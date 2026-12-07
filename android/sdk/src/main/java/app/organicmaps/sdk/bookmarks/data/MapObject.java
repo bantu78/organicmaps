@@ -81,6 +81,9 @@ public class MapObject implements PlacePageData
   private String mFeatureMwmName = "";
   private long mFeatureMwmVersion = -1;
   private int mFeatureIndex = -1;
+  // Exact selected road geometry as alternating latitude/longitude values.
+  @Nullable
+  private double[] mFeatureGeometry;
 
   public MapObject(@MapObjectType int mapObjectType, String title, @Nullable String secondaryTitle, String subtitle,
                    String address, double lat, double lon, String apiId, @Nullable RoutePointInfo routePointInfo,
@@ -139,6 +142,7 @@ public class MapObject implements PlacePageData
     mFeatureMwmName = featureMwmName == null ? "" : featureMwmName;
     mFeatureMwmVersion = source.readLong();
     mFeatureIndex = source.readInt();
+    mFeatureGeometry = source.createDoubleArray();
     mRawTypes = source.createStringArrayList();
   }
 
@@ -251,6 +255,13 @@ public class MapObject implements PlacePageData
   public int getFeatureIndex()
   {
     return mFeatureIndex;
+  }
+
+  /** Returns selected line geometry as [lat, lon, lat, lon, ...], or null for non-lines. */
+  @Nullable
+  public double[] getFeatureGeometry()
+  {
+    return mFeatureGeometry == null ? null : mFeatureGeometry.clone();
   }
 
   @NonNull
@@ -430,6 +441,7 @@ public class MapObject implements PlacePageData
     dest.writeString(mFeatureMwmName);
     dest.writeLong(mFeatureMwmVersion);
     dest.writeInt(mFeatureIndex);
+    dest.writeDoubleArray(mFeatureGeometry);
     // All collections are deserialized AFTER non-collection and primitive type objects,
     // so collections must be always serialized at the end.
     dest.writeStringList(mRawTypes);
