@@ -43,7 +43,22 @@ public final class StreetNameOverrides
     String normalizedName = streetName.trim();
     if (normalizedName.isEmpty())
       throw new IllegalArgumentException("Street name must not be empty");
-    preferences(context).edit().putString(key(road), normalizedName).apply();
+    double[] geometry = road.getFeatureGeometry();
+    if (geometry == null || geometry.length < 4 || geometry.length % 2 != 0)
+      throw new IllegalArgumentException("Selected road has no usable line geometry");
+
+    StringBuilder encodedGeometry = new StringBuilder();
+    for (double coordinate : geometry)
+    {
+      if (encodedGeometry.length() > 0)
+        encodedGeometry.append(',');
+      encodedGeometry.append(Double.toString(coordinate));
+    }
+
+    preferences(context).edit()
+        .putString(key(road), normalizedName)
+        .putString(geometryKey(road), encodedGeometry.toString())
+        .apply();
   }
 
   /** Returns the saved local name, or null when this exact map feature has no override. */
@@ -55,11 +70,44 @@ public final class StreetNameOverrides
     return preferences(context).getString(key(road), null);
   }
 
-  /** Removes the local override for the selected road feature. */
+  /** Returns the stored road geometry as alternating latitude/longitude values. */
+  @Nullable
+  public static double[] getGeometry(@NonNull Context context, @NonNull MapObject road)
+  {
+    if (!road.hasFeatureIdentity())
+      return null;
+
+    String encoded = preferences(context).getString(geometryKey(road), null);
+    if (encoded == null || encoded.isEmpty())
+      return null;
+
+    String[] values = encoded.split(",");
+    if (values.length < 4 || values.length % 2 != 0)
+      return null;
+
+    double[] geometry = new double[values.length];
+    try
+    {
+      for (int i = 0; i < values.length; ++i)
+        geometry[i] = Double.parseDouble(values[i]);
+    }
+    catch (NumberFormatException e)
+    {
+      return null;
+    }
+    return geometry;
+  }
+
+  private static String geometryKey(@NonNull MapObject road)
+  {
+    return key(road) + "|geometry";
+  }
+
+  /** Removes the local override and its saved geometry. */
   public static void remove(@NonNull Context context, @NonNull MapObject road)
   {
     if (road.hasFeatureIdentity())
-      preferences(context).edit().remove(key(road)).apply();
+      preferences(context).edit().remove(key(road)).remove(geometryKey(road)).apply();
   }
 
   /** Number of locally named road features; useful for settings and diagnostics. */
