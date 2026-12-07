@@ -86,6 +86,40 @@ def build_candidate_registry(review_csv: Path, streets_csv: Path):
     return segments, unresolved, counts
 
 
+def preserve_validated_segments(existing_path: Path, candidates: list[dict[str, str]]) -> tuple[list[dict[str, str]], int]:
+    """Keep accepted geometry rows when refreshing the pending discovery queue."""
+    preserved: list[dict[str, str]] = []
+    if existing_path.exists():
+        with existing_path.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle)
+            missing = set(SEGMENT_FIELDS) - set(reader.fieldnames or [])
+            if missing:
+                raise ValueError(f"{existing_path}: existing segment registry missing columns: {', '.join(sorted(missing))}")
+            preserved = [row for row in reader
+                         if row.get("geometry_status") == "validated" and row.get("review_status") == "accepted"]
+
+    accepted_by_way: dict[str, str] = {}
+    accepted_ids: set[str] = set()
+    for row in preserved:
+        way_id, street_id, segment_id = row["osm_way_id"], row["street_id"], row["segment_id"]
+        if way_id in accepted_by_way and accepted_by_way[way_id] != street_id:
+            raise ValueError(f"Validated OSM way {way_id} is assigned to conflicting master streets")
+        if segment_id in accepted_ids:
+            raise ValueError(f"Duplicate validated segment ID: {segment_id}")
+        accepted_by_way[way_id] = street_id
+        accepted_ids.add(segment_id)
+
+    merged = list(preserved)
+    for row in candidates:
+        accepted_street = accepted_by_way.get(row["osm_way_id"])
+        if accepted_street:
+            if accepted_street != row["street_id"]:
+                raise ValueError(f"OSM way {row['osm_way_id']} is already validated for {accepted_street}, not {row['street_id']}")
+            continue
+        merged.append(row)
+    return merged, len(preserved)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--review-csv", type=Path, required=True)
@@ -96,6 +130,9 @@ def main() -> int:
     args = parser.parse_args()
     try:
         segments, unresolved, counts = build_candidate_registry(args.review_csv, args.streets)
+        segments, preserved_count = preserve_validated_segments(args.segments_output, segments)
+        counts["preserved_validated_segments"] = preserved_count
+        counts["total_registry_segments_written"] = len(segments)
         write_rows(args.segments_output, SEGMENT_FIELDS, segments)
         write_rows(args.unresolved_output, UNRESOLVED_FIELDS, unresolved)
         if args.summary_output:
