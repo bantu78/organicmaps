@@ -3444,6 +3444,321 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "registry_number": "067",
+        "name": "Rue Kassai",
+        "osm_way_id": 324236614,
+        "osm_name": null,
+        "highway": "residential",
+        "anchor_distance_m": 4,
+        "status": "provisional",
+        "source": "OpenStreetMap API full way; Nominatim reverse at corrected workbook anchor",
+        "locality_note": "Poto-Poto",
+        "license": "ODbL",
+        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2830768,
+            -4.2664552
+          ],
+          [
+            15.2831465,
+            -4.2662471
+          ],
+          [
+            15.2832887,
+            -4.2659154
+          ],
+          [
+            15.2834468,
+            -4.2655884
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "registry_number": "077",
+        "name": "Rue Loangos",
+        "osm_way_id": 50492008,
+        "osm_name": null,
+        "highway": "residential",
+        "anchor_distance_m": 11,
+        "status": "provisional",
+        "source": "OpenStreetMap API full way; Nominatim reverse at corrected workbook anchor",
+        "locality_note": "Poto-Poto",
+        "license": "ODbL",
+        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2786753,
+            -4.2599925
+          ],
+          [
+            15.2783595,
+            -4.2603171
+          ],
+          [
+            15.2779851,
+            -4.2606708
+          ],
+          [
+            15.2776802,
+            -4.2609403
+          ],
+          [
+            15.2773393,
+            -4.2612334
+          ],
+          [
+            15.2768446,
+            -4.2616866
+          ],
+          [
+            15.2763584,
+            -4.2620858
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "registry_number": "101",
+        "name": "Rue M'Vouti",
+        "osm_way_id": 37360775,
+        "osm_name": null,
+        "highway": "residential",
+        "anchor_distance_m": 7,
+        "status": "provisional",
+        "source": "OpenStreetMap API full way; Nominatim reverse at corrected workbook anchor",
+        "locality_note": "Poto-Poto suburb; Moungali city-district boundary",
+        "license": "ODbL",
+        "review_note": "Workbook coordinate_action=À lever; do not treat as fully validated until field verification."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2883277,
+            -4.2683791
+          ],
+          [
+            15.2879697,
+            -4.2680004
+          ],
+          [
+            15.2878444,
+            -4.2678894
+          ],
+          [
+            15.2874537,
+            -4.2674413
+          ],
+          [
+            15.2872744,
+            -4.2672087
+          ],
+          [
+            15.2869686,
+            -4.2668141
+          ],
+          [
+            15.286679,
+            -4.2664798
+          ],
+          [
+            15.2863651,
+            -4.2661454
+          ],
+          [
+            15.2860755,
+            -4.2657817
+          ],
+          [
+            15.2857388,
+            -4.2653844
+          ],
+          [
+            15.2854532,
+            -4.26503
+          ],
+          [
+            15.2852815,
+            -4.2648401
+          ],
+          [
+            15.2851528,
+            -4.264685
+          ],
+          [
+            15.2851037,
+            -4.2646296
+          ],
+          [
+            15.2848685,
+            -4.264364
+          ],
+          [
+            15.2848181,
+            -4.2643041
+          ],
+          [
+            15.2845735,
+            -4.2640136
+          ],
+          [
+            15.284275,
+            -4.2636879
+          ],
+          [
+            15.2839753,
+            -4.2633135
+          ],
+          [
+            15.283809,
+            -4.2631363
+          ],
+          [
+            15.2836588,
+            -4.2629745
+          ],
+          [
+            15.2833947,
+            -4.2626442
+          ],
+          [
+            15.2830889,
+            -4.2623178
+          ],
+          [
+            15.2828034,
+            -4.2619672
+          ],
+          [
+            15.282524,
+            -4.2616422
+          ],
+          [
+            15.2823633,
+            -4.2614779
+          ],
+          [
+            15.2821995,
+            -4.2612902
+          ],
+          [
+            15.2818886,
+            -4.2609279
+          ],
+          [
+            15.2815972,
+            -4.2605807
+          ],
+          [
+            15.2813003,
+            -4.2602108
+          ],
+          [
+            15.2809813,
+            -4.2598315
+          ],
+          [
+            15.2806804,
+            -4.2594872
+          ],
+          [
+            15.280364,
+            -4.2591207
+          ],
+          [
+            15.2800374,
+            -4.2587357
+          ],
+          [
+            15.2798983,
+            -4.2585704
+          ],
+          [
+            15.2797012,
+            -4.2583468
+          ],
+          [
+            15.2790806,
+            -4.2576165
+          ],
+          [
+            15.2786855,
+            -4.2571644
+          ],
+          [
+            15.278408,
+            -4.2568114
+          ],
+          [
+            15.2780966,
+            -4.2564555
+          ],
+          [
+            15.2778224,
+            -4.2561243
+          ],
+          [
+            15.2776855,
+            -4.2559678
+          ],
+          [
+            15.2775467,
+            -4.255816
+          ],
+          [
+            15.2772583,
+            -4.2554657
+          ],
+          [
+            15.2769759,
+            -4.2551242
+          ],
+          [
+            15.2766661,
+            -4.2547881
+          ],
+          [
+            15.2763894,
+            -4.2544224
+          ],
+          [
+            15.2760832,
+            -4.2540813
+          ],
+          [
+            15.2757821,
+            -4.2537335
+          ],
+          [
+            15.2755062,
+            -4.2534349
+          ],
+          [
+            15.2753089,
+            -4.2532182
+          ],
+          [
+            15.2751104,
+            -4.2529684
+          ]
+        ]
+      }
     }
   ]
 }
