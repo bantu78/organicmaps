@@ -860,6 +860,45 @@
     {
       "type": "Feature",
       "properties": {
+        "registry_number": "023",
+        "name": "Avenue Loutassi",
+        "osm_way_id": 627744169,
+        "osm_name": "Avenue Loutassi",
+        "highway": "secondary",
+        "anchor_distance_m": 0,
+        "source": "OpenStreetMap API /api/0.6/way/627744169/full; Nominatim reverse match",
+        "license": "ODbL",
+        "locality_note": "Nominatim city_district=Poto-Poto; suburb=Moungali, boundary discrepancy noted"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2610055,
+            -4.2644248
+          ],
+          [
+            15.2609707,
+            -4.2643127
+          ],
+          [
+            15.2608225,
+            -4.2636967
+          ],
+          [
+            15.2607246,
+            -4.2630066
+          ],
+          [
+            15.2606988,
+            -4.2629308
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "registry_number": "024",
         "name": "Avenue Monseigneur Augouard",
         "osm_way_id": 4692452,
@@ -1840,6 +1879,37 @@
           [
             15.2825765,
             -4.2688188
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "registry_number": "036",
+        "name": "Rue Batéké",
+        "osm_way_id": 37364662,
+        "osm_name": "Rue Bateke",
+        "highway": "residential",
+        "anchor_distance_m": 0,
+        "source": "OpenStreetMap API /api/0.6/way/37364662/full; Nominatim reverse match",
+        "license": "ODbL",
+        "locality_note": "Poto-Poto"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2769922,
+            -4.2652266
+          ],
+          [
+            15.277648,
+            -4.2644737
+          ],
+          [
+            15.27823,
+            -4.2638518
           ]
         ]
       }
