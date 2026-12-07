@@ -9,6 +9,8 @@ import android.content.res.Resources;
 import android.graphics.Outline;
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.text.InputType;
+import android.widget.EditText;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -37,6 +39,7 @@ import app.organicmaps.sdk.Framework;
 import app.organicmaps.sdk.bookmarks.data.Bookmark;
 import app.organicmaps.sdk.bookmarks.data.BookmarkManager;
 import app.organicmaps.sdk.bookmarks.data.MapObject;
+import app.organicmaps.sdk.bookmarks.data.StreetNameOverrides;
 import app.organicmaps.sdk.bookmarks.data.RoadWarningMarkType;
 import app.organicmaps.sdk.bookmarks.data.Track;
 import app.organicmaps.sdk.routing.FollowTrackResult;
@@ -514,6 +517,7 @@ public class PlacePageController
     switch (item)
     {
     case BOOKMARK_SAVE, BOOKMARK_DELETE -> onBookmarkBtnClicked();
+    case STREET_NAME_EDIT -> onStreetNameEditClicked();
     case TRACK_NAVIGATE -> onTrackNavigateClicked();
     case TRACK_DELETE -> onTrackRemoveClicked();
     case TRACK_RECORDING_SAVE -> mPlacePageListener.onTrackRecordingSaved();
@@ -530,6 +534,38 @@ public class PlacePageController
     case ROUTE_AVOID_STEPS -> onAvoidBtnClicked(RoadType.Steps);
     case ROUTE_AVOID_DIFFICULT_TRAILS -> onAvoidBtnClicked(RoadType.DifficultTrail);
     }
+  }
+
+  private void onStreetNameEditClicked()
+  {
+    if (mMapObject == null || !mMapObject.isRoadFeature())
+      return;
+
+    final MapObject road = mMapObject;
+    final EditText input = new EditText(requireContext());
+    input.setSingleLine(true);
+    input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_WORDS);
+    input.setHint(R.string.streetfinder_name_road);
+    String currentName = StreetNameOverrides.get(requireContext(), road);
+    if (currentName != null)
+      input.setText(currentName);
+    input.setSelection(input.getText().length());
+    int horizontalPadding = (int) (24 * getResources().getDisplayMetrics().density);
+    input.setPadding(horizontalPadding, input.getPaddingTop(), horizontalPadding, input.getPaddingBottom());
+
+    MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(requireContext(), R.style.MwmTheme_AlertDialog)
+        .setTitle(R.string.streetfinder_name_road)
+        .setView(input)
+        .setNegativeButton(R.string.cancel, null)
+        .setPositiveButton(R.string.save, (dialog, which) -> {
+          String name = input.getText().toString().trim();
+          if (name.isEmpty())
+            return;
+          StreetNameOverrides.put(requireContext(), road, name);
+        });
+    if (currentName != null)
+      builder.setNeutralButton(R.string.delete, (dialog, which) -> StreetNameOverrides.remove(requireContext(), road));
+    mAlertDialog = builder.show();
   }
 
   private void onBookmarkBtnClicked()
@@ -719,6 +755,9 @@ public class PlacePageController
     {
       if (showBackButton)
         buttons.add(PlacePageButtons.ButtonType.BACK);
+
+      if (mapObject.isRoadFeature())
+        buttons.add(PlacePageButtons.ButtonType.STREET_NAME_EDIT);
 
       boolean needToShowRoutingButtons =
           (RoutingController.get().isPlanning() || showRoutingButton) && !mapObject.isTrackRecording();
