@@ -345,7 +345,8 @@ public class MapObject implements PlacePageData
   /** True when the selected map feature is a road line that can receive a StreetFinder name. */
   public boolean isRoadFeature()
   {
-    if (!hasFeatureIdentity() || mRawTypes == null)
+    if (!hasFeatureIdentity() || mRawTypes == null || mFeatureGeometry == null
+        || mFeatureGeometry.length < 4 || mFeatureGeometry.length % 2 != 0)
       return false;
     return mRawTypes.stream().anyMatch(type -> type.startsWith("highway-"));
   }
