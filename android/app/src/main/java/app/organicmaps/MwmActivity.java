@@ -526,6 +526,7 @@ public class MwmActivity extends BaseMwmFragmentActivity
     mIntentConsumed = isIntentConsumed(savedInstanceState, getIntent());
 
     setContentView(R.layout.activity_map);
+    StreetFinderRoadLabelsImporter.importIfNeeded(this);
     makeNavigationBarTransparentInLightMode();
 
     mRoutingPlanViewModel = new ViewModelProvider(this).get(RoutingPlanViewModel.class);
