@@ -331,6 +331,14 @@ public class MapObject implements PlacePageData
     return !TextUtils.isEmpty(getMetadata(Metadata.MetadataType.FMD_PHONE_NUMBER));
   }
 
+  /** True when the selected map feature is a road line that can receive a StreetFinder name. */
+  public boolean isRoadFeature()
+  {
+    if (!hasFeatureIdentity() || mRawTypes == null)
+      return false;
+    return mRawTypes.stream().anyMatch(type -> type.startsWith("highway-"));
+  }
+
   public boolean hasAtm()
   {
     if (mRawTypes == null)
