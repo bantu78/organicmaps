@@ -115,7 +115,7 @@ public final class StreetNameOverrides
   public static String toKml(@NonNull Context context)
   {
     StringBuilder kml = new StringBuilder();
-    kml.append("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n")
+    kml.append("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n")
        .append("<kml xmlns=\"http://www.opengis.net/kml/2.2\"><Document>")
        .append("<name>StreetFinder — Noms personnalisés</name>")
        .append("<Style id=\"streetLabel\"><LineStyle><color>00000000</color><width>0</width></LineStyle></Style>");
