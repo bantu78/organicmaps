@@ -11,6 +11,10 @@
 
 #include "base/string_utils.hpp"
 
+#include "geometry/mercator.hpp"
+
+#include <vector>
+
 namespace
 {
 // TODO(yunikkk): PP can be POI and bookmark at the same time. And can be even POI + bookmark + API at the same time.
@@ -75,10 +79,31 @@ jobject CreateMapObject(JNIEnv * env, place_page::Info const & info, int mapObje
         env->GetFieldID(g_mapObjectClazz, "mFeatureMwmName", "Ljava/lang/String;");
     static jfieldID const mwmVersionId = env->GetFieldID(g_mapObjectClazz, "mFeatureMwmVersion", "J");
     static jfieldID const featureIndexId = env->GetFieldID(g_mapObjectClazz, "mFeatureIndex", "I");
+    static jfieldID const featureGeometryId = env->GetFieldID(g_mapObjectClazz, "mFeatureGeometry", "[D");
     jni::TScopedLocalRef const mwmName(env, jni::ToJavaString(env, info.GetID().GetMwmName()));
     env->SetObjectField(mapObject, mwmNameId, mwmName.get());
     env->SetLongField(mapObject, mwmVersionId, static_cast<jlong>(info.GetID().GetMwmVersion()));
     env->SetIntField(mapObject, featureIndexId, static_cast<jint>(info.GetID().m_index));
+
+    // Preserve the selected line's actual geometry. Coordinates are serialized as alternating
+    // latitude/longitude pairs so Java can persist the geometry and build path-aligned labels.
+    auto const & points = info.GetPoints();
+    if (info.GetGeomType() == feature::GeomType::Line && points.size() >= 2)
+    {
+      std::vector<jdouble> coordinates;
+      coordinates.reserve(points.size() * 2);
+      for (auto const & point : points)
+      {
+        auto const ll = mercator::ToLatLon(point);
+        coordinates.push_back(static_cast<jdouble>(ll.m_lat));
+        coordinates.push_back(static_cast<jdouble>(ll.m_lon));
+      }
+
+      jdoubleArray geometry = env->NewDoubleArray(static_cast<jsize>(coordinates.size()));
+      env->SetDoubleArrayRegion(geometry, 0, static_cast<jsize>(coordinates.size()), coordinates.data());
+      env->SetObjectField(mapObject, featureGeometryId, geometry);
+      env->DeleteLocalRef(geometry);
+    }
   }
 
   if (parseMeta)
