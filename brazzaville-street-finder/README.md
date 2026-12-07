@@ -400,13 +400,14 @@ Cette couche ponctuelle est indépendante de `poto_poto_streets.geojson`, qui re
 
 ## Registre cadastral corrigé — revue géométrique du 7 décembre 2026
 
-Le classeur utilisateur `registre_poto_poto_coordonnees_corrigees.xlsx` a été analysé. La feuille « Registre des voies » contient 112 enregistrements exploitables (104 numéros principaux, avec entrées bis/compléments), dont 112 coordonnées finales. Les lignes de méthode/légende en bas de feuille ne sont pas des rues.
+Le classeur utilisateur `registre_poto_poto_coordonnees_corrigees.xlsx` a été analysé. La feuille « Registre des voies » contient 112 enregistrements exploitables (numéros principaux, entrées bis/compléments), avec 112 coordonnées finales. Les lignes de méthode/légende en bas de feuille ne sont pas des rues.
 
-La revue ne traite jamais une coordonnée comme un tracé. Les champs `OSM : voie (way id)` sont des candidats à confronter à la géométrie complète et au nom du way. Résultat de la revue :
-- 5 correspondances cohérentes Poto-Poto ont été relues avec l'API OSM `/api/0.6/way/{id}/full` ; le nom OSM correspond exactement au registre et le point final est sur le way : Avenue Nelson Mandela (322380591), Rue Louingui (50491972), Rue Enyelle (325876794), Rue Gouverneur Général Bayardelle (23342581), Rue de Maya-Maya (737187627).
-- 36 lignes avec way OSM restent conflictuelles ou non vérifiées (écart important, autre arrondissement, ou nom OSM différent).
-- 71 lignes n'ont pas d'identifiant OSM candidat dans le classeur.
+La coordonnée finale est utilisée comme ancre de recherche, jamais comme géométrie de route. La revue a interrogé les ways OSM complets et Nominatim, puis comparé le point final à la géométrie réelle. Résultat :
+- **40 voies validées pour le rendu** : le nom OSM correspond au nom du registre (les variantes ne diffèrent que par les accents/diacritiques), le way est localisé à Poto-Poto et l'ancre finale est à 0–49 m de sa géométrie. Les 40 géométries complètes sont enregistrées dans `data/map/poto_poto_verified_road_geometries.geojson`.
+- **72 enregistrements restent à rapprocher** : les candidats disponibles sont absents, éloignés, homonymes ou ne correspondent pas à Poto-Poto. Ils ne sont pas dessinés sur une rue supposée.
 
-Les cinq ways confirmés comme géométries OSM candidates sont consignés dans `data/registry/street_segments.csv` avec la preuve `E-OSM-2026-12-07`. Cette validation porte uniquement sur ces segments existants, pas sur l'étendue complète des rues. Elle ne crée aucune nouvelle ligne routière. Les 107 autres enregistrements restent à rapprocher des ways existants avant toute affectation de nom.
+Les 40 ways validés sont inscrits dans `data/registry/street_segments.csv` avec la preuve `E-OSM-2026-12-07`. Le KML Android `android/app/src/main/assets/poto_poto_street_labels.kml` contient les mêmes 40 géométries sous forme de chemins de texte. Le moteur utilise `PathTextShape` pour dessiner le nom le long du chemin, sans dessiner le track importé, ses extrémités, une épingle ou un cercle. Aucune nouvelle ligne routière n'est créée.
 
-**Règle de rendu StreetFinder :** utiliser les coordonnées finales comme ancres de recherche, retrouver le way routier existant, puis dessiner le nom comme texte de chemin aligné sur sa géométrie. Ne jamais afficher l'ancre sous forme de pin/cercle, ni déplacer un nom sur un way éloigné pour forcer une correspondance.
+Cette validation porte sur les segments OSM existants et les ancres contrôlées, pas sur l'étendue légale complète de chaque rue. Les 72 enregistrements restants nécessitent de nouvelles géométries ou une vérification terrain avant leur affichage.
+
+**Règle de rendu StreetFinder :** utiliser les coordonnées finales comme ancres, retrouver le way routier existant, puis dessiner le nom comme texte de chemin aligné sur sa géométrie. Ne jamais afficher l'ancre sous forme de pin/cercle, ni déplacer un nom sur un way éloigné pour forcer une correspondance.
