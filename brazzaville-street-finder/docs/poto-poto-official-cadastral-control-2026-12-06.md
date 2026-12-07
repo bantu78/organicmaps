@@ -136,3 +136,21 @@ Sources :
 3. La seule mention explicite « UTM Zone 33S » retrouvée concerne le dossier Camps CFCO 2025, dont les coordonnées sont incohérentes avec le plan et la superficie. Elle ne permet pas de résoudre le CRS des plans 2023/2024.
 4. Pour produire des coordonnées WGS84 utilisables sur la carte, il faut obtenir auprès de la Direction départementale des Affaires foncières, du Cadastre et de la Topographie de Brazzaville la fiche de levé ou les métadonnées de référence des plans concernés, ou des points de contrôle indépendants issus d'un levé officiel documenté.
 5. Les sommets cadastraux peuvent dès maintenant être conservés dans un registre de contrôle séparé en coordonnées brutes (X,Y, unité, document, page, parcelle, CRS déclaré/incomplet, état de confiance). Ils ne sont pas exportés en GeoJSON WGS84 tant que le CRS n'est pas résolu.
+
+
+## Ancrage cadastral local explicite — WGS 84 / UTM zone 33S (JO n°51-2024)
+
+Le Journal officiel n°51-2024, page imprimée 1565 (décret publié le 19 décembre 2024), contient un plan de délimitation établi par la Direction générale des affaires foncières du cadastre et de la topographie et la Direction départementale de Brazzaville. Le document situe la parcelle au Centre-Ville (entrée du Port), arrondissement n°3 Poto-Poto, Brazzaville. Son article 2 et son tableau de coordonnées indiquent explicitement **WGS/84_UTM_Zone_33_S**. Le tableau publie notamment des sommets autour de X=532 000 m et Y=9 527 000 m.
+
+Source primaire officielle : https://www.sgg.cg/JO/2024/congo-jo-2024-51.pdf#page=27
+
+Cette pièce est le premier ancrage trouvé qui réunit, dans un même document officiel de la Direction du cadastre de Brazzaville, (a) la localisation à Poto-Poto, (b) des coordonnées cadastrales et (c) le CRS complet WGS 84 / UTM 33S. Elle établit que ce référentiel est effectivement utilisé pour au moins une opération cadastrale de Poto-Poto en 2024. Elle constitue donc un contrôle local nettement plus pertinent que les sources UTM génériques ou le référentiel Pointe-Noire.
+
+**Portée et limites :**
+- Pour les coordonnées de cette opération JO n°51-2024, le CRS est explicite : EPSG:32733 est le référentiel correspondant à WGS 84 / UTM zone 33S.
+- Pour le plan cadastral JO n°7-2024 (section L, bloc 15) et les autres plans dont le tableau dit seulement « UTM », la zone et le datum ne sont pas explicitement imprimés sur la pièce. Le nouveau document fournit un ancrage local fort et une hypothèse de travail prioritaire, mais ne prouve pas à lui seul que tous les levés antérieurs ou distincts ont utilisé le même CRS.
+- Avant de géoréférencer le plan JO n°7-2024, confronter ses coordonnées et sa configuration au contrôle JO n°51-2024 et à au moins un repère indépendant identifiable. Publier les résidus du calage et rejeter la transformation si les contrôles ne concordent pas.
+- Les coordonnées du tableau JO n°51-2024 délimitent une propriété foncière; elles ne sont pas des axes de rue et ne doivent pas être converties en géométrie routière.
+- Les coordonnées contradictoires du dossier Camps CFCO 2025 restent en quarantaine; cette nouvelle preuve ne les corrige pas rétroactivement.
+
+**Décision StreetFinder :** enregistrer cette pièce comme ancrage CRS cadastral local officiel de haute confiance; autoriser son usage comme contrôle de référence pour tester les plans voisins, mais maintenir chaque autre plan à son propre statut de CRS déclaré/incomplet jusqu'à validation par superposition indépendante. Aucune géométrie routière n'est promue sur la seule base de cette preuve.
