@@ -778,7 +778,7 @@
     <!-- Current language of the map! -->
     <string name="change_map_locale">Langue de la carte</string>
     <!-- OpenStreetMap text on splash screen -->
-    <string name="splash_subtitle">Données cartographiques d\'OpenStreetMap</string>
+    <string name="splash_subtitle">La carte de vos rues</string>
     <!-- Telegram group url for the "?" About page -->
     <string name="telegram_url">https://t.me/OrganicMapsFR</string>
     <!-- Instagram account url for the "?" About page -->
