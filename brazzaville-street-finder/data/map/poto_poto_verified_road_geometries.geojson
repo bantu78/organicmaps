@@ -764,6 +764,49 @@
     {
       "type": "Feature",
       "properties": {
+        "registry_number": "016",
+        "name": "Avenue des Bornous",
+        "osm_way_id": 23500675,
+        "osm_name": null,
+        "highway": "residential",
+        "anchor_distance_m": 4,
+        "source": "OpenStreetMap API /api/0.6/way/23500675/full; Nominatim reverse at workbook anchor",
+        "locality_note": "Poto-Poto",
+        "license": "ODbL",
+        "status": "provisional",
+        "anchor_lat": -4.2655,
+        "anchor_lon": 15.2835,
+        "review_note": "Workbook coordinate requires field survey; OSM way is unnamed; provisional local label only."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2848685,
+            -4.264364
+          ],
+          [
+            15.2845198,
+            -4.2646582
+          ],
+          [
+            15.2841416,
+            -4.2649792
+          ],
+          [
+            15.2837929,
+            -4.2652975
+          ],
+          [
+            15.2834468,
+            -4.2655884
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "registry_number": "017",
         "name": "Avenue du Camp",
         "osm_way_id": 37363828,
@@ -1156,6 +1199,54 @@
           [
             15.287811,
             -4.2706654
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "registry_number": "026 bis",
+        "name": "Avenue Orsi",
+        "osm_way_id": 153731493,
+        "osm_name": "Avenue Orsi",
+        "highway": "secondary",
+        "anchor_distance_m": 1,
+        "source": "OpenStreetMap API /api/0.6/way/153731493/full; Nominatim reverse at workbook anchor",
+        "locality_note": "Poto-Poto",
+        "license": "ODbL",
+        "status": "validated"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2879125,
+            -4.2707887
+          ],
+          [
+            15.2881032,
+            -4.2710028
+          ],
+          [
+            15.2883136,
+            -4.2712475
+          ],
+          [
+            15.2884734,
+            -4.2714254
+          ],
+          [
+            15.2886627,
+            -4.2716324
+          ],
+          [
+            15.2888113,
+            -4.2717892
+          ],
+          [
+            15.2890126,
+            -4.2720207
           ]
         ]
       }
@@ -3135,6 +3226,90 @@
     {
       "type": "Feature",
       "properties": {
+        "registry_number": "058 bis",
+        "name": "Rue Mbakas",
+        "osm_way_id": 37364789,
+        "osm_name": "Rue Mbakas",
+        "highway": "unclassified",
+        "anchor_distance_m": 9,
+        "source": "OpenStreetMap API /api/0.6/way/37364789/full; Nominatim reverse at workbook anchor",
+        "locality_note": "Poto-Poto",
+        "license": "ODbL",
+        "status": "validated"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2892072,
+            -4.2587914
+          ],
+          [
+            15.2887832,
+            -4.2591809
+          ],
+          [
+            15.2885622,
+            -4.2593547
+          ],
+          [
+            15.2883822,
+            -4.2595078
+          ],
+          [
+            15.2881247,
+            -4.2597252
+          ],
+          [
+            15.2878188,
+            -4.2599988
+          ],
+          [
+            15.2874729,
+            -4.2602829
+          ],
+          [
+            15.2872101,
+            -4.2605183
+          ],
+          [
+            15.2867192,
+            -4.2609302
+          ],
+          [
+            15.2860513,
+            -4.2615281
+          ],
+          [
+            15.2853312,
+            -4.2621439
+          ],
+          [
+            15.2846298,
+            -4.2627571
+          ],
+          [
+            15.2839753,
+            -4.2633135
+          ],
+          [
+            15.2836213,
+            -4.2635997
+          ],
+          [
+            15.2832162,
+            -4.263926
+          ],
+          [
+            15.2825484,
+            -4.2645278
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "registry_number": "059",
         "name": "Rue Mbétis",
         "osm_way_id": 50492015,
@@ -4262,6 +4437,205 @@
           [
             15.2751104,
             -4.2529684
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "registry_number": "106",
+        "name": "Avenue Miadeka",
+        "osm_way_id": 37364371,
+        "osm_name": null,
+        "highway": "unclassified",
+        "anchor_distance_m": 3,
+        "source": "OpenStreetMap API /api/0.6/way/37364371/full; Nominatim reverse at workbook anchor",
+        "locality_note": "Poto-Poto suburb / Moungali district",
+        "license": "ODbL",
+        "status": "provisional",
+        "anchor_lat": -4.25593,
+        "anchor_lon": 15.27862,
+        "review_note": "Workbook coordinate requires field survey; OSM way is unnamed; provisional local label only."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2864154,
+            -4.264812
+          ],
+          [
+            15.286113,
+            -4.264463
+          ],
+          [
+            15.2859615,
+            -4.2643038
+          ],
+          [
+            15.2858072,
+            -4.2641367
+          ],
+          [
+            15.2855204,
+            -4.2637958
+          ],
+          [
+            15.2853702,
+            -4.2636147
+          ],
+          [
+            15.2852306,
+            -4.2634465
+          ],
+          [
+            15.2849161,
+            -4.2631128
+          ],
+          [
+            15.2846298,
+            -4.2627571
+          ],
+          [
+            15.2843428,
+            -4.2623887
+          ],
+          [
+            15.2840464,
+            -4.2620557
+          ],
+          [
+            15.2837567,
+            -4.2617186
+          ],
+          [
+            15.2834691,
+            -4.2613812
+          ],
+          [
+            15.2831775,
+            -4.2610441
+          ],
+          [
+            15.2830124,
+            -4.2608493
+          ],
+          [
+            15.2828703,
+            -4.2607038
+          ],
+          [
+            15.282291,
+            -4.2599883
+          ],
+          [
+            15.2819825,
+            -4.2596205
+          ],
+          [
+            15.2816431,
+            -4.2592448
+          ],
+          [
+            15.2814648,
+            -4.2590385
+          ],
+          [
+            15.2813346,
+            -4.2588864
+          ],
+          [
+            15.2809902,
+            -4.2585212
+          ],
+          [
+            15.2806535,
+            -4.2581614
+          ],
+          [
+            15.2803022,
+            -4.2577736
+          ],
+          [
+            15.280019,
+            -4.2574711
+          ],
+          [
+            15.2797818,
+            -4.2571877
+          ],
+          [
+            15.2795389,
+            -4.2569227
+          ],
+          [
+            15.2793526,
+            -4.2567023
+          ],
+          [
+            15.2790274,
+            -4.2563204
+          ],
+          [
+            15.278721,
+            -4.2559975
+          ],
+          [
+            15.2785733,
+            -4.2558421
+          ],
+          [
+            15.2784072,
+            -4.2556564
+          ],
+          [
+            15.2781282,
+            -4.2553488
+          ],
+          [
+            15.2778492,
+            -4.2550145
+          ],
+          [
+            15.2775408,
+            -4.2546761
+          ],
+          [
+            15.2772485,
+            -4.2543324
+          ],
+          [
+            15.2769521,
+            -4.2539913
+          ],
+          [
+            15.276649,
+            -4.2536463
+          ],
+          [
+            15.2765027,
+            -4.2534749
+          ],
+          [
+            15.2763418,
+            -4.2533066
+          ],
+          [
+            15.2760374,
+            -4.2529923
+          ],
+          [
+            15.2758577,
+            -4.2527903
+          ],
+          [
+            15.2756424,
+            -4.2525448
+          ],
+          [
+            15.2755985,
+            -4.2524841
           ]
         ]
       }
