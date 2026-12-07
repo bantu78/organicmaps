@@ -143,9 +143,10 @@
       <TextView
           android:layout_width="match_parent"
           android:layout_height="wrap_content"
-          android:autoLink="phone"
+          android:autoLink="web"
           android:linksClickable="true"
           android:text="@string/about_creator_phone"
+          android:paddingTop="@dimen/margin_quarter"
           android:textAppearance="@style/MwmTextAppearance.Body1"
           android:textColor="?android:textColorPrimary" />
 
@@ -155,6 +156,7 @@
           android:autoLink="email"
           android:linksClickable="true"
           android:text="@string/about_creator_email"
+          android:paddingTop="@dimen/margin_quarter"
           android:textAppearance="@style/MwmTextAppearance.Body1"
           android:textColor="?android:textColorPrimary" />
 
