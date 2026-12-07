@@ -81,6 +81,40 @@
         android:textColor="?android:textColorPrimary"
         android:textStyle="bold" />
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_base"
+        android:text="@string/about_creator_title"
+        android:textAppearance="@style/MwmTextAppearance.Headline"
+        android:textColor="?android:textColorPrimary" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_half"
+        android:text="@string/about_creator_bio"
+        android:textAppearance="@style/MwmTextAppearance.Body1"
+        android:textColor="?android:textColorPrimary" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autoLink="phone"
+        android:linksClickable="true"
+        android:text="@string/about_creator_phone"
+        android:textAppearance="@style/MwmTextAppearance.Body1"
+        android:textColor="?android:textColorPrimary" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autoLink="email"
+        android:linksClickable="true"
+        android:text="@string/about_creator_email"
+        android:textAppearance="@style/MwmTextAppearance.Body1"
+        android:textColor="?android:textColorPrimary" />
+
     <app.organicmaps.widget.DonationView
         android:id="@+id/donate"
         android:layout_width="match_parent"
