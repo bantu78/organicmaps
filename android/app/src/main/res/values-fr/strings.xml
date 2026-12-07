@@ -39,17 +39,17 @@
     <!-- Text in About screen -->
     <string name="about_headline">NZELA — La carte de vos rues</string>
     <!-- Text in About screen -->
-    <string name="about_proposition_1">• Pas de pub, pas de suivi, pas de collecte de données</string>
+    <string name="about_proposition_1">• Sans publicité, sans suivi et sans collecte de données personnelles</string>
     <!-- Text in About screen -->
-    <string name="about_proposition_2">• Préserve la batterie, fonctionne hors ligne</string>
+    <string name="about_proposition_2">• Fonctionne hors ligne et préserve la batterie</string>
     <!-- Text in About screen -->
-    <string name="about_proposition_3">• Rapide, minimaliste, conçu pour les rues et adresses locales</string>
+    <string name="about_proposition_3">• Une expérience simple et rapide, pensée pour les rues et adresses locales</string>
     <!-- Text in About screen -->
-    <string name="about_developed_by_enthusiasts">Une application conçue et développée au Congo-Brazzaville.</string>
+    <string name="about_developed_by_enthusiasts">Conçue et développée à Brazzaville, NZELA facilite la découverte des rues et des adresses locales.</string>
     <!-- The button that opens system location settings -->
-    <string name="about_creator_title">Créateur de NZELA</string>
+    <string name="about_creator_title">À l’origine de NZELA</string>
     <string name="about_creator_bio">Bantou Franck Tendel est développeur d’applications web et mobiles, ainsi qu’infographiste, basé à Brazzaville, République du Congo.</string>
-    <string name="about_creator_phone">Téléphone : +242 06 897 31 25</string>
+    <string name="about_creator_phone">WhatsApp : &lt;a href="https://wa.me/24268973125"&gt;+242 06 897 31 25&lt;/a&gt;</string>
     <string name="about_creator_email">E-mail : tendelbantou@gmail.com</string>
     <string name="location_settings">Paramètres de localisation</string>
     <string name="close">Fermer</string>
@@ -321,7 +321,7 @@
     <!-- Settings "Appearance" category: "Scheduled" title, should be consistent with the pref_appearance_title translation. -->
     <string name="pref_appearance_scheduled">Clair de l\'aube au crépuscule</string>
     <!-- Tex label above the Donate button -->
-    <string name="donate_description">Offrez des cartes gratuites et sans pub à des millions d\'utilisateurs !</string>
+    <string name="donate_description">Aidez NZELA à grandir et à améliorer les cartes des rues locales.</string>
 
     <!-- SECTION: Routing dialogs strings -->
     <string name="dialog_routing_disclaimer_title">Lorsque vous suivez l\'itinéraire, gardez à l\'esprit les points suivants :</string>
