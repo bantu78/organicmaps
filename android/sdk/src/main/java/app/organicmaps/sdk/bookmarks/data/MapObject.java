@@ -75,6 +75,13 @@ public class MapObject implements PlacePageData
   @Nullable
   private List<String> mRawTypes;
 
+  // Native map feature identity for StreetFinder road-name overrides.
+  // The map version is stored to reject stale feature indexes after a map update.
+  @NonNull
+  private String mFeatureMwmName = "";
+  private long mFeatureMwmVersion = -1;
+  private int mFeatureIndex = -1;
+
   public MapObject(@MapObjectType int mapObjectType, String title, @Nullable String secondaryTitle, String subtitle,
                    String address, double lat, double lon, String apiId, @Nullable RoutePointInfo routePointInfo,
                    @OpeningMode int openingMode, @NonNull String wikiArticle, @NonNull String osmDescription,
@@ -128,6 +135,9 @@ public class MapObject implements PlacePageData
     mOsmDescription = source.readString();
     mRoadWarningMarkType = RoadWarningMarkType.values()[source.readInt()];
     mPreviewSubtitle = Objects.requireNonNull(source.readString());
+    mFeatureMwmName = Objects.requireNonNullElse(source.readString(), "");
+    mFeatureMwmVersion = source.readLong();
+    mFeatureIndex = source.readInt();
     mRawTypes = source.createStringArrayList();
   }
 
@@ -218,6 +228,28 @@ public class MapObject implements PlacePageData
   public double getLon()
   {
     return mLon;
+  }
+
+  /** True only when this place-page selection represents an actual map feature. */
+  public boolean hasFeatureIdentity()
+  {
+    return !mFeatureMwmName.isEmpty() && mFeatureMwmVersion >= 0 && mFeatureIndex >= 0;
+  }
+
+  @NonNull
+  public String getFeatureMwmName()
+  {
+    return mFeatureMwmName;
+  }
+
+  public long getFeatureMwmVersion()
+  {
+    return mFeatureMwmVersion;
+  }
+
+  public int getFeatureIndex()
+  {
+    return mFeatureIndex;
   }
 
   @NonNull
@@ -386,6 +418,9 @@ public class MapObject implements PlacePageData
     dest.writeString(mOsmDescription);
     dest.writeInt(getRoadWarningMarkType().ordinal());
     dest.writeString(mPreviewSubtitle);
+    dest.writeString(mFeatureMwmName);
+    dest.writeLong(mFeatureMwmVersion);
+    dest.writeInt(mFeatureIndex);
     // All collections are deserialized AFTER non-collection and primitive type objects,
     // so collections must be always serialized at the end.
     dest.writeStringList(mRawTypes);
