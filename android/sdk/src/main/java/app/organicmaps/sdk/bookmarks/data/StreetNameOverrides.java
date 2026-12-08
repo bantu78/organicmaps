@@ -144,7 +144,10 @@ public final class StreetNameOverrides
     if (name.isEmpty())
       throw new IllegalArgumentException("Street name must not be empty");
     String featureKey = key(road);
-    String geometry = encodeGeometry(road.getFeatureGeometry());
+    double[] roadGeometry = road.getFeatureGeometry();
+    if (roadGeometry == null)
+      throw new IllegalArgumentException("Selected road geometry is unavailable");
+    String geometry = encodeGeometry(roadGeometry);
     ContentValues values = new ContentValues();
     values.put(COL_KEY, featureKey);
     values.put(COL_NAME, name);
