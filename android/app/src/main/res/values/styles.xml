@@ -189,7 +189,7 @@
   <style name="MwmWidget.ToolbarTheme" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar">
     <item name="android:gravity">center_vertical</item>
     <item name="colorAccent">@android:color/white</item>
-    <item name="iconTint">@color/white_primary</item>
+    <item name="iconTint">#103F32</item>
     <item name="actionButtonStyle">@style/AppTheme.Widget.ActionButton</item>
     <item name="actionMenuTextAppearance">@style/MwmTextAppearance.Body1</item>
   </style>
