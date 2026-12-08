@@ -5,19 +5,18 @@
     android:viewportWidth="512"
     android:viewportHeight="512">
   <group android:translateX="123" android:translateY="80">
-    <path android:fillColor="#FF103F32"
+    <path android:fillColor="#FF123B65"
         android:pathData="M 133,0 C 57,0 0,57 0,131 C 0,209 79,290 123,342 C 128,348 138,348 143,342 C 187,290 266,209 266,131 C 266,57 209,0 133,0 Z"/>
   </group>
   <group android:translateX="165" android:translateY="122">
     <path android:fillColor="#FFFFFFFF"
         android:pathData="M 182,91 C 182,141.2579 141.2579,182 91,182 C 40.7421,182 0,141.2579 0,91 C 0,40.7421 40.7421,0 91,0 C 141.2579,0 182,40.7421 182,91 Z"/>
   </group>
-  <group android:translateX="173" android:translateY="130">
-    <path android:fillColor="#FFD8EF3C"
-        android:pathData="M 166,83 C 166,128.8396 128.8396,166 83,166 C 37.1604,166 0,128.8396 0,83 C 0,37.1604 37.1604,0 83,0 C 128.8396,0 166,37.1604 166,83 Z"/>
-  </group>
   <group android:translateX="206" android:translateY="150">
-    <path android:fillColor="#FF103F32"
-        android:pathData="M 96,0 L 86,3 L 76,0 L 68,2 L 63,8 L 51,8 L 41,20 L 25,19 L 24,26 L 36,32 L 34,51 L 40,57 L 40,76 L 23,74 L 19,84 L 9,92 L 8,100 L 0,106 L 16,120 L 26,115 L 35,118 L 44,113 L 51,116 L 66,103 L 70,93 L 69,82 L 80,74 L 88,64 L 88,46 L 94,34 L 92,24 L 96,13 L 96,0 Z"/>
+    <path android:fillColor="#FF123B65"
+        android:pathData="M 28.7,107.1 L 24.6,103.2 L 21.3,105.1 L 16.9,110 L 8,97.9 L 16.3,91.6 L 12.2,84.1 L 15.9,81.2 L 23.2,79.8 L 24.1,74.8 L 29.9,80.2 L 39.5,80.7 L 42.8,75.3 L 44.2,67.7 L 43,58.8 L 37.9,52.1 L 42.6,38.9 L 39.9,36.6 L 31.8,37.5 L 28.8,31.6 L 29.5,26.7 L 43.3,27.1 L 52.1,30.1 L 60.7,32.8 L 61.5,26.7 L 67.2,16 L 73.7,10 L 81,11.9 L 88,12.6 L 87.4,19.4 L 84.1,25.5 L 82,32.7 L 80.6,42.8 L 81.2,49.2 L 79.4,53.2 L 79.1,57.4 L 77.9,61 L 70.7,66.5 L 65.8,72.4 L 61,83.5 L 61.4,92.9 L 58.7,96.5 L 52.3,102.1 L 45.9,109.2 L 41.9,107.2 L 41.2,104 L 35.2,103.9 L 31.5,108.2 Z"/>
+    <path android:fillColor="#FFD8EF3C"
+        android:pathData="M 54,92 m -4,0 a 4,4 0 1,0 8,0 a 4,4 0 1,0 -8,0"/>
+
   </group>
 </vector>
