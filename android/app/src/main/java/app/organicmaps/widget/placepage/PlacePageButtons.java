@@ -167,16 +167,6 @@ public final class PlacePageButtons extends Fragment implements Observer<List<Pl
     TextView title = parent.findViewById(R.id.title);
 
     title.setText(current.getTitle());
-    @AttrRes
-    final int tint;
-    if (isNzelaRouteAction(current.getType()))
-      tint = 0;
-    else if (isPrimary)
-      tint = androidx.appcompat.R.attr.colorAccent;
-    else if (current.getType() == ButtonType.BOOKMARK_DELETE)
-      tint = R.attr.iconTintActive;
-    else
-      tint = R.attr.iconTint;
     if (isNzelaRouteAction(current.getType()))
     {
       icon.setImageResource(current.getIcon());
@@ -185,6 +175,14 @@ public final class PlacePageButtons extends Fragment implements Observer<List<Pl
     }
     else
     {
+      @AttrRes
+      final int tint;
+      if (isPrimary)
+        tint = androidx.appcompat.R.attr.colorAccent;
+      else if (current.getType() == ButtonType.BOOKMARK_DELETE)
+        tint = R.attr.iconTintActive;
+      else
+        tint = R.attr.iconTint;
       icon.setImageDrawable(Graphics.tint(context, current.getIcon(), tint));
       if (isPrimary)
         title.setTextColor(ThemeUtils.getColor(context, tint));
