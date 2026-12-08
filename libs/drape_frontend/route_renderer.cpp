@@ -340,7 +340,7 @@ void RouteRenderer::UpdatePreview(ScreenBase const & screen)
   double const currentScaleGtoP = 1.0 / screen.GetScale();
   double const radiusMercator = previewCircleRadius / currentScaleGtoP;
   double const diameterMercator = 2.0 * radiusMercator;
-  double const gapMercator = diameterMercator;
+  double const pointSpacingMercator = diameterMercator * 0.82;
   dp::Color const circleColor = df::GetColorConstant(kRoutePreview);
 
   for (auto const & previewSegment : m_previewSegments)
@@ -348,7 +348,7 @@ void RouteRenderer::UpdatePreview(ScreenBase const & screen)
     auto const & info = previewSegment.second;
     m2::PolylineD polyline = {info.m_startPoint, info.m_finishPoint};
     double const segmentLen = polyline.GetLength();
-    auto circlesCount = static_cast<size_t>(segmentLen / (diameterMercator + gapMercator));
+    auto circlesCount = static_cast<size_t>(segmentLen / pointSpacingMercator);
     if (circlesCount == 0)
       circlesCount = 1;
     double const distDelta = segmentLen / circlesCount;
