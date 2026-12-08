@@ -165,7 +165,7 @@ public final class PlacePageButtons extends Fragment implements Observer<List<Pl
     title.setText(current.getTitle());
     if (current.getType() == ButtonType.ROUTE_FROM || current.getType() == ButtonType.ROUTE_TO)
     {
-      icon.setImageDrawable(current.getIcon());
+      icon.setImageResource(current.getIcon());
       icon.setColorFilter(NZELA_LIME);
       title.setTextColor(NZELA_LIME);
     }
