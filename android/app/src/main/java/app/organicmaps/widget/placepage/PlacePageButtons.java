@@ -1,6 +1,7 @@
 package app.organicmaps.widget.placepage;
 
 import android.content.Context;
+import android.graphics.Color;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -27,6 +28,8 @@ import java.util.List;
 
 public final class PlacePageButtons extends Fragment implements Observer<List<PlacePageButtons.ButtonType>>
 {
+  // NZELA lime is reserved for the place-page route actions, never for the map route line.
+  private static final int NZELA_LIME = Color.rgb(190, 226, 0);
   public static final String PLACEPAGE_MORE_MENU_ID = "PLACEPAGE_MORE_MENU_BOTTOM_SHEET";
   private int mMaxButtons;
 
@@ -149,6 +152,11 @@ public final class PlacePageButtons extends Fragment implements Observer<List<Pl
     };
   }
 
+  private static boolean isNzelaRouteAction(@NonNull ButtonType type)
+  {
+    return type == ButtonType.ROUTE_FROM || type == ButtonType.ROUTE_TO;
+  }
+
   private View createButton(@NonNull final PlacePageButton current, boolean isPrimary)
   {
     final Context context = requireContext();
@@ -161,15 +169,26 @@ public final class PlacePageButtons extends Fragment implements Observer<List<Pl
     title.setText(current.getTitle());
     @AttrRes
     final int tint;
-    if (isPrimary)
+    if (isNzelaRouteAction(current.getType()))
+      tint = 0;
+    else if (isPrimary)
       tint = androidx.appcompat.R.attr.colorAccent;
     else if (current.getType() == ButtonType.BOOKMARK_DELETE)
       tint = R.attr.iconTintActive;
     else
       tint = R.attr.iconTint;
-    icon.setImageDrawable(Graphics.tint(context, current.getIcon(), tint));
-    if (isPrimary)
-      title.setTextColor(ThemeUtils.getColor(context, tint));
+    if (isNzelaRouteAction(current.getType()))
+    {
+      icon.setImageResource(current.getIcon());
+      icon.setColorFilter(NZELA_LIME);
+      title.setTextColor(NZELA_LIME);
+    }
+    else
+    {
+      icon.setImageDrawable(Graphics.tint(context, current.getIcon(), tint));
+      if (isPrimary)
+        title.setTextColor(ThemeUtils.getColor(context, tint));
+    }
     parent.setOnClickListener((view) -> {
       if (current.getType() == ButtonType.MORE)
         showMoreBottomSheet();
