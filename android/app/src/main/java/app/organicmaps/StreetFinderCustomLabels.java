@@ -30,6 +30,11 @@ public final class StreetFinderCustomLabels
   private static final BookmarkManager.BookmarksLoadingListener LOADING_LISTENER =
       new BookmarkManager.BookmarksLoadingListener()
       {
+        @Override public void onBookmarksLoadingFinished()
+        {
+          runPendingRefresh();
+        }
+
         @Override public void onBookmarksFileImportSuccessful()
         {
           runPendingRefresh();
