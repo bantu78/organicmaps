@@ -562,13 +562,29 @@ public class PlacePageController
           String name = input.getText().toString().trim();
           if (name.isEmpty())
             return;
-          StreetNameOverrides.put(requireContext(), road, name);
-          StreetFinderCustomLabels.refresh(requireActivity());
+          try
+          {
+            StreetNameOverrides.put(requireContext(), road, name);
+            StreetFinderCustomLabels.refresh(requireActivity());
+          }
+          catch (RuntimeException e)
+          {
+            Logger.e(TAG, "Unable to save the selected road name", e);
+            Toast.makeText(requireContext(), "Impossible d’enregistrer cette rue. Réessayez.", Toast.LENGTH_LONG).show();
+          }
         });
     if (currentName != null)
       builder.setNeutralButton(R.string.delete, (dialog, which) -> {
-        StreetNameOverrides.remove(requireContext(), road);
-        StreetFinderCustomLabels.refresh(requireActivity());
+        try
+        {
+          StreetNameOverrides.remove(requireContext(), road);
+          StreetFinderCustomLabels.refresh(requireActivity());
+        }
+        catch (RuntimeException e)
+        {
+          Logger.e(TAG, "Unable to delete the selected road name", e);
+          Toast.makeText(requireContext(), "Impossible de supprimer ce nom de rue.", Toast.LENGTH_LONG).show();
+        }
       });
     mAlertDialog = builder.show();
   }
