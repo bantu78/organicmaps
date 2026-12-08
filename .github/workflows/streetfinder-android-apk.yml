@@ -1,4 +1,4 @@
-name: StreetFinder Android APK
+name: NZELA Android APK
 
 on:
   push:
@@ -23,7 +23,7 @@ permissions:
 
 jobs:
   build-streetfinder-apk:
-    name: Build Organic Maps StreetFinder
+    name: Build NZELA ARM64
     runs-on: ubuntu-latest
     steps:
       - name: Install native build tools
@@ -71,10 +71,16 @@ jobs:
           ninja --version
           ./gradlew -Parm64 assembleWebDebug
 
+      - name: Rename installable APK for NZELA
+        run: |
+          APK="$(find android/app/build/outputs/apk -type f -name 'OrganicMaps-*.apk' | head -n 1)"
+          test -n "$APK"
+          cp "$APK" "$(dirname "$APK")/NZELA-ARM64-debug.apk"
+
       - name: Publish installable APK artifact
         uses: actions/upload-artifact@v7
         with:
-          name: StreetFinder-Poto-Poto-OrganicMaps-ARM64-APK
-          path: android/app/build/outputs/apk/**/debug/OrganicMaps-*.apk
+          name: NZELA-ARM64-APK
+          path: android/app/build/outputs/apk/**/debug/NZELA-ARM64-debug.apk
           if-no-files-found: error
           retention-days: 30
