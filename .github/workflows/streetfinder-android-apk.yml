@@ -12,6 +12,7 @@ on:
       - "libs/map/framework.hpp"
       - "libs/map/track.hpp"
       - "libs/drape_frontend/**"
+      - "data/styles/**"
   workflow_dispatch:
 
 concurrency:
