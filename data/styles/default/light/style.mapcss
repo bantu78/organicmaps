@@ -28,8 +28,8 @@ colors
   RouteBicycle-opacity: 0.8;
   RouteRuler-color: #66347F;
   RouteRuler-opacity: 0.9;
-  RoutePreview-color: #000000;
-  RoutePreview-opacity: 0.3;
+  RoutePreview-color: #B7F52A;
+  RoutePreview-opacity: 1.0;
   RouteMaskCar-color: #000000;
   RouteMaskCar-opacity: 0.3;
   RouteFirstSegmentArrowsMaskCar-color: #033B80;
