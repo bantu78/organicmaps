@@ -17,8 +17,8 @@ colors
   MyPositionAccuracy-opacity: 0.08;
   Selection-color: #1E96F0;
   Selection-opacity: 0.64;
-  Route-color: #0087FF;
-  RouteOutline-color: #055FCD;
+  Route-color: #B7F52A;
+  RouteOutline-color: #4C8610;
   RouteTrafficG0-color: #9B2300;
   RouteTrafficG1-color: #E82705;
   RouteTrafficG2-color: #E82705;
@@ -30,8 +30,8 @@ colors
   RouteBicycle-opacity: 0.8;
   RouteRuler-color: #66347F;
   RouteRuler-opacity: 0.9;
-  RoutePreview-color: #000000;
-  RoutePreview-opacity: 0.3;
+  RoutePreview-color: #B7F52A;
+  RoutePreview-opacity: 1.0;
   RouteMaskCar-color: #000000;
   RouteMaskCar-opacity: 0.3;
   RouteFirstSegmentArrowsMaskCar-color: #033B80;
