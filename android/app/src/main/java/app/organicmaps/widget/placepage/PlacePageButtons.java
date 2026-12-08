@@ -1,6 +1,7 @@
 package app.organicmaps.widget.placepage;
 
 import android.content.Context;
+import android.graphics.Color;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -28,6 +29,9 @@ import java.util.List;
 public final class PlacePageButtons extends Fragment implements Observer<List<PlacePageButtons.ButtonType>>
 {
   public static final String PLACEPAGE_MORE_MENU_ID = "PLACEPAGE_MORE_MENU_BOTTOM_SHEET";
+  // Accent reserved for the Place Page's From/To actions; map route rendering is untouched.
+  private static final int NZELA_LIME = Color.rgb(190, 226, 0);
+
   private int mMaxButtons;
 
   private PlacePageButtonClickListener mItemListener;
@@ -159,8 +163,16 @@ public final class PlacePageButtons extends Fragment implements Observer<List<Pl
     TextView title = parent.findViewById(R.id.title);
 
     title.setText(current.getTitle());
-    @AttrRes
-    final int tint;
+    if (current.getType() == ButtonType.ROUTE_FROM || current.getType() == ButtonType.ROUTE_TO)
+    {
+      icon.setImageDrawable(current.getIcon());
+      icon.setColorFilter(NZELA_LIME);
+      title.setTextColor(NZELA_LIME);
+    }
+    else
+    {
+      @AttrRes
+      final int tint;
     if (isPrimary)
       tint = androidx.appcompat.R.attr.colorAccent;
     else if (current.getType() == ButtonType.BOOKMARK_DELETE)
@@ -170,6 +182,7 @@ public final class PlacePageButtons extends Fragment implements Observer<List<Pl
     icon.setImageDrawable(Graphics.tint(context, current.getIcon(), tint));
     if (isPrimary)
       title.setTextColor(ThemeUtils.getColor(context, tint));
+    }
     parent.setOnClickListener((view) -> {
       if (current.getType() == ButtonType.MORE)
         showMoreBottomSheet();
