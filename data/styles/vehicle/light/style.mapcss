@@ -27,7 +27,7 @@ colors
   RoutePedestrian-opacity: 1.0;
   RouteBicycle-color: #168447;
   RouteBicycle-opacity: 1.0;
-  RouteRuler-color: #1D339E;
+  RouteRuler-color: #168447;
   RouteRuler-opacity: 0.8;
   RoutePreview-color: #168447;
   RoutePreview-opacity: 1.0;
