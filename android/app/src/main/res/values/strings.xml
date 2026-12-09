@@ -48,7 +48,7 @@
     <string name="about_developed_by_enthusiasts">An application designed and developed in Brazzaville, Republic of the Congo.</string>
     <!-- The button that opens system location settings -->
     <string name="about_creator_title">The person behind NZELA</string>
-    <string name="about_creator_bio">Bantou Franck Tendel is a web and mobile application developer and graphic designer based in Brazzaville, Republic of the Congo.</string>
+    <string name="about_creator_bio">Franck Tendel Bantou is a web and mobile application developer and graphic designer based in Brazzaville, Republic of the Congo.</string>
     <string name="about_creator_phone">WhatsApp: <a href="https://wa.me/24268973125">+242 06 897 31 25</a></string>
     <string name="about_creator_email">Email: tendelbantou@gmail.com</string>
     <string name="location_settings">Location Settings</string>
