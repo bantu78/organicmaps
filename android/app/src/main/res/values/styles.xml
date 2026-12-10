@@ -165,12 +165,12 @@
   </style>
 
   <style name="MwmWidget.ToolbarStyle" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar">
-    <item name="android:background">@drawable/nzela_splash_pattern</item>
+    <item name="android:background">@color/bg_primary</item>
     <item name="android:displayOptions">homeAsUp|showTitle</item>
     <item name="contentInsetStart">0dp</item>
     <item name="android:titleTextAppearance">@style/MwmTextAppearance.Toolbar.Title</item>
     <item name="titleTextAppearance">@style/MwmTextAppearance.Toolbar.Title</item>
-    <item name="android:titleTextColor">#103F32</item>
+    <item name="android:titleTextColor">@color/text_light</item>
   </style>
 
   <style name="AppTheme.Widget.ActionButton" parent="@style/Widget.AppCompat.ActionButton">
