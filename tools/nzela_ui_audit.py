@@ -18,7 +18,7 @@ FORBIDDEN_VISIBLE_TEXT = (
 CRASH_PATTERNS = (
     r"FATAL EXCEPTION",
     r"Fatal signal \d+",
-    r"Process: app\\.organicmaps\\.web",
+    r"Process: app\.organicmaps\.web",
 )
 
 
@@ -79,8 +79,8 @@ def main() -> int:
     lines.extend(f"- {item}" for item in visible_text[:100] or ["Aucun texte récupéré."])
     lines += ["", "## Anomalies", ""]
     lines.extend(f"- {issue}" for issue in issues) if issues else lines.append("- Aucune anomalie détectée.")
-    Path(args.report).write_text("\\n".join(lines) + "\\n", encoding="utf-8")
-    print("\\n".join(lines))
+    Path(args.report).write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("\n".join(lines))
     return 1 if issues else 0
 
 
