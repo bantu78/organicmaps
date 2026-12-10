@@ -22,7 +22,7 @@ permissions:
 jobs:
   emulator-smoke-test:
     name: Android emulator smoke test and UI audit
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
       - name: Install native build tools
@@ -75,10 +75,12 @@ jobs:
       - name: Run on Android emulator and capture UI
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 35
+          api-level: 34
           arch: x86_64
           target: google_apis
-          profile: pixel_6
+          profile: pixel_2
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          emulator-boot-timeout: 900
           disable-animations: true
           script: |
             mkdir -p qa-results
