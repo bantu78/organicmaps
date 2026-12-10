@@ -263,6 +263,9 @@
     <!-- Button in the main Help dialog -->
     <string name="faq">Foire aux questions</string>
     <!-- Button in the main menu -->
+    <string name="streetfinder_add_road">Ajouter une voie</string>
+    <string name="streetfinder_add_place">Ajouter un lieu</string>
+    <string name="streetfinder_add_road_hint">Sélectionnez une rue sur la carte, puis touchez « Modifier la rue » pour lui donner un nom.</string>
     <string name="donate">Faire un don</string>
     <string name="already_donated">Déjà donné</string>
     <string name="remind_me_later">Rappeler plus tard</string>
