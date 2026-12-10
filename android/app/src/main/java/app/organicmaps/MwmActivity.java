@@ -166,7 +166,6 @@ public class MwmActivity extends BaseMwmFragmentActivity
   @Nullable
   private OnmapDownloader mOnmapDownloader;
 
-  private String mDonatesUrl;
 
   private int mNavBarHeight;
 
@@ -2080,6 +2079,12 @@ public class MwmActivity extends BaseMwmFragmentActivity
     }
   }
 
+  public void onAddRoadOptionSelected()
+  {
+    closeBottomSheet(MAIN_MENU_ID);
+    Toast.makeText(this, R.string.streetfinder_add_road_hint, Toast.LENGTH_LONG).show();
+  }
+
   public void onAddPlaceOptionSelected()
   {
     closeFloatingPanels();
@@ -2091,12 +2096,6 @@ public class MwmActivity extends BaseMwmFragmentActivity
     RoutingController.get().cancel();
     closeFloatingPanels();
     showDownloader(false);
-  }
-
-  public void onDonateOptionSelected()
-  {
-    Utils.openUrl(this, mDonatesUrl);
-    Framework.nativeDidShowDonationPage();
   }
 
   public void onSettingsOptionSelected()
@@ -2208,13 +2207,10 @@ public class MwmActivity extends BaseMwmFragmentActivity
     if (id.equals(MAIN_MENU_ID))
     {
       ArrayList<MenuBottomSheetItem> items = new ArrayList<>();
-      items.add(new MenuBottomSheetItem(R.string.placepage_add_place_button, R.drawable.ic_plus,
+      items.add(new MenuBottomSheetItem(R.string.streetfinder_add_road, R.drawable.ic_edit,
+                                        this::onAddRoadOptionSelected));
+      items.add(new MenuBottomSheetItem(R.string.streetfinder_add_place, R.drawable.ic_plus,
                                         this::onAddPlaceOptionSelected));
-      items.add(new MenuBottomSheetItem(R.string.download_maps, R.drawable.ic_download, getDownloadMapsCounter(),
-                                        this::onDownloadMapsOptionSelected));
-      mDonatesUrl = Utils.getDonateUrl(getApplicationContext());
-      if (!TextUtils.isEmpty(mDonatesUrl))
-        items.add(new MenuBottomSheetItem(R.string.donate, R.drawable.ic_donate, this::onDonateOptionSelected));
       items.add(new MenuBottomSheetItem(R.string.settings, R.drawable.ic_settings, this::onSettingsOptionSelected));
       items.add(new MenuBottomSheetItem(R.string.start_track_recording, R.drawable.ic_track_recording_off, -1,
                                         this::onTrackRecordingOptionSelected));
