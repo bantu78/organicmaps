@@ -1,0 +1,114 @@
+name: NZELA Android AI QA
+
+on:
+  push:
+    branches:
+      - agent/brazzaville-street-finder
+    paths:
+      - "android/**"
+      - "tools/nzela_ui_audit.py"
+      - ".github/workflows/nzela-android-qa.yml"
+      - "libs/map/**"
+      - "data/styles/**"
+  workflow_dispatch:
+
+concurrency:
+  group: nzela-android-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  emulator-smoke-test:
+    name: Android emulator smoke test and UI audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Install native build tools
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ninja-build
+
+      - name: Checkout NZELA
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 200
+
+      - name: Set deterministic CI build version
+        run: |
+          GIT_AUTHOR_DATE="2099-01-01T00:00:00Z" \
+          GIT_COMMITTER_DATE="2099-01-01T00:00:00Z" \
+          git -c user.name="NZELA QA" \
+              -c user.email="actions@users.noreply.github.com" \
+              commit --allow-empty -m "CI: deterministic Android QA version"
+
+      - name: Set up Gradle
+        uses: ./.github/actions/setup-gradle
+        with:
+          cache-read-only: true
+
+      - name: Initialize native submodules
+        run: git submodule update --depth 1 --init --recursive --jobs=$(($(nproc) * 20))
+
+      - name: Configure native compiler cache
+        uses: hendrikmuhs/ccache-action@v1.2.24
+        with:
+          key: NZELA-QA-x86_64
+          save: false
+
+      - name: Build x86_64 NZELA debug APK for emulator
+        working-directory: android
+        env:
+          CMAKE_C_COMPILER_LAUNCHER: ccache
+          CMAKE_CXX_COMPILER_LAUNCHER: ccache
+        run: ./gradlew -Px86_64 assembleWebDebug
+
+      - name: Locate emulator APK
+        id: apk
+        shell: bash
+        run: |
+          APK="$(find android/app/build/outputs/apk -type f -name 'OrganicMaps-*.apk' | head -n 1)"
+          test -n "$APK"
+          echo "path=$APK" >> "$GITHUB_OUTPUT"
+
+      - name: Run on Android emulator and capture UI
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          script: |
+            mkdir -p qa-results
+            adb install -r "${{ steps.apk.outputs.path }}"
+            adb shell pm grant app.organicmaps.web android.permission.ACCESS_FINE_LOCATION || true
+            adb shell pm grant app.organicmaps.web android.permission.ACCESS_COARSE_LOCATION || true
+            adb shell monkey -p app.organicmaps.web 1
+            for i in $(seq 1 90); do
+              if adb shell pidof app.organicmaps.web >/dev/null 2>&1; then
+                sleep 2
+                break
+              fi
+              sleep 1
+            done
+            sleep 25
+            adb shell screencap -p /sdcard/nzela-first-screen.png
+            adb pull /sdcard/nzela-first-screen.png qa-results/first-screen.png
+            adb shell uiautomator dump /sdcard/nzela-ui.xml >/dev/null 2>&1 || true
+            adb pull /sdcard/nzela-ui.xml qa-results/ui-hierarchy.xml || true
+            adb logcat -d -t 12000 > qa-results/logcat.txt
+            python3 tools/nzela_ui_audit.py \
+              --xml qa-results/ui-hierarchy.xml \
+              --logcat qa-results/logcat.txt \
+              --report qa-results/report.md
+
+      - name: Upload QA evidence (screenshots, UI tree, logs, report)
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: NZELA-Android-QA-${{ github.run_number }}
+          path: qa-results/
+          if-no-files-found: warn
+          retention-days: 30
