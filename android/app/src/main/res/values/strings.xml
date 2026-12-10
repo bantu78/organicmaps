@@ -264,6 +264,9 @@
     <!-- Button in the main Help dialog -->
     <string name="faq">Frequently Asked Questions</string>
     <!-- Button in the main menu -->
+    <string name="streetfinder_add_road">Add a street</string>
+    <string name="streetfinder_add_place">Add a place</string>
+    <string name="streetfinder_add_road_hint">Select a street on the map, then tap “Edit street” to name it.</string>
     <string name="donate">Donate</string>
     <string name="already_donated">Already donated</string>
     <string name="remind_me_later">Remind later</string>
