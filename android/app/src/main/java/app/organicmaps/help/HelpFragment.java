@@ -22,7 +22,6 @@ import app.organicmaps.util.Graphics;
 import app.organicmaps.util.SharingUtils;
 import app.organicmaps.util.Utils;
 import app.organicmaps.util.WindowInsetUtils.ScrollableContentInsetsListener;
-import app.organicmaps.widget.DonationView;
 
 public class HelpFragment extends BaseMwmFragment implements View.OnClickListener
 {
@@ -72,21 +71,6 @@ public class HelpFragment extends BaseMwmFragment implements View.OnClickListene
       supportUsView.setVisibility(View.GONE);
     else
       setupItem(R.id.support_us, true, root);
-
-    DonationView donationView = root.findViewById(R.id.donate);
-    if (TextUtils.isEmpty(mDonateUrl))
-    {
-      donationView.setVisibility(View.GONE);
-      donationView.setOnDonateClickListener(null);
-    }
-    else
-    {
-      donationView.setVisibility(View.VISIBLE);
-      donationView.setOnDonateClickListener(() -> {
-        Utils.openUrl(requireActivity(), mDonateUrl);
-        Framework.nativeDidShowDonationPage();
-      });
-    }
 
     if (BuildConfig.REVIEW_URL.isEmpty())
       root.findViewById(R.id.rate).setVisibility(View.GONE);
