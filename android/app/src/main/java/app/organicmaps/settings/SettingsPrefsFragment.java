@@ -16,7 +16,6 @@ import app.organicmaps.MwmApplication;
 import app.organicmaps.R;
 import app.organicmaps.downloader.OnmapDownloader;
 import app.organicmaps.editor.LanguagesFragment;
-import app.organicmaps.editor.ProfileActivity;
 import app.organicmaps.help.HelpActivity;
 import app.organicmaps.sdk.Framework;
 import app.organicmaps.sdk.Router;
@@ -53,17 +52,13 @@ public class SettingsPrefsFragment extends BaseXmlSettingsFragment implements La
   {
     super.onViewCreated(view, savedInstanceState);
 
-    initStoragePrefCallbacks();
     initMeasureUnitsPrefsCallbacks();
     initZoomPrefsCallbacks();
     initMapStylePrefsCallbacks();
-    initAutoDownloadPrefsCallbacks();
-    initLargeFontSizePrefsCallbacks();
     initTransliterationPrefsCallbacks();
     init3dModePrefsCallbacks();
     initPerspectivePrefsCallbacks();
     initAutoZoomPrefsCallbacks();
-    initLoggingEnabledPrefsCallbacks();
     initEmulationBadStorage();
     initUseMobileDataPrefsCallbacks();
     initPowerManagementPrefsCallbacks();
@@ -116,7 +111,6 @@ public class SettingsPrefsFragment extends BaseXmlSettingsFragment implements La
   {
     super.onResume();
 
-    updateProfileSettingsPrefsSummary();
     updateVoiceInstructionsPrefsSummary();
     updateRoutingSettingsPrefsSummary();
     updateMapLanguageCodeSummary();
@@ -132,10 +126,6 @@ public class SettingsPrefsFragment extends BaseXmlSettingsFragment implements La
       {
         DrivingOptionsActivity.start(requireActivity());
         return true;
-      }
-      else if (key.equals(getString(R.string.pref_osm_profile)))
-      {
-        startActivity(new Intent(requireActivity(), ProfileActivity.class));
       }
       else if (key.equals(getString(R.string.pref_tts_screen)))
       {
